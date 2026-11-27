@@ -1,0 +1,19 @@
+Granite / 256 input tokens / one prefill / no slotting
+Metric                                      Value
+Prefill latency (ms)                         3101.631
+Observed commands / workload dispatches      3782 / 3782
+Queries / query errors                       636741 / 0
+Nonempty layer-expert positions              724 / 768
+Count-derived intervals containing truth     768 / 768
+
+Expert attribution uses internal timing markers.
+Token range      Total kernels/expert     Layer-expert positions
+0                                  0                         44
+1-32                               2                        221
+33-64                              4                        180
+65-96                              6                        146
+97-128                             8                         92
+129-160                           10                         44
+161-192                           12                         15
+193-224                           14                         14
+225-256                           16                         12

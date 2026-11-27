@@ -1,0 +1,18 @@
+{
+  "1": {
+    "commands": 737,
+    "counter_elapsed_median_us": 490.029,
+    "api_elapsed_median_us": 815.976,
+    "same_sample_submission_completion": 0,
+    "max_observation_window_us": 12.59,
+    "median_submit_observation_window_us": 11.5
+  },
+  "2": {
+    "commands": 737,
+    "counter_elapsed_median_us": 290.021,
+    "api_elapsed_median_us": 597.121,
+    "same_sample_submission_completion": 0,
+    "max_observation_window_us": 12.31,
+    "median_submit_observation_window_us": 11.5
+  }
+}

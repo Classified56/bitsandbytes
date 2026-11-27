@@ -1,0 +1,26 @@
+{
+  "input_tokens": 256,
+  "layers": 32,
+  "expert_positions": 512,
+  "nonempty_expert_executions": 441,
+  "prefill_ms": 8912.478698,
+  "queries": 1197164,
+  "query_rate_hz": 99907.50742647823,
+  "query_errors": 0,
+  "observed_completions": 2211,
+  "workload_dispatches": 2211,
+  "unmatched_completion_events": 0,
+  "bounds_containing_actual_count": 512,
+  "bin_counts": {
+    "0": 71,
+    "1": 256,
+    "2": 118,
+    "3": 40,
+    "4": 15,
+    "5": 8,
+    "6": 3,
+    "7": 1
+  },
+  "attribution": "Layer/expert identity and windows supplied by internal markers.",
+  "method": "For known expert windows: zero commands -> zero tokens; C=3*b -> 32*(b-1)+1 through 32*b tokens."
+}

@@ -1,0 +1,25 @@
+{
+  "linear_backends.py": {
+    "source_workspace_path": "qwen-performance-20261111/code/linear_backends.py",
+    "sha256": "d835631a9245aaf991c2f140d9ae153bdb5d9dd34a95f7e29cd41495b678a83e",
+    "copy": "byte-exact",
+    "repository_source_path": "experiments/qwen-performance/code/linear_backends.py"
+  },
+  "single_core.py": {
+    "source_workspace_path": "qwen-performance-20261111/code/single_core.py",
+    "sha256": "8ec3428fbece5ea4faa03360df4cf434c5afd016618930347ff9ead34c2567f2",
+    "copy": "byte-exact",
+    "repository_source_path": "experiments/qwen-performance/code/single_core.py"
+  },
+  "phi_callback_patch.original.py": {
+    "source_workspace_path": "amd-prefill-extension-20261126/phi/patch.py",
+    "sha256": "375d2669f4b4e80669c1a4af3e928471a5f5041e986aeb45e9312e8811f875d6",
+    "copy": "byte-exact"
+  },
+  "MLIR-AIE-LICENSE.txt": {
+    "source_workspace_path": "qwen-performance-20261111/provenance/MLIR-AIE-LICENSE.txt",
+    "sha256": "a12f12d8de982f1a526f96b46d03abd5cf3a3fe2d0935a847f0aeb11fe980e85",
+    "copy": "byte-exact",
+    "repository_source_path": "experiments/qwen-performance/provenance/MLIR-AIE-LICENSE.txt"
+  }
+}

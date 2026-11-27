@@ -1,0 +1,26 @@
+AMD XDNA1 / 4 host threads / one AIE compute core / matched fused BF16 backend
+Median of 3 warm prefill runs; excludes model load and tokenization.
+
+Model    Tokens Mode         Latency_ms  Added_pct Commands First_token
+granite      51 baseline        1394.50       0.00     1474         322
+granite      51 slots32         1407.76       0.95     1474         322
+granite      51 fixed32         1854.49      32.99     2064         322
+granite     256 baseline        3161.21       0.00     3782        3919
+granite     256 slots32         3377.37       6.84     3782        3919
+granite     256 fixed32         3901.98      23.43     4560        3919
+phi          51 baseline        8464.66       0.00      858          13
+phi          51 slots32         8329.28      -1.60      858          13
+phi          51 fixed32         9086.94       7.35     1120          13
+phi         256 baseline       10881.61       0.00     1474         915
+phi         256 slots32        10891.81       0.09     1474         915
+phi         256 fixed32        12551.59      15.35     1926         915
+
+Maximum logit difference across same-backend modes: 0
+
+Independent driver observation (256 tokens)
+Model    Input    Baseline_commands    Fixed_commands    Query_errors
+Granite  A                      3782              4560               0
+Granite  B                      3812              4560               0
+Phi      A                         -              1926               0
+
+Granite defended context sequences equal. No merged defended completion batches.

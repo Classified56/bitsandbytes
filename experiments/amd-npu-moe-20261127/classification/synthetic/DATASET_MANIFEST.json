@@ -1,0 +1,30 @@
+{
+  "source": "locally authored synthetic educational medical topics",
+  "real_patient_data": false,
+  "classes": [
+    "asthma",
+    "diabetes",
+    "migraine",
+    "hypertension",
+    "rheumatoid_arthritis",
+    "hypothyroidism",
+    "iron_deficiency_anemia",
+    "reflux"
+  ],
+  "samples": 160,
+  "split_counts": {
+    "train": 96,
+    "dev": 32,
+    "test": 32
+  },
+  "input_tokens": 256,
+  "tokenization": "Each model's own tokenizer, truncate before execution",
+  "split_unit": "template identity",
+  "randomized_acquisition_seed": 20261127,
+  "dataset_sha256": "f11ecdc2b17a010e952427ab889cbdc3f8b1b39cfee2a4ec27b65e674e5ac8c8",
+  "input_token_totals_per_model": {
+    "train": 24576,
+    "dev": 8192,
+    "test": 8192
+  }
+}

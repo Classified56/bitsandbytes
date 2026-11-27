@@ -1,0 +1,200 @@
+[
+  {
+    "model": "granite",
+    "reference_words": 0,
+    "classes": 32,
+    "dev_mean_pct": 90.36458333333333,
+    "dev_seed_accuracies": [
+      91.40625,
+      92.1875,
+      87.5
+    ]
+  },
+  {
+    "model": "granite",
+    "reference_words": 0,
+    "classes": 64,
+    "dev_mean_pct": 82.03125,
+    "dev_seed_accuracies": [
+      83.59375,
+      82.03125,
+      80.46875
+    ]
+  },
+  {
+    "model": "granite",
+    "reference_words": 0,
+    "classes": 100,
+    "dev_mean_pct": 79.58333293596904,
+    "dev_seed_accuracies": [
+      76.49999856948853,
+      81.74999952316284,
+      80.50000071525574
+    ]
+  },
+  {
+    "model": "granite",
+    "reference_words": 16,
+    "classes": 32,
+    "dev_mean_pct": 77.60416666666667,
+    "dev_seed_accuracies": [
+      80.46875,
+      75.78125,
+      76.5625
+    ]
+  },
+  {
+    "model": "granite",
+    "reference_words": 16,
+    "classes": 64,
+    "dev_mean_pct": 68.09895833333333,
+    "dev_seed_accuracies": [
+      65.625,
+      69.140625,
+      69.53125
+    ]
+  },
+  {
+    "model": "granite",
+    "reference_words": 16,
+    "classes": 100,
+    "dev_mean_pct": 58.24999809265137,
+    "dev_seed_accuracies": [
+      59.24999713897705,
+      56.74999952316284,
+      58.74999761581421
+    ]
+  },
+  {
+    "model": "granite",
+    "reference_words": 64,
+    "classes": 32,
+    "dev_mean_pct": 41.666666666666664,
+    "dev_seed_accuracies": [
+      41.40625,
+      40.625,
+      42.96875
+    ]
+  },
+  {
+    "model": "granite",
+    "reference_words": 64,
+    "classes": 64,
+    "dev_mean_pct": 33.854166666666664,
+    "dev_seed_accuracies": [
+      35.9375,
+      36.328125,
+      29.296875
+    ]
+  },
+  {
+    "model": "granite",
+    "reference_words": 64,
+    "classes": 100,
+    "dev_mean_pct": 24.666666487852734,
+    "dev_seed_accuracies": [
+      23.499999940395355,
+      25.499999523162842,
+      25.0
+    ]
+  },
+  {
+    "model": "phi",
+    "reference_words": 0,
+    "classes": 32,
+    "dev_mean_pct": 88.54166666666667,
+    "dev_seed_accuracies": [
+      89.0625,
+      91.40625,
+      85.15625
+    ]
+  },
+  {
+    "model": "phi",
+    "reference_words": 0,
+    "classes": 64,
+    "dev_mean_pct": 69.53125,
+    "dev_seed_accuracies": [
+      70.703125,
+      69.921875,
+      67.96875
+    ]
+  },
+  {
+    "model": "phi",
+    "reference_words": 0,
+    "classes": 100,
+    "dev_mean_pct": 59.500000874201454,
+    "dev_seed_accuracies": [
+      60.25000214576721,
+      58.49999785423279,
+      59.75000262260437
+    ]
+  },
+  {
+    "model": "phi",
+    "reference_words": 16,
+    "classes": 32,
+    "dev_mean_pct": 65.88541666666667,
+    "dev_seed_accuracies": [
+      64.84375,
+      63.28125,
+      69.53125
+    ]
+  },
+  {
+    "model": "phi",
+    "reference_words": 16,
+    "classes": 64,
+    "dev_mean_pct": 53.255208333333336,
+    "dev_seed_accuracies": [
+      50.78125,
+      56.25,
+      52.734375
+    ]
+  },
+  {
+    "model": "phi",
+    "reference_words": 16,
+    "classes": 100,
+    "dev_mean_pct": 40.41666587193807,
+    "dev_seed_accuracies": [
+      38.999998569488525,
+      38.749998807907104,
+      43.50000023841858
+    ]
+  },
+  {
+    "model": "phi",
+    "reference_words": 64,
+    "classes": 32,
+    "dev_mean_pct": 34.895833333333336,
+    "dev_seed_accuracies": [
+      39.0625,
+      32.8125,
+      32.8125
+    ]
+  },
+  {
+    "model": "phi",
+    "reference_words": 64,
+    "classes": 64,
+    "dev_mean_pct": 25.390625,
+    "dev_seed_accuracies": [
+      25.0,
+      23.046875,
+      28.125
+    ]
+  },
+  {
+    "model": "phi",
+    "reference_words": 64,
+    "classes": 100,
+    "dev_mean_pct": 19.250000019868214,
+    "dev_seed_accuracies": [
+      18.50000023841858,
+      19.499999284744263,
+      19.750000536441803
+    ]
+  }
+]

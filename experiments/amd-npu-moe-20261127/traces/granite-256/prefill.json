@@ -1,0 +1,12 @@
+{
+  "pid": 459942,
+  "begin_ns": 1491220088157487,
+  "end_ns": 1491223189788060,
+  "first_token": 3919,
+  "dispatches": 3782,
+  "input_tokens": 256,
+  "model": "ibm-granite/granite-3.1-1b-a400m-instruct",
+  "slot": 0,
+  "host_threads": 4,
+  "clock": "CLOCK_MONOTONIC"
+}

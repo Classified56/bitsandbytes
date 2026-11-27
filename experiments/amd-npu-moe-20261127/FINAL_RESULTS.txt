@@ -1,0 +1,94 @@
+AMD NPU MoE experiments / 27 November 2026
+
+PROMPT CLASSIFICATION / ground truth and ideal 32-row kernel counts
+Top-1 accuracy %, mean +/- sample SD over five training seeds.
+All prompts: 256 tokens/model. Kernel counts are calculated from measured routes.
+
+Cohort                   Classes Samples Train Dev Test Runtime
+Synthetic                      8     160    96  32   32 CPU; Phi Q4_K_M
+Natural MedQuAD               20     160    80  40   40 GPU BF16; exploratory
+Natural MedQuAD               50     400   200 100  100 GPU BF16; exploratory
+Natural MedQuAD              100     800   400 200  200 GPU BF16; primary
+Controlled templates          32     640   384 128  128 GPU BF16; selected on validation
+
+Cohort                 Model    Classes Exact_mean Exact_SD Kernel_mean Kernel_SD Drop_pp
+Synthetic              granite        8     100.00     0.00       96.25      4.07    3.75
+Synthetic              phi            8     100.00     0.00       83.75      3.42   16.25
+Natural MedQuAD        granite       20      35.00     3.54       23.00      1.12   12.00
+Natural MedQuAD        granite       50      17.80     0.45       14.80      2.17    3.00
+Natural MedQuAD        granite      100      13.70     0.57       10.20      1.68    3.50
+Natural MedQuAD        phi           20      24.50     4.47       15.00      3.95    9.50
+Natural MedQuAD        phi           50      12.60     2.30        9.40      2.61    3.20
+Natural MedQuAD        phi          100       8.80     1.35        6.90      1.75    1.90
+Controlled templates   granite       32      92.97     1.46       40.62      4.45   52.34
+Controlled templates   phi           32      87.34     3.00       31.25      1.83   56.09
+
+CONTROLLED TASK / validation calibration grid, exact-load accuracy %
+Reference_words Classes Granite Phi
+0               32        90.36   88.54
+0               64        82.03   69.53
+0               100       79.58   59.50
+16              32        77.60   65.89
+16              64        68.10   53.26
+16              100       58.25   40.42
+64              32        41.67   34.90
+64              64        33.85   25.39
+64              100       24.67   19.25
+Selected using validation only: 32 classes, 0 reference words.
+
+NPU OBSERVATION / independent PID-filtered driver monitor
+Case                   Tokens Prefill_ms Commands Queries Query_kHz Query_errors
+Granite activity 51          51   1339.327     1474  461284     99.83            0
+Granite detail 51            51   1345.948     1474  461313     99.91            0
+Granite 256                 256   3101.631     3782  636741     99.89            0
+Phi 256                     256   8912.479     2211 1197164     99.91            0
+
+TOKEN-RANGE VALIDATION / identities and windows supplied by internal markers
+Model    Tokens Layer_expert_positions Nonempty Bounds_containing_truth
+Granite     256                    768      724                     768
+Phi         256                    512      441                     512
+
+Token_range  Granite_total_kernels Phi_total_kernels Granite_positions Phi_positions
+0                                0                 0                44            71
+1-32                             2                 3               221           256
+33-64                            4                 6               180           118
+65-96                            6                 9               146            40
+97-128                           8                12                92            15
+129-160                         10                15                44             8
+161-192                         12                18                15             3
+193-224                         14                21                14             1
+225-256                         16                24                12             0
+
+PER-COMMAND TIMING / Granite detail 51, microseconds, medians
+Context Commands Counter_submit_to_complete API_call Observation_window
+1            737                    490.029  815.976             11.500
+2            737                    290.021  597.121             11.500
+
+MITIGATION PERFORMANCE / matched banked and fused BF16 backend
+Median of 3 warm runs; no monitoring during timed requests.
+Model    Tokens Mode      Latency_ms Added_pct Commands
+granite      51 baseline     1394.50      0.00     1474
+granite      51 slots32      1407.76      0.95     1474
+granite      51 fixed32      1854.49     32.99     2064
+granite     256 baseline     3161.21      0.00     3782
+granite     256 slots32      3377.37      6.84     3782
+granite     256 fixed32      3901.98     23.43     4560
+phi          51 baseline     8464.66      0.00      858
+phi          51 slots32      8329.28     -1.60      858
+phi          51 fixed32      9086.94      7.35     1120
+phi         256 baseline    10881.61      0.00     1474
+phi         256 slots32     10891.81      0.09     1474
+phi         256 fixed32     12551.59     15.35     1926
+
+Validation                              Result
+Full-logit comparisons                  24
+Maximum same-backend logit difference   0
+
+MITIGATION OBSERVATION / 256 tokens
+Model    Input Baseline_commands Fixed_commands Query_errors
+Granite  A                 3782           4560            0
+Granite  B                 3812           4560            0
+Phi      A                    -           1926            0
+
+Granite fixed count/order: identical across both observed inputs.
+Prompt classification after mitigation: not measured.

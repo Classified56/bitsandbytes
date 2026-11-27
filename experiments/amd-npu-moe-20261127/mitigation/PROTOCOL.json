@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-27",
+  "scope": "Owned AMD XDNA1 workload mitigation and performance evaluation",
+  "models": ["Granite-3.1-1B-A400M-Instruct BF16", "Phi-mini-MoE Q4_K_M with BF16 expert adapter"],
+  "input_tokens": [51, 256],
+  "prompt": "Repeated neutral geography text, same as previous performance measurements",
+  "cpu_threads": 4,
+  "cpu_affinity": [0, 1, 2, 3],
+  "npu_compute_cores": 1,
+  "modes": {
+    "baseline": "Whole expert batches, fixed per-layer weight bank, fused gate/up",
+    "slots32": "32-token segments with hardware tail padding and fresh random execution order",
+    "fixed32": "slots32 plus dummy segments to a public per-layer upper bound"
+  },
+  "fixed_budget": "min(A, floor((A + E*31)/32)), A is the public token assignment count, E the expert count",
+  "phi_last_layer": "llama.cpp selects the final output position before the last FFN",
+  "timing": "Warm prefill to greedy first token, no tokenization or model loading",
+  "warmups": 1,
+  "timed_repeats": 3,
+  "baseline_matching": "Same weight bank, fusion, dtype, NPU kernel and host reduction order",
+  "correctness": "Compare full logits and first output tokens between same-backend modes",
+  "observer_validation": "Independent PID-filtered driver monitor on controlled public inputs",
+  "claim_scope": "Command count and context order transcript",
+  "residual_channels": ["CPU cache and routing", "Packing and reduction gaps", "Command timings", "Memory addresses"],
+  "classification": "Not measured in this task"
+}

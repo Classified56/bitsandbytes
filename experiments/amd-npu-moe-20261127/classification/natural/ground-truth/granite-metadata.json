@@ -1,0 +1,18 @@
+{
+  "model": "ibm-granite/granite-3.1-1b-a400m-instruct",
+  "revision": "0da7a48b0276d500ce5922fd2b33944091fc6c09",
+  "model_type": "granitemoe",
+  "layers": 24,
+  "experts": 32,
+  "top_k": 8,
+  "dtype": "bfloat16",
+  "batch_size": 1,
+  "input_tokens": 256,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.1",
+  "router_observation": "Actual router outputs used in the model forward",
+  "attention": "eager",
+  "use_cache": false,
+  "logits_to_keep": 1
+}

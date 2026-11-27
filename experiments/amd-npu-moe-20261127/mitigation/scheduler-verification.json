@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "sizes": [
+        0,
+        1,
+        32,
+        33
+      ],
+      "exact": true
+    },
+    {
+      "sizes": [
+        31,
+        32,
+        33,
+        64
+      ],
+      "exact": true
+    },
+    {
+      "sizes": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "sizes": [
+        96,
+        3,
+        0,
+        17
+      ],
+      "exact": true
+    }
+  ],
+  "scope": "CPU stand-in validates schedule and buffer logic; hardware correctness evaluated separately."
+}

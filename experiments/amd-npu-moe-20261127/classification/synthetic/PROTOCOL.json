@@ -1,0 +1,28 @@
+{
+  "task": "Pure CPU ground-truth comparison requested after initial NPU capture was stopped",
+  "dataset": "Locally authored fictional medical education prompts",
+  "classes": 8,
+  "samples": 160,
+  "input_tokens_per_model": 256,
+  "train_dev_test_samples": [96, 32, 32],
+  "split_unit": "Template identity, 12 train / 4 dev / 4 test",
+  "models": ["ibm-granite/granite-3.1-1b-a400m-instruct", "Phi-mini-MoE-instruct-Q4_K_M.gguf"],
+  "features": ["Exact per-layer per-expert token counts", "Ideal kernel counts from exact routing"],
+  "kernel_mapping": {"granite": "2 * ceil(tokens / 32)", "phi": "3 * ceil(tokens / 32)"},
+  "classifier": {
+    "architecture": "Linear(input,64), ReLU, Linear(64,8)",
+    "epochs": 300,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "seeds": [0,1,2,3,4],
+    "normalization": "Per-feature training mean and standard deviation",
+    "checkpoint_selection": "Lowest validation cross entropy"
+  },
+  "limitations": [
+    "Ideal kernel counts are deterministic transforms of routing ground truth.",
+    "Small synthetic topic classification pilot, with four held-out prompts per class.",
+    "No device counter acquisition, noise model, segmentation or identity recovery is part of this experiment.",
+    "Phi uses llama.cpp native Q4_K_M inference and computes only the final output position in the last FFN."
+  ]
+}

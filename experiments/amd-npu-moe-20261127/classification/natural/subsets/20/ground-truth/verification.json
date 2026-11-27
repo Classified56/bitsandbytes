@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "classifiers_replayed": 20,
+  "held_out_predictions": 800,
+  "dataset_sha256": "ddcc8a5228fee155984c5648f08a99bc095fc0ce458bb258ba7d26fcd49f5128",
+  "checks": [
+    "Unique tokenized inputs",
+    "Training/test question separation",
+    "Saved classifier prediction replay",
+    "Exact token-to-kernel mapping",
+    "Reported correct counts versus predictions"
+  ]
+}

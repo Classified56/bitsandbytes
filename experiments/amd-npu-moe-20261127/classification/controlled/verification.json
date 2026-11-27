@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "validation_configurations": 9,
+  "models": 2,
+  "selected_classes": 32,
+  "reference_words": 0,
+  "classifiers_replayed": 20,
+  "held_out_predictions_replayed": 2560,
+  "checks": [
+    "Validation-only selection replay",
+    "No test routes in calibration",
+    "Disjoint template and source-question splits",
+    "Token prefix uniqueness",
+    "Saved-classifier prediction replay"
+  ]
+}

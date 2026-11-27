@@ -1,0 +1,13 @@
+Ground-truth prompt classification / synthetic medical educational topics
+Classes  Tokens/model  Train  Dev  Test  Templates(train/dev/test)  Chance
+8        256           96     32   32    12 / 4 / 4                 12.50%
+
+MLP hidden=64; 5 seeds; checkpoint selected by validation loss.
+Model     Features              Mean_Top1_pct  SD_pp   Seed0_correct/test
+granite   exact_tokens                  100.00    0.00   32/32
+granite   ideal_kernel_counts            96.25    4.07   31/32
+phi       exact_tokens                  100.00    0.00   32/32
+phi       ideal_kernel_counts            83.75    3.42   27/32
+
+SD describes training-seed variation on the same small held-out test set.
+Kernel features are calculated from ground truth. No NPU trace or counter noise is used.

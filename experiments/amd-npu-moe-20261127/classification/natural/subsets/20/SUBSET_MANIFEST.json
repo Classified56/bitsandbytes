@@ -1,0 +1,29 @@
+{
+  "classes": 20,
+  "source_labels": [
+    24,
+    86,
+    25,
+    72,
+    51,
+    13,
+    23,
+    47,
+    27,
+    64,
+    56,
+    22,
+    89,
+    88,
+    12,
+    96,
+    61,
+    44,
+    91,
+    78
+  ],
+  "selection": "Nested seeded shuffle of the frozen 100 source classes, seed 20261127",
+  "timing": "Added as exploratory diagnostics after inspecting the primary 100-class result",
+  "source_dataset_sha256": "176754508615c7a19449605dcc7b8c806a6676c10eeac21fd9ec14569a0078d9",
+  "samples": 160
+}

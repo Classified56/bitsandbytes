@@ -1,0 +1,85 @@
+/home/xu/moe_bd_env/lib64/python3.11/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.52it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.51it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.52it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.02it/s]
+{"model": "microsoft/Phi-mini-MoE-instruct", "revision": "f620b32c0d3e8f7e76f57ccdaa88e0df8bc8bfcd", "model_type": "phimoe", "layers": 32, "experts": 16, "top_k": 2, "dtype": "bfloat16", "batch_size": 1, "input_tokens": 256, "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "torch": "2.11.0+cu130", "transformers": "4.57.1", "router_observation": "Actual router outputs used in the model forward", "attention": "eager", "use_cache": false, "logits_to_keep": 1}
+{"completed": 1, "total": 800, "elapsed_s": 0.30339066800661385}
+{"completed": 11, "total": 800, "elapsed_s": 0.8645685720257461}
+{"completed": 21, "total": 800, "elapsed_s": 1.4207905810326338}
+{"completed": 31, "total": 800, "elapsed_s": 1.9737953229341656}
+{"completed": 41, "total": 800, "elapsed_s": 2.5280200571287423}
+{"completed": 51, "total": 800, "elapsed_s": 3.0820238769520074}
+{"completed": 61, "total": 800, "elapsed_s": 3.6359018930234015}
+{"completed": 71, "total": 800, "elapsed_s": 4.189363586017862}
+{"completed": 81, "total": 800, "elapsed_s": 4.743298599962145}
+{"completed": 91, "total": 800, "elapsed_s": 5.296648408053443}
+{"completed": 101, "total": 800, "elapsed_s": 5.849100437946618}
+{"completed": 111, "total": 800, "elapsed_s": 6.401792108081281}
+{"completed": 121, "total": 800, "elapsed_s": 6.9543515460100025}
+{"completed": 131, "total": 800, "elapsed_s": 7.505128906108439}
+{"completed": 141, "total": 800, "elapsed_s": 8.056931901024655}
+{"completed": 151, "total": 800, "elapsed_s": 8.609696973115206}
+{"completed": 161, "total": 800, "elapsed_s": 9.162643334129825}
+{"completed": 171, "total": 800, "elapsed_s": 9.718024854082614}
+{"completed": 181, "total": 800, "elapsed_s": 10.269869826966897}
+{"completed": 191, "total": 800, "elapsed_s": 10.822180231101811}
+{"completed": 201, "total": 800, "elapsed_s": 11.374145630048588}
+{"completed": 211, "total": 800, "elapsed_s": 11.926503159105778}
+{"completed": 221, "total": 800, "elapsed_s": 12.479627035092562}
+{"completed": 231, "total": 800, "elapsed_s": 13.031336561078206}
+{"completed": 241, "total": 800, "elapsed_s": 13.583370434120297}
+{"completed": 251, "total": 800, "elapsed_s": 14.135676132049412}
+{"completed": 261, "total": 800, "elapsed_s": 14.687599973054603}
+{"completed": 271, "total": 800, "elapsed_s": 15.240276101976633}
+{"completed": 281, "total": 800, "elapsed_s": 15.79281797609292}
+{"completed": 291, "total": 800, "elapsed_s": 16.344989958917722}
+{"completed": 301, "total": 800, "elapsed_s": 16.89858179097064}
+{"completed": 311, "total": 800, "elapsed_s": 17.45330751594156}
+{"completed": 321, "total": 800, "elapsed_s": 18.00485120411031}
+{"completed": 331, "total": 800, "elapsed_s": 18.55641021206975}
+{"completed": 341, "total": 800, "elapsed_s": 19.107606129022315}
+{"completed": 351, "total": 800, "elapsed_s": 19.659615718992427}
+{"completed": 361, "total": 800, "elapsed_s": 20.21062102308497}
+{"completed": 371, "total": 800, "elapsed_s": 20.762610245030373}
+{"completed": 381, "total": 800, "elapsed_s": 21.317934015067294}
+{"completed": 391, "total": 800, "elapsed_s": 21.871737238019705}
+{"completed": 401, "total": 800, "elapsed_s": 22.424884387059137}
+{"completed": 411, "total": 800, "elapsed_s": 22.97699672798626}
+{"completed": 421, "total": 800, "elapsed_s": 23.52844667597674}
+{"completed": 431, "total": 800, "elapsed_s": 24.082312654936686}
+{"completed": 441, "total": 800, "elapsed_s": 24.634427529992536}
+{"completed": 451, "total": 800, "elapsed_s": 25.18619453511201}
+{"completed": 461, "total": 800, "elapsed_s": 25.7376865609549}
+{"completed": 471, "total": 800, "elapsed_s": 26.288525246083736}
+{"completed": 481, "total": 800, "elapsed_s": 26.841677501099184}
+{"completed": 491, "total": 800, "elapsed_s": 27.394751728978008}
+{"completed": 501, "total": 800, "elapsed_s": 27.94776278012432}
+{"completed": 511, "total": 800, "elapsed_s": 28.500843717018142}
+{"completed": 521, "total": 800, "elapsed_s": 29.055594637058675}
+{"completed": 531, "total": 800, "elapsed_s": 29.611136998981237}
+{"completed": 541, "total": 800, "elapsed_s": 30.16260281810537}
+{"completed": 551, "total": 800, "elapsed_s": 30.71508227591403}
+{"completed": 561, "total": 800, "elapsed_s": 31.268282818142325}
+{"completed": 571, "total": 800, "elapsed_s": 31.821744150016457}
+{"completed": 581, "total": 800, "elapsed_s": 32.37709564808756}
+{"completed": 591, "total": 800, "elapsed_s": 32.9319549780339}
+{"completed": 601, "total": 800, "elapsed_s": 33.48632245906629}
+{"completed": 611, "total": 800, "elapsed_s": 34.03956186491996}
+{"completed": 621, "total": 800, "elapsed_s": 34.59553004405461}
+{"completed": 631, "total": 800, "elapsed_s": 35.15046275500208}
+{"completed": 641, "total": 800, "elapsed_s": 35.703741047065705}
+{"completed": 651, "total": 800, "elapsed_s": 36.25527791096829}
+{"completed": 661, "total": 800, "elapsed_s": 36.80621285410598}
+{"completed": 671, "total": 800, "elapsed_s": 37.35871341708116}
+{"completed": 681, "total": 800, "elapsed_s": 37.91386325401254}
+{"completed": 691, "total": 800, "elapsed_s": 38.46727587492205}
+{"completed": 701, "total": 800, "elapsed_s": 39.020318985916674}
+{"completed": 711, "total": 800, "elapsed_s": 39.57236129697412}
+{"completed": 721, "total": 800, "elapsed_s": 40.12356510013342}
+{"completed": 731, "total": 800, "elapsed_s": 40.675414795055985}
+{"completed": 741, "total": 800, "elapsed_s": 41.22633636998944}
+{"completed": 751, "total": 800, "elapsed_s": 41.77813524613157}
+{"completed": 761, "total": 800, "elapsed_s": 42.32941479398869}
+{"completed": 771, "total": 800, "elapsed_s": 42.88136836304329}
+{"completed": 781, "total": 800, "elapsed_s": 43.43309373711236}
+{"completed": 791, "total": 800, "elapsed_s": 43.98477939609438}
+{"completed": 800, "total": 800, "elapsed_s": 44.48168879002333}

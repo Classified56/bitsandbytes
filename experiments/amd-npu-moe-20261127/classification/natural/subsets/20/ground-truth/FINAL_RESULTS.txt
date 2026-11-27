@@ -1,0 +1,14 @@
+Ground-truth prompt classification / natural MedQuAD questions + reference answers
+Classes  Tokens/model  Train  Dev  Test  Chance
+20       256           80     40   40    5.00%
+
+Official BF16 models; full 256-token prefill in all layers.
+MLP hidden=64; 5 seeds; checkpoint selected by validation loss.
+Model     Features              Mean_Top1_pct  SD_pp   Seed0_correct/test
+granite   exact_tokens                   35.00    3.54   15/40
+granite   ideal_kernel_counts            23.00    1.12   9/40
+phi       exact_tokens                   24.50    4.47   11/40
+phi       ideal_kernel_counts            15.00    3.95   8/40
+
+SD describes training-seed variation on the same small held-out test set.
+Kernel features are calculated from ground truth. No NPU trace or counter noise is used.

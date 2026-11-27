@@ -1,0 +1,20 @@
+Phi Q4_K_M / AMD XDNA1 / 256-token prefill / no slotting
+Metric                                      Value
+Prefill time (ms)                            8912.479
+Observed completions / workload commands      2211 / 2211
+Queries / errors                            1197164 / 0
+Nonempty expert executions                  441
+Layer-expert ranges containing true count   512 / 512
+
+Expert identity/windows supplied by internal markers.
+Last layer FFN operates only on the final position (llama.cpp optimization).
+
+Token range    Kernels per expert    Layer-expert positions
+0                               0                       71
+1-32                            3                      256
+33-64                           6                      118
+65-96                           9                       40
+97-128                         12                       15
+129-160                        15                        8
+161-192                        18                        3
+193-224                        21                        1

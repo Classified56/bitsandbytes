@@ -1,0 +1,194 @@
+[
+  {
+    "model": "granite",
+    "length": 51,
+    "mode": "slots32",
+    "repeat": 0,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 51,
+    "mode": "slots32",
+    "repeat": 1,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 51,
+    "mode": "slots32",
+    "repeat": 2,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 51,
+    "mode": "fixed32",
+    "repeat": 0,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 51,
+    "mode": "fixed32",
+    "repeat": 1,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 51,
+    "mode": "fixed32",
+    "repeat": 2,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 256,
+    "mode": "slots32",
+    "repeat": 0,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 256,
+    "mode": "slots32",
+    "repeat": 1,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 256,
+    "mode": "slots32",
+    "repeat": 2,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 256,
+    "mode": "fixed32",
+    "repeat": 0,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 256,
+    "mode": "fixed32",
+    "repeat": 1,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "granite",
+    "length": 256,
+    "mode": "fixed32",
+    "repeat": 2,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 51,
+    "mode": "slots32",
+    "repeat": 0,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 51,
+    "mode": "slots32",
+    "repeat": 1,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 51,
+    "mode": "slots32",
+    "repeat": 2,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 51,
+    "mode": "fixed32",
+    "repeat": 0,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 51,
+    "mode": "fixed32",
+    "repeat": 1,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 51,
+    "mode": "fixed32",
+    "repeat": 2,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 256,
+    "mode": "slots32",
+    "repeat": 0,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 256,
+    "mode": "slots32",
+    "repeat": 1,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 256,
+    "mode": "slots32",
+    "repeat": 2,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 256,
+    "mode": "fixed32",
+    "repeat": 0,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 256,
+    "mode": "fixed32",
+    "repeat": 1,
+    "max_logit_error": 0.0,
+    "exact": true
+  },
+  {
+    "model": "phi",
+    "length": 256,
+    "mode": "fixed32",
+    "repeat": 2,
+    "max_logit_error": 0.0,
+    "exact": true
+  }
+]

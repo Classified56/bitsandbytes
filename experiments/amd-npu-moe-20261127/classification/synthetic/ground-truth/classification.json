@@ -1,0 +1,1927 @@
+{
+  "task": "Ground-truth synthetic medical-topic classification",
+  "input_tokens": 256,
+  "classes": 8,
+  "train": 96,
+  "dev": 32,
+  "test": 32,
+  "split_unit": "template identity",
+  "baseline_accuracy": 0.125,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": 300,
+  "hidden_units": 64,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "feature_scaling": "Training-set mean and standard deviation per feature",
+  "selection": "Lowest validation cross entropy; test not used for checkpoint selection",
+  "theoretical_kernels": "Granite: 2*ceil(tokens/32); Phi: 3*ceil(tokens/32)",
+  "results": [
+    {
+      "model": "granite",
+      "feature": "exact_tokens",
+      "seed": 0,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.003334749024361372
+    },
+    {
+      "model": "granite",
+      "feature": "exact_tokens",
+      "seed": 1,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.004288181662559509
+    },
+    {
+      "model": "granite",
+      "feature": "exact_tokens",
+      "seed": 2,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.003483152948319912
+    },
+    {
+      "model": "granite",
+      "feature": "exact_tokens",
+      "seed": 3,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.005866553634405136
+    },
+    {
+      "model": "granite",
+      "feature": "exact_tokens",
+      "seed": 4,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.00334565038792789
+    },
+    {
+      "model": "granite",
+      "feature": "ideal_kernel_counts",
+      "seed": 0,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.9375,
+      "test_accuracy": 0.96875,
+      "test_correct": 31,
+      "test_total": 32,
+      "balanced_accuracy": 0.96875,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.25392282009124756
+    },
+    {
+      "model": "granite",
+      "feature": "ideal_kernel_counts",
+      "seed": 1,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.90625,
+      "test_accuracy": 0.9375,
+      "test_correct": 30,
+      "test_total": 32,
+      "balanced_accuracy": 0.9375,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.262909859418869
+    },
+    {
+      "model": "granite",
+      "feature": "ideal_kernel_counts",
+      "seed": 2,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.9375,
+      "test_accuracy": 0.90625,
+      "test_correct": 29,
+      "test_total": 32,
+      "balanced_accuracy": 0.90625,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.27860307693481445
+    },
+    {
+      "model": "granite",
+      "feature": "ideal_kernel_counts",
+      "seed": 3,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.875,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.30493757128715515
+    },
+    {
+      "model": "granite",
+      "feature": "ideal_kernel_counts",
+      "seed": 4,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.875,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.3117712736129761
+    },
+    {
+      "model": "phi",
+      "feature": "exact_tokens",
+      "seed": 0,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.01841641031205654
+    },
+    {
+      "model": "phi",
+      "feature": "exact_tokens",
+      "seed": 1,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.012496513314545155
+    },
+    {
+      "model": "phi",
+      "feature": "exact_tokens",
+      "seed": 2,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.009129693731665611
+    },
+    {
+      "model": "phi",
+      "feature": "exact_tokens",
+      "seed": 3,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.009835491888225079
+    },
+    {
+      "model": "phi",
+      "feature": "exact_tokens",
+      "seed": 4,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_correct": 32,
+      "test_total": 32,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.010165072977542877
+    },
+    {
+      "model": "phi",
+      "feature": "ideal_kernel_counts",
+      "seed": 0,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.78125,
+      "test_accuracy": 0.84375,
+      "test_correct": 27,
+      "test_total": 32,
+      "balanced_accuracy": 0.84375,
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.6388198137283325
+    },
+    {
+      "model": "phi",
+      "feature": "ideal_kernel_counts",
+      "seed": 1,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.78125,
+      "test_accuracy": 0.78125,
+      "test_correct": 25,
+      "test_total": 32,
+      "balanced_accuracy": 0.78125,
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.5900043845176697
+    },
+    {
+      "model": "phi",
+      "feature": "ideal_kernel_counts",
+      "seed": 2,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.875,
+      "test_accuracy": 0.84375,
+      "test_correct": 27,
+      "test_total": 32,
+      "balanced_accuracy": 0.84375,
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.5080069899559021
+    },
+    {
+      "model": "phi",
+      "feature": "ideal_kernel_counts",
+      "seed": 3,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.78125,
+      "test_accuracy": 0.875,
+      "test_correct": 28,
+      "test_total": 32,
+      "balanced_accuracy": 0.875,
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.6855913400650024
+    },
+    {
+      "model": "phi",
+      "feature": "ideal_kernel_counts",
+      "seed": 4,
+      "selected_epoch": 300,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.84375,
+      "test_accuracy": 0.84375,
+      "test_correct": 27,
+      "test_total": 32,
+      "balanced_accuracy": 0.84375,
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "best_dev_cross_entropy": 0.5876324772834778
+    }
+  ]
+}

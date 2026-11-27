@@ -1,0 +1,2 @@
+READY pid=467317 start_ns=1494583768740364 ioctl=0xc0106447 param=5 period_ns=10000
+DONE samples=1698389 failures=0 elapsed_ns=16995440158

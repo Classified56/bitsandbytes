@@ -1,0 +1,7 @@
+{"model": "phi", "reference_words": 16, "classes": 32, "dev_mean_pct": 65.88541666666667, "dev_seed_accuracies": [64.84375, 63.28125, 69.53125]}
+{"model": "phi", "reference_words": 16, "classes": 64, "dev_mean_pct": 53.255208333333336, "dev_seed_accuracies": [50.78125, 56.25, 52.734375]}
+{"model": "phi", "reference_words": 16, "classes": 100, "dev_mean_pct": 40.41666587193807, "dev_seed_accuracies": [38.999998569488525, 38.749998807907104, 43.50000023841858]}
+{"model": "phi", "reference_words": 64, "classes": 32, "dev_mean_pct": 34.895833333333336, "dev_seed_accuracies": [39.0625, 32.8125, 32.8125]}
+{"model": "phi", "reference_words": 64, "classes": 64, "dev_mean_pct": 25.390625, "dev_seed_accuracies": [25.0, 23.046875, 28.125]}
+{"model": "phi", "reference_words": 64, "classes": 100, "dev_mean_pct": 19.250000019868214, "dev_seed_accuracies": [18.50000023841858, 19.499999284744263, 19.750000536441803]}
+SELECTED {"reference_words": 0, "classes": 32, "dev_accuracies": {"granite": 90.36458333333333, "phi": 88.54166666666667}, "objective": 0.9114583333333286, "source_labels": [57, 60, 2, 8, 78, 37, 99, 75, 27, 26, 31, 33, 22, 92, 62, 86, 90, 47, 20, 38, 74, 73, 36, 69, 95, 39, 10, 94, 66, 48, 55, 80], "criterion": "Mean absolute distance from 90% validation exact-load accuracy across two models", "test_evaluated_at_selection": false}

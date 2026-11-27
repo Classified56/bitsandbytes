@@ -1,0 +1,18 @@
+[
+  {
+    "model": "granite",
+    "exact_mean_pct": 92.96875,
+    "exact_sd_pp": 1.4615849167085708,
+    "kernel_mean_pct": 40.625,
+    "kernel_sd_pp": 4.453810254293508,
+    "drop_pp": 52.34375
+  },
+  {
+    "model": "phi",
+    "exact_mean_pct": 87.34375,
+    "exact_sd_pp": 2.995357736356377,
+    "kernel_mean_pct": 31.25,
+    "kernel_sd_pp": 1.8321936561810273,
+    "drop_pp": 56.09375
+  }
+]

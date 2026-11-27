@@ -1,0 +1,1 @@
+{"pid": 460591, "begin_ns": 1491425653250014, "end_ns": 1491434565728712, "dispatches": 2211, "input_tokens": 256, "model": "Phi-mini-MoE Q4_K_M", "slot": 0, "host_threads": 4}

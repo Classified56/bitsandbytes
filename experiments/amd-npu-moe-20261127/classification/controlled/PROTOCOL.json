@@ -1,0 +1,47 @@
+{
+  "task": "Controlled templated medical prompt classification",
+  "source": "Frozen 100-focus MedQuAD cohort from prior experiment",
+  "candidate_reference_words": [
+    0,
+    16,
+    64
+  ],
+  "candidate_class_counts": [
+    32,
+    64,
+    100
+  ],
+  "per_class": {
+    "train": 12,
+    "dev": 4,
+    "test": 4
+  },
+  "input_tokens": 256,
+  "split_unit": "Disjoint template IDs and source question membership",
+  "calibration": "Minimize mean absolute deviation from 90% validation exact-load accuracy across both models",
+  "tie_break": "Prefer more classes, then more reference words",
+  "test_use": "Only selected configuration evaluated",
+  "classifier": {
+    "hidden": 64,
+    "epochs": 300,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "calibration_seeds": [
+      0,
+      1,
+      2
+    ],
+    "final_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "candidate_dataset_sha256": {
+    "0": "4f4f0b0cf4da111059ad97283f132743495cace96cfcdac99a37a8a85d5ef36f",
+    "16": "09733e53bfca06561814f5b64d0449c12a4d36b3ab065186d97a4905f2595b09",
+    "64": "c9fc1235599e6e1b987ca5d0b6e47b66f2a0064f1bd85095a573c164456cb8f9"
+  }
+}

@@ -1,0 +1,21 @@
+[
+  "amd-prefill-extension-20261127/trace/SHA256SUMS.json",
+  "amd-prefill-extension-20261127/trace/decoded.npz",
+  "amd-prefill-extension-20261127/trace-detail/SHA256SUMS.json",
+  "amd-prefill-extension-20261127/trace-256/SHA256SUMS.json",
+  "amd-prefill-extension-20261127/phi-256/SHA256SUMS.json",
+  "amd-mitigation-20261127/SHA256SUMS.json",
+  "amd-mitigation-20261127/review/budget-check.json",
+  "amd-mitigation-20261127/review/design.md",
+  "amd-mitigation-20261127/review/validation.md",
+  "amd-mitigation-20261127/trace-artifacts.tar",
+  "amd-prompt-classification-20261127/SHA256SUMS.json",
+  "amd-prompt-classification-20261127/cancelled-npu-pilot/STATUS.txt",
+  "amd-prompt-classification-20261127/cancelled-npu-pilot/code/capture.py",
+  "amd-prompt-classification-20261127/cancelled-npu-pilot/code/granite_dataset.py",
+  "amd-prompt-classification-20261127/cancelled-npu-pilot/code/phi_dataset.py",
+  "amd-prompt-classification-20261127/cancelled-npu-pilot/code/runner.cpp",
+  "amd-prompt-classification-20261127/cancelled-npu-pilot/code/sample_hwctx.c",
+  "medquad-ground-truth-20261127/SHA256SUMS.json",
+  "medical-calibration-20261127/SHA256SUMS.json"
+]

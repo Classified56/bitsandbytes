@@ -1,0 +1,24 @@
+Validation-calibrated controlled medical prompt classification
+Classes Samples Tokens Train Dev Test Chance_pct
+32      640     256    384   128 128  3.125
+
+Model    Exact_mean_pct Exact_SD_pp Kernels_mean_pct Kernels_SD_pp Drop_pp
+granite           92.97        1.46            40.62          4.45   52.34
+phi               87.34        3.00            31.25          1.83   56.09
+
+Validation exact-load means used for selection (3 seeds):
+Granite 90.365%; Phi 88.542%.
+Held-out results above use 5 training seeds.
+Kernel counts are ideal transforms of routing ground truth.
+
+Validation calibration grid (exact-load accuracy, mean %)
+Reference_words Classes Granite Phi
+0               32        90.36   88.54
+0               64        82.03   69.53
+0               100       79.58   59.50
+16              32        77.60   65.89
+16              64        68.10   53.26
+16              100       58.25   40.42
+64              32        41.67   34.90
+64              64        33.85   25.39
+64              100       24.67   19.25

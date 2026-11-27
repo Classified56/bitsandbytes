@@ -1,0 +1,18 @@
+MedQuAD ground-truth prompt classification / 256 input tokens
+Classes Samples Train Dev Test Chance_pct Status
+20      160     80    40  40   5.00       exploratory nested subset
+50      400     200   100 100  2.00       exploratory nested subset
+100     800     400   200 200  1.00       primary fixed cohort
+
+Model    Classes Exact_mean_pct Exact_SD_pp Kernel_mean_pct Kernel_SD_pp Drop_pp
+granite       20          35.00        3.54           23.00         1.12   12.00
+granite       50          17.80        0.45           14.80         2.17    3.00
+granite      100          13.70        0.57           10.20         1.68    3.50
+phi           20          24.50        4.47           15.00         3.95    9.50
+phi           50          12.60        2.30            9.40         2.61    3.20
+phi          100           8.80        1.35            6.90         1.75    1.90
+
+Five training seeds; same split and MLP settings for both feature types.
+All models are official BF16. Phi differs from the prior Q4_K_M pilot.
+Per class: 4 train / 2 dev / 2 test unique questions.
+Kernel counts are ideal transforms of routing ground truth, without counter noise.

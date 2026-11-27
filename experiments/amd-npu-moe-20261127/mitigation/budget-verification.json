@@ -1,0 +1,632 @@
+{
+  "formula": "min(A, floor((A+E*(B-1))/B))",
+  "exhaustive": {
+    "tokens_range_inclusive": [
+      0,
+      8
+    ],
+    "experts_range_inclusive": [
+      1,
+      6
+    ],
+    "block_sizes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      32
+    ],
+    "topk": "all integer top-k assignment totals, 0 through E",
+    "valid_load_vectors": 159018,
+    "bound_checks": 954108,
+    "parameter_groups": 1332,
+    "groups_with_tight_bound": 1184,
+    "groups_with_conservative_bound": 148,
+    "passed": true
+  },
+  "historical": [
+    {
+      "model": "Granite",
+      "input_tokens": 51,
+      "real_segments": 737,
+      "fixed_budget_segments": 1032,
+      "extra_segment_percent": 40.02713704206242,
+      "old_baseline_commands": 1474,
+      "same_projection_fixed_commands": 2064,
+      "per_layer": [
+        {
+          "layer": 0,
+          "assignments": 408,
+          "real_segments": 31,
+          "public_budget": 43,
+          "extra_segments": 12
+        },
+        {
+          "layer": 1,
+          "assignments": 408,
+          "real_segments": 26,
+          "public_budget": 43,
+          "extra_segments": 17
+        },
+        {
+          "layer": 2,
+          "assignments": 408,
+          "real_segments": 32,
+          "public_budget": 43,
+          "extra_segments": 11
+        },
+        {
+          "layer": 3,
+          "assignments": 408,
+          "real_segments": 30,
+          "public_budget": 43,
+          "extra_segments": 13
+        },
+        {
+          "layer": 4,
+          "assignments": 408,
+          "real_segments": 30,
+          "public_budget": 43,
+          "extra_segments": 13
+        },
+        {
+          "layer": 5,
+          "assignments": 408,
+          "real_segments": 32,
+          "public_budget": 43,
+          "extra_segments": 11
+        },
+        {
+          "layer": 6,
+          "assignments": 408,
+          "real_segments": 30,
+          "public_budget": 43,
+          "extra_segments": 13
+        },
+        {
+          "layer": 7,
+          "assignments": 408,
+          "real_segments": 29,
+          "public_budget": 43,
+          "extra_segments": 14
+        },
+        {
+          "layer": 8,
+          "assignments": 408,
+          "real_segments": 31,
+          "public_budget": 43,
+          "extra_segments": 12
+        },
+        {
+          "layer": 9,
+          "assignments": 408,
+          "real_segments": 32,
+          "public_budget": 43,
+          "extra_segments": 11
+        },
+        {
+          "layer": 10,
+          "assignments": 408,
+          "real_segments": 31,
+          "public_budget": 43,
+          "extra_segments": 12
+        },
+        {
+          "layer": 11,
+          "assignments": 408,
+          "real_segments": 30,
+          "public_budget": 43,
+          "extra_segments": 13
+        },
+        {
+          "layer": 12,
+          "assignments": 408,
+          "real_segments": 30,
+          "public_budget": 43,
+          "extra_segments": 13
+        },
+        {
+          "layer": 13,
+          "assignments": 408,
+          "real_segments": 32,
+          "public_budget": 43,
+          "extra_segments": 11
+        },
+        {
+          "layer": 14,
+          "assignments": 408,
+          "real_segments": 31,
+          "public_budget": 43,
+          "extra_segments": 12
+        },
+        {
+          "layer": 15,
+          "assignments": 408,
+          "real_segments": 32,
+          "public_budget": 43,
+          "extra_segments": 11
+        },
+        {
+          "layer": 16,
+          "assignments": 408,
+          "real_segments": 29,
+          "public_budget": 43,
+          "extra_segments": 14
+        },
+        {
+          "layer": 17,
+          "assignments": 408,
+          "real_segments": 30,
+          "public_budget": 43,
+          "extra_segments": 13
+        },
+        {
+          "layer": 18,
+          "assignments": 408,
+          "real_segments": 29,
+          "public_budget": 43,
+          "extra_segments": 14
+        },
+        {
+          "layer": 19,
+          "assignments": 408,
+          "real_segments": 31,
+          "public_budget": 43,
+          "extra_segments": 12
+        },
+        {
+          "layer": 20,
+          "assignments": 408,
+          "real_segments": 30,
+          "public_budget": 43,
+          "extra_segments": 13
+        },
+        {
+          "layer": 21,
+          "assignments": 408,
+          "real_segments": 34,
+          "public_budget": 43,
+          "extra_segments": 9
+        },
+        {
+          "layer": 22,
+          "assignments": 408,
+          "real_segments": 31,
+          "public_budget": 43,
+          "extra_segments": 12
+        },
+        {
+          "layer": 23,
+          "assignments": 408,
+          "real_segments": 34,
+          "public_budget": 43,
+          "extra_segments": 9
+        }
+      ]
+    },
+    {
+      "model": "Granite",
+      "input_tokens": 256,
+      "real_segments": 1891,
+      "fixed_budget_segments": 2280,
+      "extra_segment_percent": 20.571126388154415,
+      "old_baseline_commands": 3782,
+      "same_projection_fixed_commands": 4560,
+      "per_layer": [
+        {
+          "layer": 0,
+          "assignments": 2048,
+          "real_segments": 80,
+          "public_budget": 95,
+          "extra_segments": 15
+        },
+        {
+          "layer": 1,
+          "assignments": 2048,
+          "real_segments": 74,
+          "public_budget": 95,
+          "extra_segments": 21
+        },
+        {
+          "layer": 2,
+          "assignments": 2048,
+          "real_segments": 75,
+          "public_budget": 95,
+          "extra_segments": 20
+        },
+        {
+          "layer": 3,
+          "assignments": 2048,
+          "real_segments": 78,
+          "public_budget": 95,
+          "extra_segments": 17
+        },
+        {
+          "layer": 4,
+          "assignments": 2048,
+          "real_segments": 77,
+          "public_budget": 95,
+          "extra_segments": 18
+        },
+        {
+          "layer": 5,
+          "assignments": 2048,
+          "real_segments": 78,
+          "public_budget": 95,
+          "extra_segments": 17
+        },
+        {
+          "layer": 6,
+          "assignments": 2048,
+          "real_segments": 76,
+          "public_budget": 95,
+          "extra_segments": 19
+        },
+        {
+          "layer": 7,
+          "assignments": 2048,
+          "real_segments": 76,
+          "public_budget": 95,
+          "extra_segments": 19
+        },
+        {
+          "layer": 8,
+          "assignments": 2048,
+          "real_segments": 83,
+          "public_budget": 95,
+          "extra_segments": 12
+        },
+        {
+          "layer": 9,
+          "assignments": 2048,
+          "real_segments": 80,
+          "public_budget": 95,
+          "extra_segments": 15
+        },
+        {
+          "layer": 10,
+          "assignments": 2048,
+          "real_segments": 78,
+          "public_budget": 95,
+          "extra_segments": 17
+        },
+        {
+          "layer": 11,
+          "assignments": 2048,
+          "real_segments": 79,
+          "public_budget": 95,
+          "extra_segments": 16
+        },
+        {
+          "layer": 12,
+          "assignments": 2048,
+          "real_segments": 83,
+          "public_budget": 95,
+          "extra_segments": 12
+        },
+        {
+          "layer": 13,
+          "assignments": 2048,
+          "real_segments": 79,
+          "public_budget": 95,
+          "extra_segments": 16
+        },
+        {
+          "layer": 14,
+          "assignments": 2048,
+          "real_segments": 82,
+          "public_budget": 95,
+          "extra_segments": 13
+        },
+        {
+          "layer": 15,
+          "assignments": 2048,
+          "real_segments": 81,
+          "public_budget": 95,
+          "extra_segments": 14
+        },
+        {
+          "layer": 16,
+          "assignments": 2048,
+          "real_segments": 82,
+          "public_budget": 95,
+          "extra_segments": 13
+        },
+        {
+          "layer": 17,
+          "assignments": 2048,
+          "real_segments": 80,
+          "public_budget": 95,
+          "extra_segments": 15
+        },
+        {
+          "layer": 18,
+          "assignments": 2048,
+          "real_segments": 77,
+          "public_budget": 95,
+          "extra_segments": 18
+        },
+        {
+          "layer": 19,
+          "assignments": 2048,
+          "real_segments": 78,
+          "public_budget": 95,
+          "extra_segments": 17
+        },
+        {
+          "layer": 20,
+          "assignments": 2048,
+          "real_segments": 77,
+          "public_budget": 95,
+          "extra_segments": 18
+        },
+        {
+          "layer": 21,
+          "assignments": 2048,
+          "real_segments": 81,
+          "public_budget": 95,
+          "extra_segments": 14
+        },
+        {
+          "layer": 22,
+          "assignments": 2048,
+          "real_segments": 79,
+          "public_budget": 95,
+          "extra_segments": 16
+        },
+        {
+          "layer": 23,
+          "assignments": 2048,
+          "real_segments": 78,
+          "public_budget": 95,
+          "extra_segments": 17
+        }
+      ]
+    },
+    {
+      "model": "Phi",
+      "input_tokens": 256,
+      "real_segments": 737,
+      "fixed_budget_segments": 963,
+      "extra_segment_percent": 30.664857530529165,
+      "old_baseline_commands": 2211,
+      "same_projection_fixed_commands": 2889,
+      "per_layer": [
+        {
+          "layer": 0,
+          "assignments": 512,
+          "real_segments": 22,
+          "public_budget": 31,
+          "extra_segments": 9
+        },
+        {
+          "layer": 1,
+          "assignments": 512,
+          "real_segments": 23,
+          "public_budget": 31,
+          "extra_segments": 8
+        },
+        {
+          "layer": 2,
+          "assignments": 512,
+          "real_segments": 21,
+          "public_budget": 31,
+          "extra_segments": 10
+        },
+        {
+          "layer": 3,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 4,
+          "assignments": 512,
+          "real_segments": 21,
+          "public_budget": 31,
+          "extra_segments": 10
+        },
+        {
+          "layer": 5,
+          "assignments": 512,
+          "real_segments": 21,
+          "public_budget": 31,
+          "extra_segments": 10
+        },
+        {
+          "layer": 6,
+          "assignments": 512,
+          "real_segments": 21,
+          "public_budget": 31,
+          "extra_segments": 10
+        },
+        {
+          "layer": 7,
+          "assignments": 512,
+          "real_segments": 21,
+          "public_budget": 31,
+          "extra_segments": 10
+        },
+        {
+          "layer": 8,
+          "assignments": 512,
+          "real_segments": 25,
+          "public_budget": 31,
+          "extra_segments": 6
+        },
+        {
+          "layer": 9,
+          "assignments": 512,
+          "real_segments": 25,
+          "public_budget": 31,
+          "extra_segments": 6
+        },
+        {
+          "layer": 10,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 11,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 12,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 13,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 14,
+          "assignments": 512,
+          "real_segments": 27,
+          "public_budget": 31,
+          "extra_segments": 4
+        },
+        {
+          "layer": 15,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 16,
+          "assignments": 512,
+          "real_segments": 23,
+          "public_budget": 31,
+          "extra_segments": 8
+        },
+        {
+          "layer": 17,
+          "assignments": 512,
+          "real_segments": 22,
+          "public_budget": 31,
+          "extra_segments": 9
+        },
+        {
+          "layer": 18,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 19,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 20,
+          "assignments": 512,
+          "real_segments": 25,
+          "public_budget": 31,
+          "extra_segments": 6
+        },
+        {
+          "layer": 21,
+          "assignments": 512,
+          "real_segments": 23,
+          "public_budget": 31,
+          "extra_segments": 8
+        },
+        {
+          "layer": 22,
+          "assignments": 512,
+          "real_segments": 26,
+          "public_budget": 31,
+          "extra_segments": 5
+        },
+        {
+          "layer": 23,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 24,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 25,
+          "assignments": 512,
+          "real_segments": 25,
+          "public_budget": 31,
+          "extra_segments": 6
+        },
+        {
+          "layer": 26,
+          "assignments": 512,
+          "real_segments": 27,
+          "public_budget": 31,
+          "extra_segments": 4
+        },
+        {
+          "layer": 27,
+          "assignments": 512,
+          "real_segments": 23,
+          "public_budget": 31,
+          "extra_segments": 8
+        },
+        {
+          "layer": 28,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 29,
+          "assignments": 512,
+          "real_segments": 24,
+          "public_budget": 31,
+          "extra_segments": 7
+        },
+        {
+          "layer": 30,
+          "assignments": 512,
+          "real_segments": 26,
+          "public_budget": 31,
+          "extra_segments": 5
+        },
+        {
+          "layer": 31,
+          "assignments": 2,
+          "real_segments": 2,
+          "public_budget": 2,
+          "extra_segments": 0
+        }
+      ],
+      "fused_gate_up_real_commands": 1474,
+      "fused_gate_up_fixed_commands": 1926,
+      "fused_fixed_vs_old_command_percent": -12.890094979647216
+    }
+  ],
+  "notes": [
+    "Command/segment counts are theoretical overhead, not measured latency.",
+    "The fixed budget uses public actual FFN position count per layer.",
+    "Phi's final FFN has one position due to llama.cpp output pruning.",
+    "A Phi 51-token marked expert trace is unavailable in the local archive."
+  ]
+}

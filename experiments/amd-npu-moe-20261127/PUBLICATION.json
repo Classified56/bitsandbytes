@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-27",
+  "branch": "shadow_outlier",
+  "package": "experiments/amd-npu-moe-20261127",
+  "source_projects": [
+    "amd-mitigation-20261127",
+    "amd-prefill-extension-20261127",
+    "amd-prompt-classification-20261127",
+    "medical-calibration-20261127",
+    "medquad-ground-truth-20261127"
+  ],
+  "source_file_count": 415,
+  "modified_code_and_documentation": [
+    "traces/granite-51-activity/capture.py",
+    "traces/granite-51-activity/workload.py",
+    "traces/granite-51-detail/capture.py",
+    "traces/granite-51-detail/workload.py",
+    "traces/granite-256/capture.py",
+    "traces/granite-256/workload.py",
+    "traces/phi-256/README.txt",
+    "traces/phi-256/capture.py",
+    "traces/phi-256/workload.py",
+    "mitigation/code/capture_phi_trace.py",
+    "mitigation/code/capture_trace.py",
+    "mitigation/code/check_budget.py",
+    "mitigation/code/granite_trace.py",
+    "mitigation/code/granite_worker.py",
+    "mitigation/code/phi_worker.py",
+    "mitigation/code/run_benchmarks.py",
+    "classification/synthetic/README.txt",
+    "classification/synthetic/code/granite_gt.py",
+    "classification/natural/code/collect.py",
+    "classification/natural/code/prepare.py",
+    "classification/controlled/README.txt",
+    "classification/controlled/code/collect.py",
+    "classification/controlled/code/prepare.py"
+  ],
+  "changes": [
+    "Configurable runtime/checkpoint/output paths",
+    "Recorded model revisions pinned in recollection scripts",
+    "Natural cohort sibling reference updated for new structure",
+    "Original numerical records and frozen datasets preserved byte-for-byte"
+  ],
+  "omitted": "provenance/omitted.json",
+  "licenses": "THIRD_PARTY_NOTICES.md"
+}

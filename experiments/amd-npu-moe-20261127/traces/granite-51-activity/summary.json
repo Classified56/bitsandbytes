@@ -1,0 +1,15 @@
+{
+  "samples": 461284,
+  "duration_s": 4.620601495,
+  "queries_per_s": 99832.02414212958,
+  "errors": 0,
+  "contexts": 2,
+  "prefill_ms": 1339.3271290000002,
+  "submissions": 1474,
+  "completions": 1474,
+  "max_pending": 1,
+  "max_ioctl_ms": 1.969467,
+  "median_interval_us": 10.0,
+  "first_token": 322,
+  "pid": 456998
+}

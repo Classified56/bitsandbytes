@@ -1,0 +1,48 @@
+{
+  "prefill_ms": 1345.948138,
+  "layers": 24,
+  "nonempty_experts": 715,
+  "nonempty_experts_per_layer": {
+    "0": 31,
+    "1": 23,
+    "2": 27,
+    "3": 29,
+    "4": 30,
+    "5": 30,
+    "6": 30,
+    "7": 29,
+    "8": 30,
+    "9": 32,
+    "10": 31,
+    "11": 30,
+    "12": 30,
+    "13": 30,
+    "14": 31,
+    "15": 31,
+    "16": 29,
+    "17": 30,
+    "18": 28,
+    "19": 30,
+    "20": 30,
+    "21": 32,
+    "22": 30,
+    "23": 32
+  },
+  "commands": 1474,
+  "observed_completion_increments": 1474,
+  "single_completion_samples": 1474,
+  "max_completion_increment_per_sample": 1,
+  "timing_matches_to_single_owned_call": 1474,
+  "context_projection_timing_matches": {
+    "1024x1024": {
+      "1": 737
+    },
+    "512x1024": {
+      "2": 737
+    }
+  },
+  "expert_ms_median": 1.737284,
+  "expert_ms_min": 1.667343,
+  "expert_ms_max": 3.699212,
+  "note": "Layer and expert labels are owned-process instrumentation, not inferred from driver counters."
+}

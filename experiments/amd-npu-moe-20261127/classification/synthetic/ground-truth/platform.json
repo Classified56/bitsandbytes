@@ -1,0 +1,1 @@
+{"platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39", "python": "3.12.3", "torch": "2.11.0+cpu", "transformers": "4.57.1", "numpy": "2.2.6", "acquisition_device": "CPU", "npu_runtime_initialized": false}

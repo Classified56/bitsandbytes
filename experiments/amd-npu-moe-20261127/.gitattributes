@@ -1,0 +1,17 @@
+*.bin.gz binary
+*.pt binary
+*.npz binary
+*.npy binary
+*.png binary
+*.pdf binary
+*.tar.gz binary
+*.log whitespace=-blank-at-eof
+# Retain exact acquisition bytes, including CSV CRLF and raw stdout spacing.
+*.csv -text whitespace=cr-at-eol
+*.log -whitespace
+third_party/* -whitespace
+*.jsonl linguist-generated=true
+*.csv linguist-generated=true
+*.log linguist-generated=true
+classification/**/dataset.json linguist-generated=true
+classification/controlled/selected_dataset.json linguist-generated=true

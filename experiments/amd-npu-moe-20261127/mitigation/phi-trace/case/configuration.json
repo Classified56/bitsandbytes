@@ -1,0 +1,25 @@
+{
+  "mode": "fixed32",
+  "output": "/mnt/lexar-ssd/tianhong/amd-mitigation-20261127/phi-trace/case",
+  "lengths": [
+    256
+  ],
+  "warmups": 1,
+  "runs": 1,
+  "threads": 4,
+  "seed": 20261127,
+  "runner": "/mnt/lexar-ssd/tianhong/amd-mitigation-20261127/code/phi_runner.so",
+  "phi_root": "/mnt/lexar-ssd/tianhong/slotted-perf-nov26/phi",
+  "prompt_file": null,
+  "model": "Phi-mini-MoE Q4_K_M",
+  "pid": 467324,
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "expert_arithmetic": "BF16 fused gate/up and down via ExpertNpu",
+  "torch_version": "2.11.0+cpu",
+  "final_ffn_positions": 1
+}

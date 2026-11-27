@@ -1,0 +1,3 @@
+{"model": "phi", "reference_words": 0, "classes": 32, "dev_mean_pct": 88.54166666666667, "dev_seed_accuracies": [89.0625, 91.40625, 85.15625]}
+{"model": "phi", "reference_words": 0, "classes": 64, "dev_mean_pct": 69.53125, "dev_seed_accuracies": [70.703125, 69.921875, 67.96875]}
+{"model": "phi", "reference_words": 0, "classes": 100, "dev_mean_pct": 59.500000874201454, "dev_seed_accuracies": [60.25000214576721, 58.49999785423279, 59.75000262260437]}

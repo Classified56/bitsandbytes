@@ -1,0 +1,2492 @@
+{
+  "traces/granite-51-activity/README.txt": {
+    "source": "amd-prefill-extension-20261127/trace/README.txt",
+    "source_sha256": "d952f9d3ddc1bbd13132df723e6e0870f422c7914e070e66e1f6dd8e66b98c67",
+    "published_sha256": "d952f9d3ddc1bbd13132df723e6e0870f422c7914e070e66e1f6dd8e66b98c67",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/capture.py": {
+    "source": "amd-prefill-extension-20261127/trace/capture.py",
+    "source_sha256": "ec6ed1d4293364f9aad11c2f7bfa850807560f91e90545accc1e9f2d01fa81b5",
+    "published_sha256": "156c403e1735fa13f4d8c443e077b12171d5856178cda3ff8957750196a0733f",
+    "path_or_documentation_adapted": true
+  },
+  "traces/granite-51-activity/plot_trace.py": {
+    "source": "amd-prefill-extension-20261127/trace/plot_trace.py",
+    "source_sha256": "3e7aea2899bc9d8af3171e74775507512075d815fed27495e6a6e0f615f0cd4b",
+    "published_sha256": "3e7aea2899bc9d8af3171e74775507512075d815fed27495e6a6e0f615f0cd4b",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/prefill.json": {
+    "source": "amd-prefill-extension-20261127/trace/prefill.json",
+    "source_sha256": "ce40b065fe3cccc5269f7a88be977d1e7ece56c4b7c08474b2fe4323ef71baa8",
+    "published_sha256": "ce40b065fe3cccc5269f7a88be977d1e7ece56c4b7c08474b2fe4323ef71baa8",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/ready.json": {
+    "source": "amd-prefill-extension-20261127/trace/ready.json",
+    "source_sha256": "0b3292d1506f1bf1603bc352f62999cd8bca2dbc5292f2ae1bc6490589186bbb",
+    "published_sha256": "0b3292d1506f1bf1603bc352f62999cd8bca2dbc5292f2ae1bc6490589186bbb",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/sample_hwctx.c": {
+    "source": "amd-prefill-extension-20261127/trace/sample_hwctx.c",
+    "source_sha256": "e73ebd1e5e3525e51a7d59a36aff0d5112749a2e37eb57fd7d73de0d201cf53b",
+    "published_sha256": "e73ebd1e5e3525e51a7d59a36aff0d5112749a2e37eb57fd7d73de0d201cf53b",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/sampler.log": {
+    "source": "amd-prefill-extension-20261127/trace/sampler.log",
+    "source_sha256": "3f7c4b64d5b71ddb936c71455c4c8dc41be79e77645394197c9c70f61584294c",
+    "published_sha256": "3f7c4b64d5b71ddb936c71455c4c8dc41be79e77645394197c9c70f61584294c",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/samples.bin.gz": {
+    "source": "amd-prefill-extension-20261127/trace/samples.bin.gz",
+    "source_sha256": "22f888767c264100b60f58fbaaa74261fde285dd6a7596a03a2c39b029ef812c",
+    "published_sha256": "22f888767c264100b60f58fbaaa74261fde285dd6a7596a03a2c39b029ef812c",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/summary.json": {
+    "source": "amd-prefill-extension-20261127/trace/summary.json",
+    "source_sha256": "a3dcd269899cf3c132f9af52a180a025bf24e2e5768962e0073ea515d681bc19",
+    "published_sha256": "a3dcd269899cf3c132f9af52a180a025bf24e2e5768962e0073ea515d681bc19",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/timeline.pdf": {
+    "source": "amd-prefill-extension-20261127/trace/timeline.pdf",
+    "source_sha256": "0584b559dd84ff28c0998efff6fe2d0dff7381580489d8d5d941edfa323bc6d2",
+    "published_sha256": "0584b559dd84ff28c0998efff6fe2d0dff7381580489d8d5d941edfa323bc6d2",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/timeline.png": {
+    "source": "amd-prefill-extension-20261127/trace/timeline.png",
+    "source_sha256": "bdb2ef86a5f50b4538dbe1fcd965ac396558a64fddd5dcc2f2bf28e0087d6843",
+    "published_sha256": "bdb2ef86a5f50b4538dbe1fcd965ac396558a64fddd5dcc2f2bf28e0087d6843",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/workload.log": {
+    "source": "amd-prefill-extension-20261127/trace/workload.log",
+    "source_sha256": "7884c26388b96f9677973b6a783b930ba0edea021d00b9dad6ebc7a16498849d",
+    "published_sha256": "7884c26388b96f9677973b6a783b930ba0edea021d00b9dad6ebc7a16498849d",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-activity/workload.py": {
+    "source": "amd-prefill-extension-20261127/trace/workload.py",
+    "source_sha256": "83b72bc49f95d8ab0374ca2337b7d8f51dc047b6cc8fb4db44724acc2b24edf4",
+    "published_sha256": "73e1f89cf61fb8bcdb622cd83a64b758669d6386ce5268ffea7d6572c168c54c",
+    "path_or_documentation_adapted": true
+  },
+  "traces/granite-51-detail/README.txt": {
+    "source": "amd-prefill-extension-20261127/trace-detail/README.txt",
+    "source_sha256": "d6ee47c29be38a28836a01256568073906e9c6f2fa95d3c473d46d0a74ced1a0",
+    "published_sha256": "d6ee47c29be38a28836a01256568073906e9c6f2fa95d3c473d46d0a74ced1a0",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/analyze_detail.py": {
+    "source": "amd-prefill-extension-20261127/trace-detail/analyze_detail.py",
+    "source_sha256": "67017bfbe2571a388521bf01cf97c7f3974bd0f3d9682b90dcf07d69e6d6d727",
+    "published_sha256": "67017bfbe2571a388521bf01cf97c7f3974bd0f3d9682b90dcf07d69e6d6d727",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/capture.py": {
+    "source": "amd-prefill-extension-20261127/trace-detail/capture.py",
+    "source_sha256": "ec6ed1d4293364f9aad11c2f7bfa850807560f91e90545accc1e9f2d01fa81b5",
+    "published_sha256": "156c403e1735fa13f4d8c443e077b12171d5856178cda3ff8957750196a0733f",
+    "path_or_documentation_adapted": true
+  },
+  "traces/granite-51-detail/detail.png": {
+    "source": "amd-prefill-extension-20261127/trace-detail/detail.png",
+    "source_sha256": "c1b681c0e3e75a60af2b4906c3cee9ef8f6f066a9feed6267310a642718eae52",
+    "published_sha256": "c1b681c0e3e75a60af2b4906c3cee9ef8f6f066a9feed6267310a642718eae52",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/kernel_time_summary.json": {
+    "source": "amd-prefill-extension-20261127/trace-detail/kernel_time_summary.json",
+    "source_sha256": "70343ec41228e534fc0a98110c101c1fef33e64279d0ab017c2c0baf11c42711",
+    "published_sha256": "70343ec41228e534fc0a98110c101c1fef33e64279d0ab017c2c0baf11c42711",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/kernel_times.csv": {
+    "source": "amd-prefill-extension-20261127/trace-detail/kernel_times.csv",
+    "source_sha256": "4cc807ad8cd49958cf557b7fd637fdfb9b9f2283b8c135775ee0d2b4631a6445",
+    "published_sha256": "4cc807ad8cd49958cf557b7fd637fdfb9b9f2283b8c135775ee0d2b4631a6445",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/kernel_times.py": {
+    "source": "amd-prefill-extension-20261127/trace-detail/kernel_times.py",
+    "source_sha256": "365f8d44de74f2bce1aaf1ca62650a212e0edb0cb31bd4990c41e328ef5dda16",
+    "published_sha256": "365f8d44de74f2bce1aaf1ca62650a212e0edb0cb31bd4990c41e328ef5dda16",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/layer0_kernel_times.txt": {
+    "source": "amd-prefill-extension-20261127/trace-detail/layer0_kernel_times.txt",
+    "source_sha256": "a3021b05f5f721011a4776d019bd305ce915afa90703b4ff7a4b712b127c81eb",
+    "published_sha256": "a3021b05f5f721011a4776d019bd305ce915afa90703b4ff7a4b712b127c81eb",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/markers.json": {
+    "source": "amd-prefill-extension-20261127/trace-detail/markers.json",
+    "source_sha256": "250e6afb9d653401b74d23da8cc9bd542362839361d137faffb8221c184b05c4",
+    "published_sha256": "250e6afb9d653401b74d23da8cc9bd542362839361d137faffb8221c184b05c4",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/prefill.json": {
+    "source": "amd-prefill-extension-20261127/trace-detail/prefill.json",
+    "source_sha256": "ceeaab7d1c2de4744672d47ec6fdfd1d92a8f5ad5ae0a1fbf19107bacae33681",
+    "published_sha256": "ceeaab7d1c2de4744672d47ec6fdfd1d92a8f5ad5ae0a1fbf19107bacae33681",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/ready.json": {
+    "source": "amd-prefill-extension-20261127/trace-detail/ready.json",
+    "source_sha256": "9bce8b8877a06b64efa3e0a518d5abeed23c8161dd6af24d22c6c6f594f6fc7a",
+    "published_sha256": "9bce8b8877a06b64efa3e0a518d5abeed23c8161dd6af24d22c6c6f594f6fc7a",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/sample_hwctx.c": {
+    "source": "amd-prefill-extension-20261127/trace-detail/sample_hwctx.c",
+    "source_sha256": "e73ebd1e5e3525e51a7d59a36aff0d5112749a2e37eb57fd7d73de0d201cf53b",
+    "published_sha256": "e73ebd1e5e3525e51a7d59a36aff0d5112749a2e37eb57fd7d73de0d201cf53b",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/sampler.log": {
+    "source": "amd-prefill-extension-20261127/trace-detail/sampler.log",
+    "source_sha256": "1435ce10301dc585ca4ae1e8fa9fc56e8624102606413bd0dff4b1c8c8596699",
+    "published_sha256": "1435ce10301dc585ca4ae1e8fa9fc56e8624102606413bd0dff4b1c8c8596699",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/samples.bin.gz": {
+    "source": "amd-prefill-extension-20261127/trace-detail/samples.bin.gz",
+    "source_sha256": "58af830dfae5b4b2b19a21122e60cb7ab1c7a74cec7fdc6bcd547cd0d4f5d4b4",
+    "published_sha256": "58af830dfae5b4b2b19a21122e60cb7ab1c7a74cec7fdc6bcd547cd0d4f5d4b4",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/summary.json": {
+    "source": "amd-prefill-extension-20261127/trace-detail/summary.json",
+    "source_sha256": "b63f87667c6adea88ae4be2f79d13bf543b46bda6c720f040c4fdbfb625b699e",
+    "published_sha256": "b63f87667c6adea88ae4be2f79d13bf543b46bda6c720f040c4fdbfb625b699e",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-51-detail/workload.py": {
+    "source": "amd-prefill-extension-20261127/trace-detail/workload.py",
+    "source_sha256": "b98e5f1d7bce6e46baa2af048ad78ef78e4191e341a2291a798e3bc7060158bb",
+    "published_sha256": "5e1735af5c80d542815bd0152469296f652261612330149d0994eecc8a7ff74b",
+    "path_or_documentation_adapted": true
+  },
+  "traces/granite-256/FINAL_RESULTS.txt": {
+    "source": "amd-prefill-extension-20261127/trace-256/FINAL_RESULTS.txt",
+    "source_sha256": "910c166136541dfa4657060ad5ef359ae17857fa61c852a9a2a197aa731afd5f",
+    "published_sha256": "910c166136541dfa4657060ad5ef359ae17857fa61c852a9a2a197aa731afd5f",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/README.txt": {
+    "source": "amd-prefill-extension-20261127/trace-256/README.txt",
+    "source_sha256": "eccae12d757ba41d47c9b80002e6ff819128b510993cfa735e49441e832743bb",
+    "published_sha256": "eccae12d757ba41d47c9b80002e6ff819128b510993cfa735e49441e832743bb",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/analyze_bins.py": {
+    "source": "amd-prefill-extension-20261127/trace-256/analyze_bins.py",
+    "source_sha256": "8097d7d17c9d27d822ae9360a120b3592dd6ad522eae1a0302ffb806510af994",
+    "published_sha256": "8097d7d17c9d27d822ae9360a120b3592dd6ad522eae1a0302ffb806510af994",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/capture.py": {
+    "source": "amd-prefill-extension-20261127/trace-256/capture.py",
+    "source_sha256": "ec6ed1d4293364f9aad11c2f7bfa850807560f91e90545accc1e9f2d01fa81b5",
+    "published_sha256": "156c403e1735fa13f4d8c443e077b12171d5856178cda3ff8957750196a0733f",
+    "path_or_documentation_adapted": true
+  },
+  "traces/granite-256/completion_events.json": {
+    "source": "amd-prefill-extension-20261127/trace-256/completion_events.json",
+    "source_sha256": "2d715d24e4da976308c5f3d94669c407f5201b1cf07de68cb7a6784bab42b9b2",
+    "published_sha256": "2d715d24e4da976308c5f3d94669c407f5201b1cf07de68cb7a6784bab42b9b2",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/expert_token_ranges.csv": {
+    "source": "amd-prefill-extension-20261127/trace-256/expert_token_ranges.csv",
+    "source_sha256": "8a1c8beb4489cc3042749462923bea179ca2d14240f347b8d3bd6bae777bae16",
+    "published_sha256": "8a1c8beb4489cc3042749462923bea179ca2d14240f347b8d3bd6bae777bae16",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/input.json": {
+    "source": "amd-prefill-extension-20261127/trace-256/input.json",
+    "source_sha256": "e1797ecfbe15f6fea6bca8a0020927addea66b9b2f2c35e8f41d99cfed0d1990",
+    "published_sha256": "e1797ecfbe15f6fea6bca8a0020927addea66b9b2f2c35e8f41d99cfed0d1990",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/markers.json": {
+    "source": "amd-prefill-extension-20261127/trace-256/markers.json",
+    "source_sha256": "8408ff15f11a240ab4a351673246cc6fc4c78850483fbd6415b2569b7299e51d",
+    "published_sha256": "8408ff15f11a240ab4a351673246cc6fc4c78850483fbd6415b2569b7299e51d",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/prefill.json": {
+    "source": "amd-prefill-extension-20261127/trace-256/prefill.json",
+    "source_sha256": "f009cad67b9a47054f428753417eb51bc8b858597df7fe27c85e3987678d7f4e",
+    "published_sha256": "f009cad67b9a47054f428753417eb51bc8b858597df7fe27c85e3987678d7f4e",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/ready.json": {
+    "source": "amd-prefill-extension-20261127/trace-256/ready.json",
+    "source_sha256": "f95ce0671638691fe0865d4de64771eb32fb11030ca6b575d3149aca9a1b1fa9",
+    "published_sha256": "f95ce0671638691fe0865d4de64771eb32fb11030ca6b575d3149aca9a1b1fa9",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/sample_hwctx.c": {
+    "source": "amd-prefill-extension-20261127/trace-256/sample_hwctx.c",
+    "source_sha256": "e73ebd1e5e3525e51a7d59a36aff0d5112749a2e37eb57fd7d73de0d201cf53b",
+    "published_sha256": "e73ebd1e5e3525e51a7d59a36aff0d5112749a2e37eb57fd7d73de0d201cf53b",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/sampler.log": {
+    "source": "amd-prefill-extension-20261127/trace-256/sampler.log",
+    "source_sha256": "f72d03842450131b3fb77c59655e4b3459348555de65da915c8aca3c2421ca72",
+    "published_sha256": "f72d03842450131b3fb77c59655e4b3459348555de65da915c8aca3c2421ca72",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/samples.bin.gz": {
+    "source": "amd-prefill-extension-20261127/trace-256/samples.bin.gz",
+    "source_sha256": "bf137c2045ca2eb21cd81bb25687102cfbfeacf4021d8a7b366adfa507098910",
+    "published_sha256": "bf137c2045ca2eb21cd81bb25687102cfbfeacf4021d8a7b366adfa507098910",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/summary.json": {
+    "source": "amd-prefill-extension-20261127/trace-256/summary.json",
+    "source_sha256": "dfcb96c2d8038c2f125bae275bea6019d242655e4633a6ac0139a31d3ba6b87a",
+    "published_sha256": "dfcb96c2d8038c2f125bae275bea6019d242655e4633a6ac0139a31d3ba6b87a",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/token_ranges.png": {
+    "source": "amd-prefill-extension-20261127/trace-256/token_ranges.png",
+    "source_sha256": "1d021f3f723e760ae332c6c3f5b0a8920f5be1162b4dfcfc45a6104cbd2802a5",
+    "published_sha256": "1d021f3f723e760ae332c6c3f5b0a8920f5be1162b4dfcfc45a6104cbd2802a5",
+    "path_or_documentation_adapted": false
+  },
+  "traces/granite-256/workload.py": {
+    "source": "amd-prefill-extension-20261127/trace-256/workload.py",
+    "source_sha256": "448fbe0ccd48bee9c8f3a7be8fb912c5050ce78a44772134b2d95663624235a0",
+    "published_sha256": "784b1140c1072b8ac976a6a72267d9a058a3143dccc2ef06280b59658685cd4e",
+    "path_or_documentation_adapted": true
+  },
+  "traces/phi-256/FINAL_RESULTS.txt": {
+    "source": "amd-prefill-extension-20261127/phi-256/FINAL_RESULTS.txt",
+    "source_sha256": "89f1a2d0e051ef15b9bbff81eb7c8ab355795c84632d5cdb6764b70d9a4d3c34",
+    "published_sha256": "89f1a2d0e051ef15b9bbff81eb7c8ab355795c84632d5cdb6764b70d9a4d3c34",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/README.txt": {
+    "source": "amd-prefill-extension-20261127/phi-256/README.txt",
+    "source_sha256": "ba3f5395c9a001a49b53f418f2094750d871d74bbed54c7b54329400a30eb393",
+    "published_sha256": "ba72a7763c000928c99600d35b8bf75c9992bc9a8ea97a226950384949ebc276",
+    "path_or_documentation_adapted": true
+  },
+  "traces/phi-256/analyze_bins.py": {
+    "source": "amd-prefill-extension-20261127/phi-256/analyze_bins.py",
+    "source_sha256": "599590ffa9fb00013b369908c911cae87987b7cbf741bafc2bb02e58d07b3a3d",
+    "published_sha256": "599590ffa9fb00013b369908c911cae87987b7cbf741bafc2bb02e58d07b3a3d",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/capture.py": {
+    "source": "amd-prefill-extension-20261127/phi-256/capture.py",
+    "source_sha256": "1a822ceb7610dd9920aff535cd36151b3d5fb70bcc6a72af8b5e352ef0b6d2d7",
+    "published_sha256": "9d4f95b0f82ddf1476e7adbd488c4825b62f51a70c04d393deb8f85934b9e29f",
+    "path_or_documentation_adapted": true
+  },
+  "traces/phi-256/completion_events.json": {
+    "source": "amd-prefill-extension-20261127/phi-256/completion_events.json",
+    "source_sha256": "40b22192a2d81502a44edb73b39982a5d1beca48b61ad2f8555b34126a4589a2",
+    "published_sha256": "40b22192a2d81502a44edb73b39982a5d1beca48b61ad2f8555b34126a4589a2",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/expert_token_ranges.csv": {
+    "source": "amd-prefill-extension-20261127/phi-256/expert_token_ranges.csv",
+    "source_sha256": "b7f1249ca4b98755d55d34ff4e26cd5ba900dfb2ec6da502195d8ecb379ec42a",
+    "published_sha256": "b7f1249ca4b98755d55d34ff4e26cd5ba900dfb2ec6da502195d8ecb379ec42a",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/markers.json": {
+    "source": "amd-prefill-extension-20261127/phi-256/markers.json",
+    "source_sha256": "d4fe67daf260e6115f83e78dea5f152d33671bdd9833ad71c583d07e317f0f2b",
+    "published_sha256": "d4fe67daf260e6115f83e78dea5f152d33671bdd9833ad71c583d07e317f0f2b",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/prefill.json": {
+    "source": "amd-prefill-extension-20261127/phi-256/prefill.json",
+    "source_sha256": "adc652554c3250a52f0111d3eadd2e7a04e734b28245c7b9eb0cc8d0580fe08b",
+    "published_sha256": "adc652554c3250a52f0111d3eadd2e7a04e734b28245c7b9eb0cc8d0580fe08b",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/ready.json": {
+    "source": "amd-prefill-extension-20261127/phi-256/ready.json",
+    "source_sha256": "6965a58c19b7b45ee0083b33c4ea22a22918290b061cf0f010263dd653fbc24e",
+    "published_sha256": "6965a58c19b7b45ee0083b33c4ea22a22918290b061cf0f010263dd653fbc24e",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/runner.cpp": {
+    "source": "amd-prefill-extension-20261127/phi-256/runner.cpp",
+    "source_sha256": "b85a64d93bc897e7e7008df34c5fcad7c1d766386f4275233e5a856e58576595",
+    "published_sha256": "b85a64d93bc897e7e7008df34c5fcad7c1d766386f4275233e5a856e58576595",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/sample_hwctx.c": {
+    "source": "amd-prefill-extension-20261127/phi-256/sample_hwctx.c",
+    "source_sha256": "e73ebd1e5e3525e51a7d59a36aff0d5112749a2e37eb57fd7d73de0d201cf53b",
+    "published_sha256": "e73ebd1e5e3525e51a7d59a36aff0d5112749a2e37eb57fd7d73de0d201cf53b",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/sampler.log": {
+    "source": "amd-prefill-extension-20261127/phi-256/sampler.log",
+    "source_sha256": "a65ec5210b9d54d1d4ea31a6f532cf1d10827a6b6477764805b45cc6cf41a301",
+    "published_sha256": "a65ec5210b9d54d1d4ea31a6f532cf1d10827a6b6477764805b45cc6cf41a301",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/samples.bin.gz": {
+    "source": "amd-prefill-extension-20261127/phi-256/samples.bin.gz",
+    "source_sha256": "0a2a5331e5d03953ca83449eeca1b75ba42b29e46513ac07deacee5505e8beb8",
+    "published_sha256": "0a2a5331e5d03953ca83449eeca1b75ba42b29e46513ac07deacee5505e8beb8",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/summary.json": {
+    "source": "amd-prefill-extension-20261127/phi-256/summary.json",
+    "source_sha256": "e3732d6c32cdd72910f55abfe26de4fe1d711ee574c9b286923a76f91793469c",
+    "published_sha256": "e3732d6c32cdd72910f55abfe26de4fe1d711ee574c9b286923a76f91793469c",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/token_ranges.png": {
+    "source": "amd-prefill-extension-20261127/phi-256/token_ranges.png",
+    "source_sha256": "39d8fd9660f49e829f83ed7b8a6f9f1ee7f95286c9a1cf72037b10b084517943",
+    "published_sha256": "39d8fd9660f49e829f83ed7b8a6f9f1ee7f95286c9a1cf72037b10b084517943",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/workload.log": {
+    "source": "amd-prefill-extension-20261127/phi-256/workload.log",
+    "source_sha256": "3f36c36cee013a323ee852f073e822a1a2d34da0cb047968ab4ff0b593e0a7e4",
+    "published_sha256": "3f36c36cee013a323ee852f073e822a1a2d34da0cb047968ab4ff0b593e0a7e4",
+    "path_or_documentation_adapted": false
+  },
+  "traces/phi-256/workload.py": {
+    "source": "amd-prefill-extension-20261127/phi-256/workload.py",
+    "source_sha256": "988dbe55e847dee9279b8cd55eb4c5849a0535ca8d2734445ed44fb7a89b081a",
+    "published_sha256": "9dbccae3d3babec6af82e1f8fbd8d3f44747d16c31ea97c583711b7db911bd3d",
+    "path_or_documentation_adapted": true
+  },
+  "mitigation/FINAL_RESULTS.txt": {
+    "source": "amd-mitigation-20261127/FINAL_RESULTS.txt",
+    "source_sha256": "0605073188ace3d7bb15f3ffe6f4160c118e0782302d03eb9029785ed8ba0838",
+    "published_sha256": "0605073188ace3d7bb15f3ffe6f4160c118e0782302d03eb9029785ed8ba0838",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/PROTOCOL.json": {
+    "source": "amd-mitigation-20261127/PROTOCOL.json",
+    "source_sha256": "d4861f41353a8624d98e52372a63e481c0356397876960bd22448a64add87c7a",
+    "published_sha256": "d4861f41353a8624d98e52372a63e481c0356397876960bd22448a64add87c7a",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/README.txt": {
+    "source": "amd-mitigation-20261127/README.txt",
+    "source_sha256": "1028d3d0990991480d72759e2f0be2104e37b9523ceeab600ad84fc81100a82a",
+    "published_sha256": "1028d3d0990991480d72759e2f0be2104e37b9523ceeab600ad84fc81100a82a",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/code/analyze_phi_trace.py": {
+    "source": "amd-mitigation-20261127/code/analyze_phi_trace.py",
+    "source_sha256": "5396a998638bd76faa621f497fa62141add4278fce6bdee820bd3ba72d100928",
+    "published_sha256": "5396a998638bd76faa621f497fa62141add4278fce6bdee820bd3ba72d100928",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/code/analyze_trace.py": {
+    "source": "amd-mitigation-20261127/code/analyze_trace.py",
+    "source_sha256": "8a1339cf5aea41dfe3067f11d4a6012dc9e848cbd0e99a3ef2f0b6bcd51fe6ef",
+    "published_sha256": "8a1339cf5aea41dfe3067f11d4a6012dc9e848cbd0e99a3ef2f0b6bcd51fe6ef",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/code/capture_phi_trace.py": {
+    "source": "amd-mitigation-20261127/code/capture_phi_trace.py",
+    "source_sha256": "a6e510a7f22fd3aac99e8670cdf95cd025bd7add33ec20df4724437cb45de0c6",
+    "published_sha256": "51357faf4b99bde460ebe08199880f55a619a0a7e1976139f67c7efbd75cce7d",
+    "path_or_documentation_adapted": true
+  },
+  "mitigation/code/capture_trace.py": {
+    "source": "amd-mitigation-20261127/code/capture_trace.py",
+    "source_sha256": "e5a90ec9186ef6f40225c940346bf75df0449d756681ef3fe134bc6f01a4cb6c",
+    "published_sha256": "304d3d47de13c473eaba3f5db7a84920652def864df305c3aac1963e884f1943",
+    "path_or_documentation_adapted": true
+  },
+  "mitigation/code/check_budget.py": {
+    "source": "amd-mitigation-20261127/code/check_budget.py",
+    "source_sha256": "15d231e0638f83afc908038d1727a2afc376e24b8f0aa35dabd39ad98fa7aed0",
+    "published_sha256": "188a24cd4eb4603bb1af02a2acc053a1ab4410cfb94b9c799ab6ee2fa6df7111",
+    "path_or_documentation_adapted": true
+  },
+  "mitigation/code/expert_npu.py": {
+    "source": "amd-mitigation-20261127/code/expert_npu.py",
+    "source_sha256": "32b64f3483bef63078bdcd93a5ab576ec63fe397190198d5babe598e11f87ab1",
+    "published_sha256": "32b64f3483bef63078bdcd93a5ab576ec63fe397190198d5babe598e11f87ab1",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/code/granite_trace.py": {
+    "source": "amd-mitigation-20261127/code/granite_trace.py",
+    "source_sha256": "6796919e13ec5ef8eab00ac771c5aa0cba3b4c0df1397cea62332e0afe711fc4",
+    "published_sha256": "3f4c73f22b171913698cd985b34f286aa71bed3090840c185c6f5367ec0dfd18",
+    "path_or_documentation_adapted": true
+  },
+  "mitigation/code/granite_worker.py": {
+    "source": "amd-mitigation-20261127/code/granite_worker.py",
+    "source_sha256": "34bf601ced69a3b092f79ed7df35da153cf16290dacae38fb1562481d87b1bfc",
+    "published_sha256": "b2afcde61ecdf4ca346e7f4470502abc8db981d04b7db6beed08c67df2d0a056",
+    "path_or_documentation_adapted": true
+  },
+  "mitigation/code/phi_runner.cpp": {
+    "source": "amd-mitigation-20261127/code/phi_runner.cpp",
+    "source_sha256": "e89055f483b504bf599b2cdfb5750893ac72401484efcaabf4fcfc5edc104ade",
+    "published_sha256": "e89055f483b504bf599b2cdfb5750893ac72401484efcaabf4fcfc5edc104ade",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/code/phi_worker.py": {
+    "source": "amd-mitigation-20261127/code/phi_worker.py",
+    "source_sha256": "2f0747223bb51347fc7a1c23eeb2bb8d242936ce25dcf371d231218bca2fc6f2",
+    "published_sha256": "90e38039f4516074c347604ec0f7f148b96da15ac8c01e9fe3d3851d223e04c9",
+    "path_or_documentation_adapted": true
+  },
+  "mitigation/code/run_benchmarks.py": {
+    "source": "amd-mitigation-20261127/code/run_benchmarks.py",
+    "source_sha256": "2c3a926ad00d69162f28ca2857d02bac5206c63ceda3a5a99b5d57bdf3f6f219",
+    "published_sha256": "da09b522d363eaeef34c5f4ba08dd560fd49cdcce22f7bc84265061f92975fd0",
+    "path_or_documentation_adapted": true
+  },
+  "mitigation/code/sample_hwctx.c": {
+    "source": "amd-mitigation-20261127/code/sample_hwctx.c",
+    "source_sha256": "e73ebd1e5e3525e51a7d59a36aff0d5112749a2e37eb57fd7d73de0d201cf53b",
+    "published_sha256": "e73ebd1e5e3525e51a7d59a36aff0d5112749a2e37eb57fd7d73de0d201cf53b",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/code/summarize.py": {
+    "source": "amd-mitigation-20261127/code/summarize.py",
+    "source_sha256": "e591f00489305f1625e32bf15e50cfe46e2bca30cfa6f6549e4436417332477e",
+    "published_sha256": "e591f00489305f1625e32bf15e50cfe46e2bca30cfa6f6549e4436417332477e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/code/verify_scheduler.py": {
+    "source": "amd-mitigation-20261127/code/verify_scheduler.py",
+    "source_sha256": "bcf44da5aee57eb8c8cbf3d40734a8fea77f419bcd2beb139f738f9348b91845",
+    "published_sha256": "bcf44da5aee57eb8c8cbf3d40734a8fea77f419bcd2beb139f738f9348b91845",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/command_sequences.png": {
+    "source": "amd-mitigation-20261127/command_sequences.png",
+    "source_sha256": "43f0c3071fecfe5897542501b9b89e3cd048cf39b5908d6f17258d195c9c80fd",
+    "published_sha256": "43f0c3071fecfe5897542501b9b89e3cd048cf39b5908d6f17258d195c9c80fd",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/correctness.json": {
+    "source": "amd-mitigation-20261127/correctness.json",
+    "source_sha256": "aa4031563f61638427bfcdfbb09b9c7ab5bc2593e244a9567a0cd558fd28c0a9",
+    "published_sha256": "aa4031563f61638427bfcdfbb09b9c7ab5bc2593e244a9567a0cd558fd28c0a9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/phi-trace/case/configuration.json": {
+    "source": "amd-mitigation-20261127/phi-trace/case/configuration.json",
+    "source_sha256": "ef6d68a98ae5f0dba239d659a2431c8c7e511377c94cf72c9801b3531f4c64de",
+    "published_sha256": "ef6d68a98ae5f0dba239d659a2431c8c7e511377c94cf72c9801b3531f4c64de",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/phi-trace/case/len256-run0-logits.npy": {
+    "source": "amd-mitigation-20261127/phi-trace/case/len256-run0-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/phi-trace/case/len256-warmup0-logits.npy": {
+    "source": "amd-mitigation-20261127/phi-trace/case/len256-warmup0-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/phi-trace/case/records.jsonl": {
+    "source": "amd-mitigation-20261127/phi-trace/case/records.jsonl",
+    "source_sha256": "2960b71523bed9bf7fcdc0854e937af0eb281c8d0009e6aeb3ff56cc3247bc41",
+    "published_sha256": "2960b71523bed9bf7fcdc0854e937af0eb281c8d0009e6aeb3ff56cc3247bc41",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/phi-trace/sampler.log": {
+    "source": "amd-mitigation-20261127/phi-trace/sampler.log",
+    "source_sha256": "165a62df0694c6598ef6bb21ffa0f7d929a91656987a1e66d42cb153844ba658",
+    "published_sha256": "165a62df0694c6598ef6bb21ffa0f7d929a91656987a1e66d42cb153844ba658",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/phi-trace/samples.bin.gz": {
+    "source": "amd-mitigation-20261127/phi-trace/samples.bin.gz",
+    "source_sha256": "a217cc327cacc515fa887d1ccd3358f5011d20a4563dc14959d98fddb4e3f44e",
+    "published_sha256": "a217cc327cacc515fa887d1ccd3358f5011d20a4563dc14959d98fddb4e3f44e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/phi-trace/verification.json": {
+    "source": "amd-mitigation-20261127/phi-trace/verification.json",
+    "source_sha256": "9b051a5ecec9fe32692f789e0c87c6b89110708763fb8d3addd2bb23f9c88bf9",
+    "published_sha256": "9b051a5ecec9fe32692f789e0c87c6b89110708763fb8d3addd2bb23f9c88bf9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/phi-trace/workload.log": {
+    "source": "amd-mitigation-20261127/phi-trace/workload.log",
+    "source_sha256": "54163482e084b2b464cb3a2937c0965926420716bf0b4041be0022ac0f9e6e38",
+    "published_sha256": "54163482e084b2b464cb3a2937c0965926420716bf0b4041be0022ac0f9e6e38",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-baseline/logits-256-0.npy": {
+    "source": "amd-mitigation-20261127/results/granite-baseline/logits-256-0.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-baseline/logits-256-1.npy": {
+    "source": "amd-mitigation-20261127/results/granite-baseline/logits-256-1.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-baseline/logits-256-2.npy": {
+    "source": "amd-mitigation-20261127/results/granite-baseline/logits-256-2.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-baseline/logits-256-3.npy": {
+    "source": "amd-mitigation-20261127/results/granite-baseline/logits-256-3.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-baseline/logits-51-0.npy": {
+    "source": "amd-mitigation-20261127/results/granite-baseline/logits-51-0.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-baseline/logits-51-1.npy": {
+    "source": "amd-mitigation-20261127/results/granite-baseline/logits-51-1.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-baseline/logits-51-2.npy": {
+    "source": "amd-mitigation-20261127/results/granite-baseline/logits-51-2.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-baseline/logits-51-3.npy": {
+    "source": "amd-mitigation-20261127/results/granite-baseline/logits-51-3.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-baseline/records.json": {
+    "source": "amd-mitigation-20261127/results/granite-baseline/records.json",
+    "source_sha256": "1cfb7fa3b210b1eedef9044a1523c1a348175934f2a9dffaedfacabaeebfa669",
+    "published_sha256": "1cfb7fa3b210b1eedef9044a1523c1a348175934f2a9dffaedfacabaeebfa669",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-fixed32/logits-256-0.npy": {
+    "source": "amd-mitigation-20261127/results/granite-fixed32/logits-256-0.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-fixed32/logits-256-1.npy": {
+    "source": "amd-mitigation-20261127/results/granite-fixed32/logits-256-1.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-fixed32/logits-256-2.npy": {
+    "source": "amd-mitigation-20261127/results/granite-fixed32/logits-256-2.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-fixed32/logits-256-3.npy": {
+    "source": "amd-mitigation-20261127/results/granite-fixed32/logits-256-3.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-fixed32/logits-51-0.npy": {
+    "source": "amd-mitigation-20261127/results/granite-fixed32/logits-51-0.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-fixed32/logits-51-1.npy": {
+    "source": "amd-mitigation-20261127/results/granite-fixed32/logits-51-1.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-fixed32/logits-51-2.npy": {
+    "source": "amd-mitigation-20261127/results/granite-fixed32/logits-51-2.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-fixed32/logits-51-3.npy": {
+    "source": "amd-mitigation-20261127/results/granite-fixed32/logits-51-3.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-fixed32/records.json": {
+    "source": "amd-mitigation-20261127/results/granite-fixed32/records.json",
+    "source_sha256": "21c9eee9efc23bd5a774fc38866eca2220bbd4c76b55a9a3b7f512606b6d56eb",
+    "published_sha256": "21c9eee9efc23bd5a774fc38866eca2220bbd4c76b55a9a3b7f512606b6d56eb",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-slots32/logits-256-0.npy": {
+    "source": "amd-mitigation-20261127/results/granite-slots32/logits-256-0.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-slots32/logits-256-1.npy": {
+    "source": "amd-mitigation-20261127/results/granite-slots32/logits-256-1.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-slots32/logits-256-2.npy": {
+    "source": "amd-mitigation-20261127/results/granite-slots32/logits-256-2.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-slots32/logits-256-3.npy": {
+    "source": "amd-mitigation-20261127/results/granite-slots32/logits-256-3.npy",
+    "source_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "published_sha256": "0e70237147140d6969c11d7e0fd418a28bb6b23bc9286128ab30968bcafa9adf",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-slots32/logits-51-0.npy": {
+    "source": "amd-mitigation-20261127/results/granite-slots32/logits-51-0.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-slots32/logits-51-1.npy": {
+    "source": "amd-mitigation-20261127/results/granite-slots32/logits-51-1.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-slots32/logits-51-2.npy": {
+    "source": "amd-mitigation-20261127/results/granite-slots32/logits-51-2.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-slots32/logits-51-3.npy": {
+    "source": "amd-mitigation-20261127/results/granite-slots32/logits-51-3.npy",
+    "source_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "published_sha256": "f9bdcc215b50672c510d0070b09264a6455a9f287511dd20940ddfa872841f87",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/granite-slots32/records.json": {
+    "source": "amd-mitigation-20261127/results/granite-slots32/records.json",
+    "source_sha256": "9e8e59803dcefe6488e345b9e573a1976889a8d103c9b44681ac641198b99b3d",
+    "published_sha256": "9e8e59803dcefe6488e345b9e573a1976889a8d103c9b44681ac641198b99b3d",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-baseline/configuration.json": {
+    "source": "amd-mitigation-20261127/results/phi-baseline/configuration.json",
+    "source_sha256": "7ef4770b115a84c41c5a431f5d9e5fcc2bb67f90fdf48cbe5475093af7119c79",
+    "published_sha256": "7ef4770b115a84c41c5a431f5d9e5fcc2bb67f90fdf48cbe5475093af7119c79",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-baseline/len256-run0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-baseline/len256-run0-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-baseline/len256-run1-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-baseline/len256-run1-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-baseline/len256-run2-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-baseline/len256-run2-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-baseline/len256-warmup0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-baseline/len256-warmup0-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-baseline/len51-run0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-baseline/len51-run0-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-baseline/len51-run1-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-baseline/len51-run1-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-baseline/len51-run2-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-baseline/len51-run2-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-baseline/len51-warmup0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-baseline/len51-warmup0-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-baseline/records.jsonl": {
+    "source": "amd-mitigation-20261127/results/phi-baseline/records.jsonl",
+    "source_sha256": "40147080913c2f7cc0cdee2da618827b7209ea05ad577fd367840e200fc517ea",
+    "published_sha256": "40147080913c2f7cc0cdee2da618827b7209ea05ad577fd367840e200fc517ea",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-fixed32/configuration.json": {
+    "source": "amd-mitigation-20261127/results/phi-fixed32/configuration.json",
+    "source_sha256": "126318ee148fe84343c7fae63de695b701111bb1da08738feaec09d2c810ffe8",
+    "published_sha256": "126318ee148fe84343c7fae63de695b701111bb1da08738feaec09d2c810ffe8",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-fixed32/len256-run0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-fixed32/len256-run0-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-fixed32/len256-run1-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-fixed32/len256-run1-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-fixed32/len256-run2-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-fixed32/len256-run2-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-fixed32/len256-warmup0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-fixed32/len256-warmup0-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-fixed32/len51-run0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-fixed32/len51-run0-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-fixed32/len51-run1-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-fixed32/len51-run1-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-fixed32/len51-run2-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-fixed32/len51-run2-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-fixed32/len51-warmup0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-fixed32/len51-warmup0-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-fixed32/records.jsonl": {
+    "source": "amd-mitigation-20261127/results/phi-fixed32/records.jsonl",
+    "source_sha256": "59d7d71f87b790f12ba2426369faa35c1e5b44cdd43c996a19d6762e87ccb8f6",
+    "published_sha256": "59d7d71f87b790f12ba2426369faa35c1e5b44cdd43c996a19d6762e87ccb8f6",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-slots32/configuration.json": {
+    "source": "amd-mitigation-20261127/results/phi-slots32/configuration.json",
+    "source_sha256": "59af67605e6a2c1c7a1f25482253d5579313bd89bb43c0a7325c2b891d461058",
+    "published_sha256": "59af67605e6a2c1c7a1f25482253d5579313bd89bb43c0a7325c2b891d461058",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-slots32/len256-run0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-slots32/len256-run0-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-slots32/len256-run1-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-slots32/len256-run1-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-slots32/len256-run2-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-slots32/len256-run2-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-slots32/len256-warmup0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-slots32/len256-warmup0-logits.npy",
+    "source_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "published_sha256": "fe2e5595a0f4fc7a5a7672b0fa84d7ffbbe5c71ab0f1ef215887ee1a0e6792c9",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-slots32/len51-run0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-slots32/len51-run0-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-slots32/len51-run1-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-slots32/len51-run1-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-slots32/len51-run2-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-slots32/len51-run2-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-slots32/len51-warmup0-logits.npy": {
+    "source": "amd-mitigation-20261127/results/phi-slots32/len51-warmup0-logits.npy",
+    "source_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "published_sha256": "3686ac92d448e1357183ff3689035a29b5dc37aedc31cd4b1bdd4005f7a1ae4e",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results/phi-slots32/records.jsonl": {
+    "source": "amd-mitigation-20261127/results/phi-slots32/records.jsonl",
+    "source_sha256": "9e479380b84aa55c68dd837afabc6ca314f5f392c0579251b6c3370e40d4eae2",
+    "published_sha256": "9e479380b84aa55c68dd837afabc6ca314f5f392c0579251b6c3370e40d4eae2",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/results.json": {
+    "source": "amd-mitigation-20261127/results.json",
+    "source_sha256": "3f6500316518a614c6e1b046b0b55b965a778db31a1b80dc30b90f8568613750",
+    "published_sha256": "3f6500316518a614c6e1b046b0b55b965a778db31a1b80dc30b90f8568613750",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/scheduler-verification.json": {
+    "source": "amd-mitigation-20261127/scheduler-verification.json",
+    "source_sha256": "bfb0dfa7ca9dc7b7ac6c2ea04b3d748785bd6a3df2b42f735bf756e1cc41ae08",
+    "published_sha256": "bfb0dfa7ca9dc7b7ac6c2ea04b3d748785bd6a3df2b42f735bf756e1cc41ae08",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/trace/go": {
+    "source": "amd-mitigation-20261127/trace/go",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/trace/ready.json": {
+    "source": "amd-mitigation-20261127/trace/ready.json",
+    "source_sha256": "4a05fabe74bf3144449c09d92b7a9597df2dfca79fc8302b23aa4b6e7561be95",
+    "published_sha256": "4a05fabe74bf3144449c09d92b7a9597df2dfca79fc8302b23aa4b6e7561be95",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/trace/records.json": {
+    "source": "amd-mitigation-20261127/trace/records.json",
+    "source_sha256": "031035db91c6e2738c2aedd30f9712622d0f9d6bb409a460a0c1468f93b6fa16",
+    "published_sha256": "031035db91c6e2738c2aedd30f9712622d0f9d6bb409a460a0c1468f93b6fa16",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/trace/sampler.log": {
+    "source": "amd-mitigation-20261127/trace/sampler.log",
+    "source_sha256": "2b3155175bdeb12ba32dba95473909ec72b486880ee019e69862dae29072c079",
+    "published_sha256": "2b3155175bdeb12ba32dba95473909ec72b486880ee019e69862dae29072c079",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/trace/samples.bin.gz": {
+    "source": "amd-mitigation-20261127/trace/samples.bin.gz",
+    "source_sha256": "d7af064a152f8e3a9740a1b3614f290647cd2d71b99284d7e19fe2e64a889388",
+    "published_sha256": "d7af064a152f8e3a9740a1b3614f290647cd2d71b99284d7e19fe2e64a889388",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/trace/verification.json": {
+    "source": "amd-mitigation-20261127/trace/verification.json",
+    "source_sha256": "9ed80e479c881b4935c521b7d20b26f0cf0b6ef9770a10404265cff5c7e55605",
+    "published_sha256": "9ed80e479c881b4935c521b7d20b26f0cf0b6ef9770a10404265cff5c7e55605",
+    "path_or_documentation_adapted": false
+  },
+  "mitigation/trace/workload.log": {
+    "source": "amd-mitigation-20261127/trace/workload.log",
+    "source_sha256": "7884c26388b96f9677973b6a783b930ba0edea021d00b9dad6ebc7a16498849d",
+    "published_sha256": "7884c26388b96f9677973b6a783b930ba0edea021d00b9dad6ebc7a16498849d",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/DATASET_MANIFEST.json": {
+    "source": "amd-prompt-classification-20261127/DATASET_MANIFEST.json",
+    "source_sha256": "a2fff22dbfa080d383c4e420b1b4b11c290007dee8063d5e69abbbc7215f30ea",
+    "published_sha256": "a2fff22dbfa080d383c4e420b1b4b11c290007dee8063d5e69abbbc7215f30ea",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/PROTOCOL.json": {
+    "source": "amd-prompt-classification-20261127/PROTOCOL.json",
+    "source_sha256": "1051bb9c12c0007be8c51453e7786b52e98eac6075125beef11695ad06a6fb7c",
+    "published_sha256": "1051bb9c12c0007be8c51453e7786b52e98eac6075125beef11695ad06a6fb7c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/README.txt": {
+    "source": "amd-prompt-classification-20261127/README.txt",
+    "source_sha256": "75b5491faa5dd171d90798d3f3d75e5f0b5105fa163075e5a83ac36797ebf2e9",
+    "published_sha256": "fe733df6eaa8f94e4ab0127eef733062292afc8d682d42d2fea07dc9b5e51c93",
+    "path_or_documentation_adapted": true
+  },
+  "classification/synthetic/code/classify_gt.py": {
+    "source": "amd-prompt-classification-20261127/code/classify_gt.py",
+    "source_sha256": "d98203360ccd0de82af5bcb68a6d35393a398a47be17d81a11f6f162d8f3c4ac",
+    "published_sha256": "d98203360ccd0de82af5bcb68a6d35393a398a47be17d81a11f6f162d8f3c4ac",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/code/granite_gt.py": {
+    "source": "amd-prompt-classification-20261127/code/granite_gt.py",
+    "source_sha256": "596b2ad0d1c12abcf1a1462e16b295b8ba8ac7a0eeed444d3f03f2b5c2254f02",
+    "published_sha256": "451e53c8a14d45fa94d408bcfc9499d131911ff35508229a60fd875ac3df0beb",
+    "path_or_documentation_adapted": true
+  },
+  "classification/synthetic/code/make_dataset.py": {
+    "source": "amd-prompt-classification-20261127/code/make_dataset.py",
+    "source_sha256": "0febe665451e99104c6feee40599b0505721ce20727b0728cda738ffb3a74439",
+    "published_sha256": "0febe665451e99104c6feee40599b0505721ce20727b0728cda738ffb3a74439",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/code/phi_gt.cpp": {
+    "source": "amd-prompt-classification-20261127/code/phi_gt.cpp",
+    "source_sha256": "f0b00c43038c0700a7699a53ecbbbb32c0272589c4d4781b19796908bcf62f1b",
+    "published_sha256": "f0b00c43038c0700a7699a53ecbbbb32c0272589c4d4781b19796908bcf62f1b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/code/plot_gt.py": {
+    "source": "amd-prompt-classification-20261127/code/plot_gt.py",
+    "source_sha256": "e80018456689de397fabdc775ff7c58c81813263fee376a32558ff0f400dd3c0",
+    "published_sha256": "e80018456689de397fabdc775ff7c58c81813263fee376a32558ff0f400dd3c0",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/code/verify_results.py": {
+    "source": "amd-prompt-classification-20261127/code/verify_results.py",
+    "source_sha256": "f7d3209726eac6fdf410e39749ec27667c61264b27cdb8d7ec9d99a508692f5e",
+    "published_sha256": "f7d3209726eac6fdf410e39749ec27667c61264b27cdb8d7ec9d99a508692f5e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/dataset.json": {
+    "source": "amd-prompt-classification-20261127/dataset.json",
+    "source_sha256": "f11ecdc2b17a010e952427ab889cbdc3f8b1b39cfee2a4ec27b65e674e5ac8c8",
+    "published_sha256": "f11ecdc2b17a010e952427ab889cbdc3f8b1b39cfee2a4ec27b65e674e5ac8c8",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/FINAL_RESULTS.txt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/FINAL_RESULTS.txt",
+    "source_sha256": "b58813a5de2c0847fe2e96f5753ccbda0ed7117900450a2866ca59bb440b995e",
+    "published_sha256": "b58813a5de2c0847fe2e96f5753ccbda0ed7117900450a2866ca59bb440b995e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/classification.json": {
+    "source": "amd-prompt-classification-20261127/ground-truth/classification.json",
+    "source_sha256": "ddaac85f1a6073e44feabff73bcec6e97dbf34620a6dee5aff4eb9b28d4d3d1e",
+    "published_sha256": "ddaac85f1a6073e44feabff73bcec6e97dbf34620a6dee5aff4eb9b28d4d3d1e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/classification.png": {
+    "source": "amd-prompt-classification-20261127/ground-truth/classification.png",
+    "source_sha256": "9fd91601e487a9d68b056bbe588554fe31c7fbcbb6dae2e3b8b86fac7c2eca66",
+    "published_sha256": "9fd91601e487a9d68b056bbe588554fe31c7fbcbb6dae2e3b8b86fac7c2eca66",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-exact_tokens-seed0.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-exact_tokens-seed0.pt",
+    "source_sha256": "3ffdabe24714d7f6f146ea472e360a3722bbd7b95e677eecf0aae048201445e5",
+    "published_sha256": "3ffdabe24714d7f6f146ea472e360a3722bbd7b95e677eecf0aae048201445e5",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-exact_tokens-seed1.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-exact_tokens-seed1.pt",
+    "source_sha256": "5eded718ea511acf7ce3b8c5c9fbf66fe2315e35f4bf2b8734abfe0bf0749346",
+    "published_sha256": "5eded718ea511acf7ce3b8c5c9fbf66fe2315e35f4bf2b8734abfe0bf0749346",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-exact_tokens-seed2.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-exact_tokens-seed2.pt",
+    "source_sha256": "c74ee8e17f949a9865343165136f17ff9d8c5a7ea999e8f61edee510d04803f1",
+    "published_sha256": "c74ee8e17f949a9865343165136f17ff9d8c5a7ea999e8f61edee510d04803f1",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-exact_tokens-seed3.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-exact_tokens-seed3.pt",
+    "source_sha256": "11e51eb0148be7c026227b0d458dbdfe68190dfc7f8d756a47d4ff50c5213f9f",
+    "published_sha256": "11e51eb0148be7c026227b0d458dbdfe68190dfc7f8d756a47d4ff50c5213f9f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-exact_tokens-seed4.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-exact_tokens-seed4.pt",
+    "source_sha256": "e08d629176aada71f2aa016345e9c890863a1d342467e9d6705743146c07c1f4",
+    "published_sha256": "e08d629176aada71f2aa016345e9c890863a1d342467e9d6705743146c07c1f4",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-features.npz": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-features.npz",
+    "source_sha256": "84f594078b9e9830565de994dc428b45d8c2cc2a0991c687830f3d707aec0fb7",
+    "published_sha256": "84f594078b9e9830565de994dc428b45d8c2cc2a0991c687830f3d707aec0fb7",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-ideal_kernel_counts-seed0.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-ideal_kernel_counts-seed0.pt",
+    "source_sha256": "ab93e06552da1c10a76f3e59dd14bc42709a293fba4cb72b36b4b73b71c203b6",
+    "published_sha256": "ab93e06552da1c10a76f3e59dd14bc42709a293fba4cb72b36b4b73b71c203b6",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-ideal_kernel_counts-seed1.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-ideal_kernel_counts-seed1.pt",
+    "source_sha256": "dabfbfc88c6bb4661ee998158390047e68141131cadc66f611a0ea6b1c3b96e7",
+    "published_sha256": "dabfbfc88c6bb4661ee998158390047e68141131cadc66f611a0ea6b1c3b96e7",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-ideal_kernel_counts-seed2.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-ideal_kernel_counts-seed2.pt",
+    "source_sha256": "b453d351ea1ab3a76e59c4a7a2877ac95437c3e9eb47db7e7d2375bdd4ed0a55",
+    "published_sha256": "b453d351ea1ab3a76e59c4a7a2877ac95437c3e9eb47db7e7d2375bdd4ed0a55",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-ideal_kernel_counts-seed3.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-ideal_kernel_counts-seed3.pt",
+    "source_sha256": "2531e70509dd2a4715fccdacb468f6042b5db3ab21be52038b42297a584ba7d4",
+    "published_sha256": "2531e70509dd2a4715fccdacb468f6042b5db3ab21be52038b42297a584ba7d4",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite-ideal_kernel_counts-seed4.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite-ideal_kernel_counts-seed4.pt",
+    "source_sha256": "4e4e6f87eb0a3d2a433bf1aab73516ae7bca3ca84ba91f270a49ea02b11a0c11",
+    "published_sha256": "4e4e6f87eb0a3d2a433bf1aab73516ae7bca3ca84ba91f270a49ea02b11a0c11",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite.jsonl": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite.jsonl",
+    "source_sha256": "d70b297678aaa881991510e6c4a700719b782697ab87235e09e881fb46f3347b",
+    "published_sha256": "d70b297678aaa881991510e6c4a700719b782697ab87235e09e881fb46f3347b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/granite.log": {
+    "source": "amd-prompt-classification-20261127/ground-truth/granite.log",
+    "source_sha256": "9357d3a28265186f56ee2a91f039174e1b0bcacdf4a85aabf3a2656cb35f7e81",
+    "published_sha256": "9357d3a28265186f56ee2a91f039174e1b0bcacdf4a85aabf3a2656cb35f7e81",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-exact_tokens-seed0.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-exact_tokens-seed0.pt",
+    "source_sha256": "81ed10e2a7eefc9d20c573df205727454fbe3328f8f1a2aaa3eb09d70c0e4e83",
+    "published_sha256": "81ed10e2a7eefc9d20c573df205727454fbe3328f8f1a2aaa3eb09d70c0e4e83",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-exact_tokens-seed1.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-exact_tokens-seed1.pt",
+    "source_sha256": "fc7fbeb75ee789915ebd1d2da64ba353dcb316ebe853772010fb28875aaf159e",
+    "published_sha256": "fc7fbeb75ee789915ebd1d2da64ba353dcb316ebe853772010fb28875aaf159e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-exact_tokens-seed2.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-exact_tokens-seed2.pt",
+    "source_sha256": "4a4ad7fbf272e0728a67ac3587aca45b992b46c3fcd79308aa69b8263346b1f1",
+    "published_sha256": "4a4ad7fbf272e0728a67ac3587aca45b992b46c3fcd79308aa69b8263346b1f1",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-exact_tokens-seed3.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-exact_tokens-seed3.pt",
+    "source_sha256": "da88285f35db5a8c815cfdacf006ca297c68191762d0aa83fe43f19e2cd01d45",
+    "published_sha256": "da88285f35db5a8c815cfdacf006ca297c68191762d0aa83fe43f19e2cd01d45",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-exact_tokens-seed4.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-exact_tokens-seed4.pt",
+    "source_sha256": "2103b82098f2fe68b6a405d4b07ae854b96bf8bb6595020fea30778b8bc8804c",
+    "published_sha256": "2103b82098f2fe68b6a405d4b07ae854b96bf8bb6595020fea30778b8bc8804c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-features.npz": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-features.npz",
+    "source_sha256": "464f66b04576e45e91364fd98b7aa2f368662b44f6b37efd87d1d11e4e96ae27",
+    "published_sha256": "464f66b04576e45e91364fd98b7aa2f368662b44f6b37efd87d1d11e4e96ae27",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-ideal_kernel_counts-seed0.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-ideal_kernel_counts-seed0.pt",
+    "source_sha256": "4ea555d5bcb0374b09e26dc720893c45fa322725cefbe5e7592dde5575d4e997",
+    "published_sha256": "4ea555d5bcb0374b09e26dc720893c45fa322725cefbe5e7592dde5575d4e997",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-ideal_kernel_counts-seed1.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-ideal_kernel_counts-seed1.pt",
+    "source_sha256": "239c9bc5d665ba5ebe654c5201555676c9b1a7bae0dbfa199745e20e398f7e34",
+    "published_sha256": "239c9bc5d665ba5ebe654c5201555676c9b1a7bae0dbfa199745e20e398f7e34",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-ideal_kernel_counts-seed2.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-ideal_kernel_counts-seed2.pt",
+    "source_sha256": "2844141d2fa4dbbe0226aac776ae1adfbb3e4746246bc9cfcd6a0f8e70790e48",
+    "published_sha256": "2844141d2fa4dbbe0226aac776ae1adfbb3e4746246bc9cfcd6a0f8e70790e48",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-ideal_kernel_counts-seed3.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-ideal_kernel_counts-seed3.pt",
+    "source_sha256": "81a46fc9fb5b028a483d3bc2ad4567266d93761f959ad131772e3a4288db8afe",
+    "published_sha256": "81a46fc9fb5b028a483d3bc2ad4567266d93761f959ad131772e3a4288db8afe",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi-ideal_kernel_counts-seed4.pt": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi-ideal_kernel_counts-seed4.pt",
+    "source_sha256": "c0ef1c5c011bd0aaa7ea9a9769411ed1e84811647d3b3872aa50420d359cedc8",
+    "published_sha256": "c0ef1c5c011bd0aaa7ea9a9769411ed1e84811647d3b3872aa50420d359cedc8",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi.jsonl": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi.jsonl",
+    "source_sha256": "aa8bd4a5fd3a0a619f88148acd93638ea6caab64ee87efd3c653a77f46cc0712",
+    "published_sha256": "aa8bd4a5fd3a0a619f88148acd93638ea6caab64ee87efd3c653a77f46cc0712",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/phi.log": {
+    "source": "amd-prompt-classification-20261127/ground-truth/phi.log",
+    "source_sha256": "1a2e43750002247e85dcba7ccf9aec370d823e3922f38787b808244caebdea2b",
+    "published_sha256": "1a2e43750002247e85dcba7ccf9aec370d823e3922f38787b808244caebdea2b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/platform.json": {
+    "source": "amd-prompt-classification-20261127/ground-truth/platform.json",
+    "source_sha256": "10587e3ae9f8260ac9fb624c7729b1936d2abba83b681e290063511573a84b84",
+    "published_sha256": "10587e3ae9f8260ac9fb624c7729b1936d2abba83b681e290063511573a84b84",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/test_predictions.csv": {
+    "source": "amd-prompt-classification-20261127/ground-truth/test_predictions.csv",
+    "source_sha256": "9cbfe3952928eb7b75b0d9ddb1b701fdf3b2e946c61d8b0917ee48c6ded21403",
+    "published_sha256": "9cbfe3952928eb7b75b0d9ddb1b701fdf3b2e946c61d8b0917ee48c6ded21403",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/train-granite.log": {
+    "source": "amd-prompt-classification-20261127/ground-truth/train-granite.log",
+    "source_sha256": "5f54d2aee1548041738beecab3928328e7d61b681de80793398aa2edd53d7301",
+    "published_sha256": "5f54d2aee1548041738beecab3928328e7d61b681de80793398aa2edd53d7301",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/train-phi.log": {
+    "source": "amd-prompt-classification-20261127/ground-truth/train-phi.log",
+    "source_sha256": "5e5f7133582ff1a35d98c90847a9cad3dd836b65a12d82802a7dd17bf8152601",
+    "published_sha256": "5e5f7133582ff1a35d98c90847a9cad3dd836b65a12d82802a7dd17bf8152601",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/ground-truth/verification.json": {
+    "source": "amd-prompt-classification-20261127/ground-truth/verification.json",
+    "source_sha256": "3cfcb5e48ca86ab6e57239557d75f9c1bd428968bfa6852a38b7b8b63766028c",
+    "published_sha256": "3cfcb5e48ca86ab6e57239557d75f9c1bd428968bfa6852a38b7b8b63766028c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/synthetic/prompts.txt": {
+    "source": "amd-prompt-classification-20261127/prompts.txt",
+    "source_sha256": "26d99301f39f77fceb0bd63e9530fcf7458ded6a323e668344b430b1c2a1933c",
+    "published_sha256": "26d99301f39f77fceb0bd63e9530fcf7458ded6a323e668344b430b1c2a1933c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/COMPARISON.json": {
+    "source": "medquad-ground-truth-20261127/COMPARISON.json",
+    "source_sha256": "0cbf2c0f939a86ddc359811f199a1be95b684e43135a7949cd755c9f1a9a2954",
+    "published_sha256": "0cbf2c0f939a86ddc359811f199a1be95b684e43135a7949cd755c9f1a9a2954",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/DATASET_MANIFEST.json": {
+    "source": "medquad-ground-truth-20261127/DATASET_MANIFEST.json",
+    "source_sha256": "c890570b00a1327d882757acba4772c24083081c8d62616a5a5bbe2b7ae6f72f",
+    "published_sha256": "c890570b00a1327d882757acba4772c24083081c8d62616a5a5bbe2b7ae6f72f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/FINAL_RESULTS.txt": {
+    "source": "medquad-ground-truth-20261127/FINAL_RESULTS.txt",
+    "source_sha256": "4614d5029d84d4c121fe978705ab91376c554f3320fe0b51bb5d9119b6fe35c8",
+    "published_sha256": "4614d5029d84d4c121fe978705ab91376c554f3320fe0b51bb5d9119b6fe35c8",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/PROTOCOL.json": {
+    "source": "medquad-ground-truth-20261127/PROTOCOL.json",
+    "source_sha256": "4447bd0a45a5b64ff1cc6d8ec7faa568eed22c60c47499138a3372827943427a",
+    "published_sha256": "4447bd0a45a5b64ff1cc6d8ec7faa568eed22c60c47499138a3372827943427a",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/README.txt": {
+    "source": "medquad-ground-truth-20261127/README.txt",
+    "source_sha256": "bde5dc20c176ad12161a2453838d25a07c1c39f7574794a8fef6c75420fe812d",
+    "published_sha256": "bde5dc20c176ad12161a2453838d25a07c1c39f7574794a8fef6c75420fe812d",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/classification_by_classes.png": {
+    "source": "medquad-ground-truth-20261127/classification_by_classes.png",
+    "source_sha256": "908f580ddb3faa8034f089dc597879cff6e8e96e72c35f2e09ba0f61c4aabe8a",
+    "published_sha256": "908f580ddb3faa8034f089dc597879cff6e8e96e72c35f2e09ba0f61c4aabe8a",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/code/classify.py": {
+    "source": "medquad-ground-truth-20261127/code/classify.py",
+    "source_sha256": "37a33cd7d93385e1842634910d5dbabcc818a7690c4f6b6a30deb28f207507e1",
+    "published_sha256": "37a33cd7d93385e1842634910d5dbabcc818a7690c4f6b6a30deb28f207507e1",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/code/collect.py": {
+    "source": "medquad-ground-truth-20261127/code/collect.py",
+    "source_sha256": "9505d7458accde88d42bc599f1606b038386a3fdb666706224a5964879d252d0",
+    "published_sha256": "dfc55b7c573ce946e38f40863af27631f94c397729a7ece598ce2303f96a9269",
+    "path_or_documentation_adapted": true
+  },
+  "classification/natural/code/make_subsets.py": {
+    "source": "medquad-ground-truth-20261127/code/make_subsets.py",
+    "source_sha256": "1e505fc08b8a3cbc65e662257c05bf7a61ac11a0096e4e6954e60e2febf377ef",
+    "published_sha256": "1e505fc08b8a3cbc65e662257c05bf7a61ac11a0096e4e6954e60e2febf377ef",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/code/plot.py": {
+    "source": "medquad-ground-truth-20261127/code/plot.py",
+    "source_sha256": "c4da1b32ab3fe3d1ea7bea079810b45c551441e15542c60f1e374f4d51d0a5ba",
+    "published_sha256": "c4da1b32ab3fe3d1ea7bea079810b45c551441e15542c60f1e374f4d51d0a5ba",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/code/prepare.py": {
+    "source": "medquad-ground-truth-20261127/code/prepare.py",
+    "source_sha256": "684249955ebf0bf0bd9101e6ce3bdb7e33b3f552d4079d48d47c331fd6354769",
+    "published_sha256": "c4108d5c32a42eafc347218aa081d95fd641c35d78505d235e4bd79ea59beb4f",
+    "path_or_documentation_adapted": true
+  },
+  "classification/natural/code/report.py": {
+    "source": "medquad-ground-truth-20261127/code/report.py",
+    "source_sha256": "9468deaf5138a4895681afafbfcdbbe14af406e0018280263bb7483d0bc8302a",
+    "published_sha256": "9468deaf5138a4895681afafbfcdbbe14af406e0018280263bb7483d0bc8302a",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/code/verify.py": {
+    "source": "medquad-ground-truth-20261127/code/verify.py",
+    "source_sha256": "c2b4713763d225c84aea0041dc188ba59e431f04482c83f6486c89e48beabbc7",
+    "published_sha256": "c2b4713763d225c84aea0041dc188ba59e431f04482c83f6486c89e48beabbc7",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/dataset.json": {
+    "source": "medquad-ground-truth-20261127/dataset.json",
+    "source_sha256": "176754508615c7a19449605dcc7b8c806a6676c10eeac21fd9ec14569a0078d9",
+    "published_sha256": "176754508615c7a19449605dcc7b8c806a6676c10eeac21fd9ec14569a0078d9",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/FINAL_RESULTS.txt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/FINAL_RESULTS.txt",
+    "source_sha256": "fc4c3182ae92b65746697e138d0e9e8ca0d0eb3b2b29a805a0109fe19e6f2639",
+    "published_sha256": "fc4c3182ae92b65746697e138d0e9e8ca0d0eb3b2b29a805a0109fe19e6f2639",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/classification.json": {
+    "source": "medquad-ground-truth-20261127/ground-truth/classification.json",
+    "source_sha256": "25d24d5b9fc3bb1bd0fbe455ac130705dfe1fec49e7b63790ba44418ea3dde52",
+    "published_sha256": "25d24d5b9fc3bb1bd0fbe455ac130705dfe1fec49e7b63790ba44418ea3dde52",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/classification.png": {
+    "source": "medquad-ground-truth-20261127/ground-truth/classification.png",
+    "source_sha256": "b43be734230ba7b74a975dedcdea36e483c9780a57b93fbd5c6dbc6494c55d37",
+    "published_sha256": "b43be734230ba7b74a975dedcdea36e483c9780a57b93fbd5c6dbc6494c55d37",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-exact_tokens-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-exact_tokens-seed0.pt",
+    "source_sha256": "c63ec21ccae5257ad6b575e84aa94957fd6d68f38188af3142c770f9bd6ea718",
+    "published_sha256": "c63ec21ccae5257ad6b575e84aa94957fd6d68f38188af3142c770f9bd6ea718",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-exact_tokens-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-exact_tokens-seed1.pt",
+    "source_sha256": "d274b93168ab7416eb3f7fa5c99ea3f327b84ff7035a4d641bed990958249a7f",
+    "published_sha256": "d274b93168ab7416eb3f7fa5c99ea3f327b84ff7035a4d641bed990958249a7f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-exact_tokens-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-exact_tokens-seed2.pt",
+    "source_sha256": "28648db47fd6782c7a9fa198f92eb879af5362ffa9922bdcc0cb0e889ece0325",
+    "published_sha256": "28648db47fd6782c7a9fa198f92eb879af5362ffa9922bdcc0cb0e889ece0325",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-exact_tokens-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-exact_tokens-seed3.pt",
+    "source_sha256": "842877c5f2eae7a86ef87aa3ea005ee55cb8bdc5a2832bc32ae1355a82cf3faa",
+    "published_sha256": "842877c5f2eae7a86ef87aa3ea005ee55cb8bdc5a2832bc32ae1355a82cf3faa",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-exact_tokens-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-exact_tokens-seed4.pt",
+    "source_sha256": "2785507216d8bcbd6f7a4964e4d3bd9d1e201552c1fb270e3b9710aec4c897b8",
+    "published_sha256": "2785507216d8bcbd6f7a4964e4d3bd9d1e201552c1fb270e3b9710aec4c897b8",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-features.npz": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-features.npz",
+    "source_sha256": "c6827b420e852681fbb2b61c1cba943ca99023d2886804465f3b11d652ddb191",
+    "published_sha256": "c6827b420e852681fbb2b61c1cba943ca99023d2886804465f3b11d652ddb191",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-ideal_kernel_counts-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-ideal_kernel_counts-seed0.pt",
+    "source_sha256": "2d2780892c68865f95f29460383df3b26e23ccc103a15bde122dfea48973d169",
+    "published_sha256": "2d2780892c68865f95f29460383df3b26e23ccc103a15bde122dfea48973d169",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-ideal_kernel_counts-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-ideal_kernel_counts-seed1.pt",
+    "source_sha256": "2627a34745cfd0fbb02a94dcce77982a204ddb16393af25145fa10a369a0673c",
+    "published_sha256": "2627a34745cfd0fbb02a94dcce77982a204ddb16393af25145fa10a369a0673c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-ideal_kernel_counts-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-ideal_kernel_counts-seed2.pt",
+    "source_sha256": "68145f3800c64d9cb1df4b22d198350e2cc7d3835dd8f55ae4a35a252db7b191",
+    "published_sha256": "68145f3800c64d9cb1df4b22d198350e2cc7d3835dd8f55ae4a35a252db7b191",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-ideal_kernel_counts-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-ideal_kernel_counts-seed3.pt",
+    "source_sha256": "011922beb3a43d07328c424092feb591841f1d4a0c2641434da4c72996b3164e",
+    "published_sha256": "011922beb3a43d07328c424092feb591841f1d4a0c2641434da4c72996b3164e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-ideal_kernel_counts-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-ideal_kernel_counts-seed4.pt",
+    "source_sha256": "f0c457ccc1bb90d13cf5a03086b9778b636c85d1b3dfe7f9dfab6458e4ab2847",
+    "published_sha256": "f0c457ccc1bb90d13cf5a03086b9778b636c85d1b3dfe7f9dfab6458e4ab2847",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite-metadata.json": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite-metadata.json",
+    "source_sha256": "55b99919dea9350b55f4c07d6145bb59003c04335f7351e3fe9285f0cb30104e",
+    "published_sha256": "55b99919dea9350b55f4c07d6145bb59003c04335f7351e3fe9285f0cb30104e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite.jsonl": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite.jsonl",
+    "source_sha256": "8c954405dc2e9651eb0eb8bbf8ae03325505dd4bde62a0685b8c9263ea4da083",
+    "published_sha256": "8c954405dc2e9651eb0eb8bbf8ae03325505dd4bde62a0685b8c9263ea4da083",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/granite.log": {
+    "source": "medquad-ground-truth-20261127/ground-truth/granite.log",
+    "source_sha256": "93a0cfa2245a49eec782cf79201e8a36f4d18543059bf9e685785549288c555b",
+    "published_sha256": "93a0cfa2245a49eec782cf79201e8a36f4d18543059bf9e685785549288c555b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-exact_tokens-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-exact_tokens-seed0.pt",
+    "source_sha256": "784740d7ba232430fc564d54a4a4a0fc0ce896541bb9aa1ba440e72ca03d83c6",
+    "published_sha256": "784740d7ba232430fc564d54a4a4a0fc0ce896541bb9aa1ba440e72ca03d83c6",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-exact_tokens-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-exact_tokens-seed1.pt",
+    "source_sha256": "d1f88fd8947f5a9e2d325a2dc1b58d1b448e93c918b41b31e5d8e33ad385f77a",
+    "published_sha256": "d1f88fd8947f5a9e2d325a2dc1b58d1b448e93c918b41b31e5d8e33ad385f77a",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-exact_tokens-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-exact_tokens-seed2.pt",
+    "source_sha256": "1473cbf0042b75a27279bc23b29eb2f16689e345b4d9c9a907a7663c9eb6dbfa",
+    "published_sha256": "1473cbf0042b75a27279bc23b29eb2f16689e345b4d9c9a907a7663c9eb6dbfa",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-exact_tokens-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-exact_tokens-seed3.pt",
+    "source_sha256": "057c71b24543d0c2507c5d3deb8ac98d3cd74f32e05f3f1b291bc1942487928e",
+    "published_sha256": "057c71b24543d0c2507c5d3deb8ac98d3cd74f32e05f3f1b291bc1942487928e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-exact_tokens-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-exact_tokens-seed4.pt",
+    "source_sha256": "dcac5d3e6b7567353081c441258d24e8154131b87cc556611904babc4c8ef423",
+    "published_sha256": "dcac5d3e6b7567353081c441258d24e8154131b87cc556611904babc4c8ef423",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-features.npz": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-features.npz",
+    "source_sha256": "0fe55b03ff18fdfad3d77d1a41408a5469b443209d99dc3f53f87eb83c51703e",
+    "published_sha256": "0fe55b03ff18fdfad3d77d1a41408a5469b443209d99dc3f53f87eb83c51703e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-ideal_kernel_counts-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-ideal_kernel_counts-seed0.pt",
+    "source_sha256": "ffa8799c628f6a9761726ba81c2315aa22b8bf93c1dc4a5049dc62147ee77513",
+    "published_sha256": "ffa8799c628f6a9761726ba81c2315aa22b8bf93c1dc4a5049dc62147ee77513",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-ideal_kernel_counts-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-ideal_kernel_counts-seed1.pt",
+    "source_sha256": "8fd9914513a40596f04b048b256b9a54214a91eac029d6b9d86c3378c01052c3",
+    "published_sha256": "8fd9914513a40596f04b048b256b9a54214a91eac029d6b9d86c3378c01052c3",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-ideal_kernel_counts-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-ideal_kernel_counts-seed2.pt",
+    "source_sha256": "009d12eb52f2d4ff180bf1e321e9afb5a4412b63ee771b5f002aada2dd736a0c",
+    "published_sha256": "009d12eb52f2d4ff180bf1e321e9afb5a4412b63ee771b5f002aada2dd736a0c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-ideal_kernel_counts-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-ideal_kernel_counts-seed3.pt",
+    "source_sha256": "69b6fee505a9b17fd58702d593229b67d3fffc0948630059e6d2060c44ab521b",
+    "published_sha256": "69b6fee505a9b17fd58702d593229b67d3fffc0948630059e6d2060c44ab521b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-ideal_kernel_counts-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-ideal_kernel_counts-seed4.pt",
+    "source_sha256": "53acb4af3253b334c8cfc31930a27b3c240e40a4309f9fe295173e7446eeac53",
+    "published_sha256": "53acb4af3253b334c8cfc31930a27b3c240e40a4309f9fe295173e7446eeac53",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi-metadata.json": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi-metadata.json",
+    "source_sha256": "4a3fc3c4810bfe4187c58bf320f7120026ce180fe2a7b2ddae545f292c65d761",
+    "published_sha256": "4a3fc3c4810bfe4187c58bf320f7120026ce180fe2a7b2ddae545f292c65d761",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi.jsonl": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi.jsonl",
+    "source_sha256": "4521fdeb0d3967c573378843a79e0ad584ce3d50305cb07da1b68bd0228ee434",
+    "published_sha256": "4521fdeb0d3967c573378843a79e0ad584ce3d50305cb07da1b68bd0228ee434",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/phi.log": {
+    "source": "medquad-ground-truth-20261127/ground-truth/phi.log",
+    "source_sha256": "8a137572a011287f071ad42767b1fdf7123e0ab5620ce63f5456154fa809a834",
+    "published_sha256": "8a137572a011287f071ad42767b1fdf7123e0ab5620ce63f5456154fa809a834",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/test_predictions.csv": {
+    "source": "medquad-ground-truth-20261127/ground-truth/test_predictions.csv",
+    "source_sha256": "245e5258014f6fdcef0ee68a7b5032dc2942493b180985a128332236c3cd83df",
+    "published_sha256": "245e5258014f6fdcef0ee68a7b5032dc2942493b180985a128332236c3cd83df",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/train-granite.log": {
+    "source": "medquad-ground-truth-20261127/ground-truth/train-granite.log",
+    "source_sha256": "1a42eca40bcea7cffc06d59163d03538de0efa12bb3416c6a3f4c2de5b304556",
+    "published_sha256": "1a42eca40bcea7cffc06d59163d03538de0efa12bb3416c6a3f4c2de5b304556",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/train-phi.log": {
+    "source": "medquad-ground-truth-20261127/ground-truth/train-phi.log",
+    "source_sha256": "e9fe0f652121b6455a3260b3d790d1920e96c9e509c499a2452c8749a6c3bdcd",
+    "published_sha256": "e9fe0f652121b6455a3260b3d790d1920e96c9e509c499a2452c8749a6c3bdcd",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/ground-truth/verification.json": {
+    "source": "medquad-ground-truth-20261127/ground-truth/verification.json",
+    "source_sha256": "b0224273cb7303609f7c74fd9a20ce120560b987f88f93d088cf536945274770",
+    "published_sha256": "b0224273cb7303609f7c74fd9a20ce120560b987f88f93d088cf536945274770",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/SUBSET_MANIFEST.json": {
+    "source": "medquad-ground-truth-20261127/subsets/20/SUBSET_MANIFEST.json",
+    "source_sha256": "b44ce3ae564413081f247f7f37c2c57047cf52388ba8333d111e281f77b967f7",
+    "published_sha256": "b44ce3ae564413081f247f7f37c2c57047cf52388ba8333d111e281f77b967f7",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/dataset.json": {
+    "source": "medquad-ground-truth-20261127/subsets/20/dataset.json",
+    "source_sha256": "ddcc8a5228fee155984c5648f08a99bc095fc0ce458bb258ba7d26fcd49f5128",
+    "published_sha256": "ddcc8a5228fee155984c5648f08a99bc095fc0ce458bb258ba7d26fcd49f5128",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/FINAL_RESULTS.txt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/FINAL_RESULTS.txt",
+    "source_sha256": "425ad859b4ad4e5f3eff64d58cafa714cd52d71da338f9efb14cf77bd0c1e497",
+    "published_sha256": "425ad859b4ad4e5f3eff64d58cafa714cd52d71da338f9efb14cf77bd0c1e497",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/classification.json": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/classification.json",
+    "source_sha256": "4c289421b8780e8aae8b3795c2bae7567d12114a836d74bcdac712944f20445b",
+    "published_sha256": "4c289421b8780e8aae8b3795c2bae7567d12114a836d74bcdac712944f20445b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-exact_tokens-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-exact_tokens-seed0.pt",
+    "source_sha256": "7296634da391bc17e899b65cca8182e571ad819c6c88d3cec96b8965de5a6051",
+    "published_sha256": "7296634da391bc17e899b65cca8182e571ad819c6c88d3cec96b8965de5a6051",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-exact_tokens-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-exact_tokens-seed1.pt",
+    "source_sha256": "db3adba1d76c2f46b444d84e89ce0ce6d3d1c938eea028aa33ce274f7f70692d",
+    "published_sha256": "db3adba1d76c2f46b444d84e89ce0ce6d3d1c938eea028aa33ce274f7f70692d",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-exact_tokens-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-exact_tokens-seed2.pt",
+    "source_sha256": "d0fea9097f796070ef8e10a172bfa5f9fa2dbdade4d7b2134ec4f9827c8a4de1",
+    "published_sha256": "d0fea9097f796070ef8e10a172bfa5f9fa2dbdade4d7b2134ec4f9827c8a4de1",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-exact_tokens-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-exact_tokens-seed3.pt",
+    "source_sha256": "c3a94f0937743999420935af41983a4a88bf2fc882e9f62ca5c8d7c0ecaf05a1",
+    "published_sha256": "c3a94f0937743999420935af41983a4a88bf2fc882e9f62ca5c8d7c0ecaf05a1",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-exact_tokens-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-exact_tokens-seed4.pt",
+    "source_sha256": "f4731377fea863154b817f9680ba2d358d662c53aa5ad214f523435dda417af0",
+    "published_sha256": "f4731377fea863154b817f9680ba2d358d662c53aa5ad214f523435dda417af0",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-features.npz": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-features.npz",
+    "source_sha256": "514483d835ab0dd2ee3e68abb24c4625eeca648caafa7181b55850cbf479baee",
+    "published_sha256": "514483d835ab0dd2ee3e68abb24c4625eeca648caafa7181b55850cbf479baee",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-ideal_kernel_counts-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-ideal_kernel_counts-seed0.pt",
+    "source_sha256": "28387e552f62efdbbd1ac610f976140b3684e9189c63a9f2378ac5802658f01b",
+    "published_sha256": "28387e552f62efdbbd1ac610f976140b3684e9189c63a9f2378ac5802658f01b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-ideal_kernel_counts-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-ideal_kernel_counts-seed1.pt",
+    "source_sha256": "76029460714bbb49c233573cff6fa4a4ec10580d1ea62b3164e7394505729f82",
+    "published_sha256": "76029460714bbb49c233573cff6fa4a4ec10580d1ea62b3164e7394505729f82",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-ideal_kernel_counts-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-ideal_kernel_counts-seed2.pt",
+    "source_sha256": "726282b73b92ca9d24370656e29d09e21cc94f6718f5873f78bf2b22a7f5def7",
+    "published_sha256": "726282b73b92ca9d24370656e29d09e21cc94f6718f5873f78bf2b22a7f5def7",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-ideal_kernel_counts-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-ideal_kernel_counts-seed3.pt",
+    "source_sha256": "89358669000c62d6c55fa94fd03f442277f148cb3f51e4952adf21da7b93b0fd",
+    "published_sha256": "89358669000c62d6c55fa94fd03f442277f148cb3f51e4952adf21da7b93b0fd",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite-ideal_kernel_counts-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite-ideal_kernel_counts-seed4.pt",
+    "source_sha256": "5506b0a6f71d76abc0349ca48b67bfcd7110e0b02816285b216f8dd58468d4d8",
+    "published_sha256": "5506b0a6f71d76abc0349ca48b67bfcd7110e0b02816285b216f8dd58468d4d8",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/granite.jsonl": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/granite.jsonl",
+    "source_sha256": "d3a4d619c662d4229d6b81c81e89b2de062768d6cc8ef84b5e95a759d3e31ac2",
+    "published_sha256": "d3a4d619c662d4229d6b81c81e89b2de062768d6cc8ef84b5e95a759d3e31ac2",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-exact_tokens-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-exact_tokens-seed0.pt",
+    "source_sha256": "4723dd1803660efc105f6ef40d6e77212b93a90e09819df05dd7d917f3b5ffd0",
+    "published_sha256": "4723dd1803660efc105f6ef40d6e77212b93a90e09819df05dd7d917f3b5ffd0",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-exact_tokens-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-exact_tokens-seed1.pt",
+    "source_sha256": "e747f0db2dfa109594f5409b2819800fcc09584c3fc521d9e2e74e1d603faa45",
+    "published_sha256": "e747f0db2dfa109594f5409b2819800fcc09584c3fc521d9e2e74e1d603faa45",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-exact_tokens-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-exact_tokens-seed2.pt",
+    "source_sha256": "2a825e6fc6e396b9344e6c146db3f00c071832abfbef2ab17a1d82f82efb10be",
+    "published_sha256": "2a825e6fc6e396b9344e6c146db3f00c071832abfbef2ab17a1d82f82efb10be",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-exact_tokens-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-exact_tokens-seed3.pt",
+    "source_sha256": "394bdad2a2664b16b88d47125a5beb1e9a5b57ca8279c8ef2eab47427d2cecd4",
+    "published_sha256": "394bdad2a2664b16b88d47125a5beb1e9a5b57ca8279c8ef2eab47427d2cecd4",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-exact_tokens-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-exact_tokens-seed4.pt",
+    "source_sha256": "688404a415ccb18b5d38a1aeee5503777ab1486d0c53611d373de57fd1d5a43c",
+    "published_sha256": "688404a415ccb18b5d38a1aeee5503777ab1486d0c53611d373de57fd1d5a43c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-features.npz": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-features.npz",
+    "source_sha256": "4abfa1b10101be1a3ae413b9767b4ac0ccf1639ad0f7d83d9ca2bda5ef5b62ab",
+    "published_sha256": "4abfa1b10101be1a3ae413b9767b4ac0ccf1639ad0f7d83d9ca2bda5ef5b62ab",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-ideal_kernel_counts-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-ideal_kernel_counts-seed0.pt",
+    "source_sha256": "71717dc58a783fc2d9c33124615f530c7fab898b73b280607d8764d5e6906357",
+    "published_sha256": "71717dc58a783fc2d9c33124615f530c7fab898b73b280607d8764d5e6906357",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-ideal_kernel_counts-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-ideal_kernel_counts-seed1.pt",
+    "source_sha256": "c80090f789aaf59ddcd2bb282539f36b9777d25a5b149677c3b19601d7c009c0",
+    "published_sha256": "c80090f789aaf59ddcd2bb282539f36b9777d25a5b149677c3b19601d7c009c0",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-ideal_kernel_counts-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-ideal_kernel_counts-seed2.pt",
+    "source_sha256": "5e8fae0b0fc155b13dcd7cea5f619194ada560e07366df4c21e5e7ce8ea5b973",
+    "published_sha256": "5e8fae0b0fc155b13dcd7cea5f619194ada560e07366df4c21e5e7ce8ea5b973",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-ideal_kernel_counts-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-ideal_kernel_counts-seed3.pt",
+    "source_sha256": "f2627dda4d12349e19ed7390bb346cd8b039355aac7b1b466b2b5a8a9fe21622",
+    "published_sha256": "f2627dda4d12349e19ed7390bb346cd8b039355aac7b1b466b2b5a8a9fe21622",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi-ideal_kernel_counts-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi-ideal_kernel_counts-seed4.pt",
+    "source_sha256": "edb6c8b09ddbca2587ee3dda6693059085a71badfe35f016c6e813c01040c0e7",
+    "published_sha256": "edb6c8b09ddbca2587ee3dda6693059085a71badfe35f016c6e813c01040c0e7",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/phi.jsonl": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/phi.jsonl",
+    "source_sha256": "1a60c5ad9c6976bdee2a5b8d4be17361fac52fe14c488c64d4e7ed84a704fdd7",
+    "published_sha256": "1a60c5ad9c6976bdee2a5b8d4be17361fac52fe14c488c64d4e7ed84a704fdd7",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/test_predictions.csv": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/test_predictions.csv",
+    "source_sha256": "f39c7a05c00552f51add6d6eff36997d0c1e38cdda84029931a5318be19a0fd8",
+    "published_sha256": "f39c7a05c00552f51add6d6eff36997d0c1e38cdda84029931a5318be19a0fd8",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/training.log": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/training.log",
+    "source_sha256": "48c16bf625d3a84b519a6948b52d382e7bd55c678678582be94d3decac6d41b8",
+    "published_sha256": "48c16bf625d3a84b519a6948b52d382e7bd55c678678582be94d3decac6d41b8",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/20/ground-truth/verification.json": {
+    "source": "medquad-ground-truth-20261127/subsets/20/ground-truth/verification.json",
+    "source_sha256": "ba3c585625a479b706d12e72b89994bdce40c09f9b371ec9fb3f0038565520fc",
+    "published_sha256": "ba3c585625a479b706d12e72b89994bdce40c09f9b371ec9fb3f0038565520fc",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/SUBSET_MANIFEST.json": {
+    "source": "medquad-ground-truth-20261127/subsets/50/SUBSET_MANIFEST.json",
+    "source_sha256": "0b3b723defb29976b4ade21c50db7029b95067f3a5cbd26c212f9c4d0c545280",
+    "published_sha256": "0b3b723defb29976b4ade21c50db7029b95067f3a5cbd26c212f9c4d0c545280",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/dataset.json": {
+    "source": "medquad-ground-truth-20261127/subsets/50/dataset.json",
+    "source_sha256": "dd477f84b14570071b802a3daa88b78b1a3c626af56507e210f3965acbae7b12",
+    "published_sha256": "dd477f84b14570071b802a3daa88b78b1a3c626af56507e210f3965acbae7b12",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/FINAL_RESULTS.txt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/FINAL_RESULTS.txt",
+    "source_sha256": "d75af6643cb15a2fd17d9f98badc1369c00525a89610b2d33e1b403c3f2578cc",
+    "published_sha256": "d75af6643cb15a2fd17d9f98badc1369c00525a89610b2d33e1b403c3f2578cc",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/classification.json": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/classification.json",
+    "source_sha256": "40b865bbf6b91ceae2e67db8e94529055cb4c13984769a7e3d423fc381973402",
+    "published_sha256": "40b865bbf6b91ceae2e67db8e94529055cb4c13984769a7e3d423fc381973402",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-exact_tokens-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-exact_tokens-seed0.pt",
+    "source_sha256": "e523d2ee2c8c9403dc0173bc4f5d268b5ff7e1cc19ffb9e08ed50d1b65fd98e5",
+    "published_sha256": "e523d2ee2c8c9403dc0173bc4f5d268b5ff7e1cc19ffb9e08ed50d1b65fd98e5",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-exact_tokens-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-exact_tokens-seed1.pt",
+    "source_sha256": "f178732959280cfdd42b3f941736d18655aad4ed32eff348e1f023c976d14cca",
+    "published_sha256": "f178732959280cfdd42b3f941736d18655aad4ed32eff348e1f023c976d14cca",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-exact_tokens-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-exact_tokens-seed2.pt",
+    "source_sha256": "754c8185208f9373c7215a93d481b5b7c7af9d77331503fd7860dd6a08be970d",
+    "published_sha256": "754c8185208f9373c7215a93d481b5b7c7af9d77331503fd7860dd6a08be970d",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-exact_tokens-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-exact_tokens-seed3.pt",
+    "source_sha256": "9e2b525cd98f9ef62be2906e563e3cd1b464602cc14da683e81d925bb4732e52",
+    "published_sha256": "9e2b525cd98f9ef62be2906e563e3cd1b464602cc14da683e81d925bb4732e52",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-exact_tokens-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-exact_tokens-seed4.pt",
+    "source_sha256": "f165f9961214369ff635726fdcf8e8b7a56d6e97118a899cbb669a15f954c4ce",
+    "published_sha256": "f165f9961214369ff635726fdcf8e8b7a56d6e97118a899cbb669a15f954c4ce",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-features.npz": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-features.npz",
+    "source_sha256": "d7a9d566f11cefa581c963d4c65fb5086dd71ef5efa70e6d99a0c403bd21681d",
+    "published_sha256": "d7a9d566f11cefa581c963d4c65fb5086dd71ef5efa70e6d99a0c403bd21681d",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-ideal_kernel_counts-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-ideal_kernel_counts-seed0.pt",
+    "source_sha256": "3fee66dc84cf2cc977c482e5a61f44f67f9db594c12a6bb928c7f284b5a69ab1",
+    "published_sha256": "3fee66dc84cf2cc977c482e5a61f44f67f9db594c12a6bb928c7f284b5a69ab1",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-ideal_kernel_counts-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-ideal_kernel_counts-seed1.pt",
+    "source_sha256": "dd9e6a9f69628c3994b6f3c9dcab668a51a0754e3fcd63307cfb475ad2a925a8",
+    "published_sha256": "dd9e6a9f69628c3994b6f3c9dcab668a51a0754e3fcd63307cfb475ad2a925a8",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-ideal_kernel_counts-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-ideal_kernel_counts-seed2.pt",
+    "source_sha256": "e6357f0f6570c94805b28cc95f14ec676fe1af81e4e498ef8f85530e4d8677bc",
+    "published_sha256": "e6357f0f6570c94805b28cc95f14ec676fe1af81e4e498ef8f85530e4d8677bc",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-ideal_kernel_counts-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-ideal_kernel_counts-seed3.pt",
+    "source_sha256": "afeb23973ae6612964e7edd13b758522397cf34314e7e917691ab5ea830dd205",
+    "published_sha256": "afeb23973ae6612964e7edd13b758522397cf34314e7e917691ab5ea830dd205",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite-ideal_kernel_counts-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite-ideal_kernel_counts-seed4.pt",
+    "source_sha256": "4ff315bdfadb3a5063971338379eb7649351fa391d4010dc44f8a5e4e41f199f",
+    "published_sha256": "4ff315bdfadb3a5063971338379eb7649351fa391d4010dc44f8a5e4e41f199f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/granite.jsonl": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/granite.jsonl",
+    "source_sha256": "11b57169ed5b283695c7c30657793117844e60b4ad6876e611109e256c2f8dc5",
+    "published_sha256": "11b57169ed5b283695c7c30657793117844e60b4ad6876e611109e256c2f8dc5",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-exact_tokens-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-exact_tokens-seed0.pt",
+    "source_sha256": "7f1ce2dbdfc94f186fa4997a4f1e7a4fa1ebae09f811fbec71634db150dbacdc",
+    "published_sha256": "7f1ce2dbdfc94f186fa4997a4f1e7a4fa1ebae09f811fbec71634db150dbacdc",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-exact_tokens-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-exact_tokens-seed1.pt",
+    "source_sha256": "bd400c544ca1b512aea0ca8660cc4a31b3b5aac1235246a0d759b393d6207997",
+    "published_sha256": "bd400c544ca1b512aea0ca8660cc4a31b3b5aac1235246a0d759b393d6207997",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-exact_tokens-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-exact_tokens-seed2.pt",
+    "source_sha256": "4665d5ae5d9f91af40336f73660aa166d912d4a1e6a8afd274bd7fda900b7de9",
+    "published_sha256": "4665d5ae5d9f91af40336f73660aa166d912d4a1e6a8afd274bd7fda900b7de9",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-exact_tokens-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-exact_tokens-seed3.pt",
+    "source_sha256": "4d512448fa0aef58491a5f47230e1dd1ec8511d8f20a8e931a682f02c4287f93",
+    "published_sha256": "4d512448fa0aef58491a5f47230e1dd1ec8511d8f20a8e931a682f02c4287f93",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-exact_tokens-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-exact_tokens-seed4.pt",
+    "source_sha256": "70271c99c9b0f502ab733b1370f97717ddcc1fa8dd06ad24f1d8df61bd5feffb",
+    "published_sha256": "70271c99c9b0f502ab733b1370f97717ddcc1fa8dd06ad24f1d8df61bd5feffb",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-features.npz": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-features.npz",
+    "source_sha256": "fa866fff54fb38fec93c5a6c565bf41bc717c6fc52960880fbf35d988fb9da41",
+    "published_sha256": "fa866fff54fb38fec93c5a6c565bf41bc717c6fc52960880fbf35d988fb9da41",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-ideal_kernel_counts-seed0.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-ideal_kernel_counts-seed0.pt",
+    "source_sha256": "c431567b13fe3ec6c97df41a80d472be451b4a42d1fc45aec45f96320666ba6f",
+    "published_sha256": "c431567b13fe3ec6c97df41a80d472be451b4a42d1fc45aec45f96320666ba6f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-ideal_kernel_counts-seed1.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-ideal_kernel_counts-seed1.pt",
+    "source_sha256": "93f4926cd118aea95e4f923ada0bd538b1ff68f6549d3ce6954a14f1bed052bc",
+    "published_sha256": "93f4926cd118aea95e4f923ada0bd538b1ff68f6549d3ce6954a14f1bed052bc",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-ideal_kernel_counts-seed2.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-ideal_kernel_counts-seed2.pt",
+    "source_sha256": "9639a96bef2b9a06b0bd40fb18ce835133142655c9561e9ba4b53f5f8de14a20",
+    "published_sha256": "9639a96bef2b9a06b0bd40fb18ce835133142655c9561e9ba4b53f5f8de14a20",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-ideal_kernel_counts-seed3.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-ideal_kernel_counts-seed3.pt",
+    "source_sha256": "3f2bc1a9fedc7918edc3790127bedc95c0234b875986cc122a0cf3c8ce7c51a2",
+    "published_sha256": "3f2bc1a9fedc7918edc3790127bedc95c0234b875986cc122a0cf3c8ce7c51a2",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi-ideal_kernel_counts-seed4.pt": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi-ideal_kernel_counts-seed4.pt",
+    "source_sha256": "d4c34024d8dd913f05d504ade8c20f15e446c31e69d543b705c2fe5882f40e18",
+    "published_sha256": "d4c34024d8dd913f05d504ade8c20f15e446c31e69d543b705c2fe5882f40e18",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/phi.jsonl": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/phi.jsonl",
+    "source_sha256": "47188e8515f9b34f573a7d59734185c30085465f06d5f779d2426c67dcf86026",
+    "published_sha256": "47188e8515f9b34f573a7d59734185c30085465f06d5f779d2426c67dcf86026",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/test_predictions.csv": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/test_predictions.csv",
+    "source_sha256": "ff37d1f0b181be17986bf297a3156daa882c28ca87fb4b3058b1485c0c42eb1f",
+    "published_sha256": "ff37d1f0b181be17986bf297a3156daa882c28ca87fb4b3058b1485c0c42eb1f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/training.log": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/training.log",
+    "source_sha256": "050ae9fc1938c62a970de9cf5e96d0d26593c8a9bc914ed4b8b5a71da1fa469e",
+    "published_sha256": "050ae9fc1938c62a970de9cf5e96d0d26593c8a9bc914ed4b8b5a71da1fa469e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/natural/subsets/50/ground-truth/verification.json": {
+    "source": "medquad-ground-truth-20261127/subsets/50/ground-truth/verification.json",
+    "source_sha256": "4481eeb5a537e30b7ecc60da2d01332d174eb506f0a45dd029466d0fef8bf613",
+    "published_sha256": "4481eeb5a537e30b7ecc60da2d01332d174eb506f0a45dd029466d0fef8bf613",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/FINAL_RESULTS.txt": {
+    "source": "medical-calibration-20261127/FINAL_RESULTS.txt",
+    "source_sha256": "b740c0b6d931ebfdcbe79626d162b26ecaebcdf05befdcae42d3afede7b1f03c",
+    "published_sha256": "b740c0b6d931ebfdcbe79626d162b26ecaebcdf05befdcae42d3afede7b1f03c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/PROTOCOL.json": {
+    "source": "medical-calibration-20261127/PROTOCOL.json",
+    "source_sha256": "6ff513bd92597750f73b7166d76f7f6eaa0b3125c76521ac4cebe887c5cbc744",
+    "published_sha256": "6ff513bd92597750f73b7166d76f7f6eaa0b3125c76521ac4cebe887c5cbc744",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/README.txt": {
+    "source": "medical-calibration-20261127/README.txt",
+    "source_sha256": "2705f5a1bd4fe4f73e8f340ce0cc48441d91a6427f553dd991850b4d0d0ad6d0",
+    "published_sha256": "1a2bf102e36180383c35e7989578d46ea629fed0a844b0670f46e53c8f84da1b",
+    "path_or_documentation_adapted": true
+  },
+  "classification/controlled/budget0/dataset.json": {
+    "source": "medical-calibration-20261127/budget0/dataset.json",
+    "source_sha256": "4f4f0b0cf4da111059ad97283f132743495cace96cfcdac99a37a8a85d5ef36f",
+    "published_sha256": "4f4f0b0cf4da111059ad97283f132743495cace96cfcdac99a37a8a85d5ef36f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/budget0/ground-truth/granite-calibration.jsonl": {
+    "source": "medical-calibration-20261127/budget0/ground-truth/granite-calibration.jsonl",
+    "source_sha256": "212fc343b47518a4db1dd0b29dde0e2c934a40bf75d8bdf36ef111da9cbe5c83",
+    "published_sha256": "212fc343b47518a4db1dd0b29dde0e2c934a40bf75d8bdf36ef111da9cbe5c83",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/budget0/ground-truth/granite-test.jsonl": {
+    "source": "medical-calibration-20261127/budget0/ground-truth/granite-test.jsonl",
+    "source_sha256": "7ea52595dead075dfcb36747562cf246e09668aae627b50fc8c4ddfa76f31ec1",
+    "published_sha256": "7ea52595dead075dfcb36747562cf246e09668aae627b50fc8c4ddfa76f31ec1",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/budget0/ground-truth/phi-calibration.jsonl": {
+    "source": "medical-calibration-20261127/budget0/ground-truth/phi-calibration.jsonl",
+    "source_sha256": "a6d9cca4e889c0cf97f4f4aad60c741eb4386973b0dacf495a6fd4f12945bb81",
+    "published_sha256": "a6d9cca4e889c0cf97f4f4aad60c741eb4386973b0dacf495a6fd4f12945bb81",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/budget0/ground-truth/phi-test.jsonl": {
+    "source": "medical-calibration-20261127/budget0/ground-truth/phi-test.jsonl",
+    "source_sha256": "00828ca03bbc7d1d3b8c10cc6d2033f9be7a905fbb344e9776415cb6b42fe395",
+    "published_sha256": "00828ca03bbc7d1d3b8c10cc6d2033f9be7a905fbb344e9776415cb6b42fe395",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/budget16/dataset.json": {
+    "source": "medical-calibration-20261127/budget16/dataset.json",
+    "source_sha256": "09733e53bfca06561814f5b64d0449c12a4d36b3ab065186d97a4905f2595b09",
+    "published_sha256": "09733e53bfca06561814f5b64d0449c12a4d36b3ab065186d97a4905f2595b09",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/budget16/ground-truth/granite-calibration.jsonl": {
+    "source": "medical-calibration-20261127/budget16/ground-truth/granite-calibration.jsonl",
+    "source_sha256": "01fe48da9cb4fb207e68e8c2711f972409fa9ed090e9678f309e84a6eb66a408",
+    "published_sha256": "01fe48da9cb4fb207e68e8c2711f972409fa9ed090e9678f309e84a6eb66a408",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/budget16/ground-truth/phi-calibration.jsonl": {
+    "source": "medical-calibration-20261127/budget16/ground-truth/phi-calibration.jsonl",
+    "source_sha256": "6960df961bdc4cb0f03a6f05c907141503a14631db57a31aa52bb4067a1e1208",
+    "published_sha256": "6960df961bdc4cb0f03a6f05c907141503a14631db57a31aa52bb4067a1e1208",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/budget64/dataset.json": {
+    "source": "medical-calibration-20261127/budget64/dataset.json",
+    "source_sha256": "c9fc1235599e6e1b987ca5d0b6e47b66f2a0064f1bd85095a573c164456cb8f9",
+    "published_sha256": "c9fc1235599e6e1b987ca5d0b6e47b66f2a0064f1bd85095a573c164456cb8f9",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/budget64/ground-truth/granite-calibration.jsonl": {
+    "source": "medical-calibration-20261127/budget64/ground-truth/granite-calibration.jsonl",
+    "source_sha256": "2524fe3ca834b8167c07083516a215b6e4bea203a12c0b6152e29524b69a83e9",
+    "published_sha256": "2524fe3ca834b8167c07083516a215b6e4bea203a12c0b6152e29524b69a83e9",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/budget64/ground-truth/phi-calibration.jsonl": {
+    "source": "medical-calibration-20261127/budget64/ground-truth/phi-calibration.jsonl",
+    "source_sha256": "c2b61a575191678ff5f6aba83df7600b3f7719da5569bdf02c837700b75a3eb2",
+    "published_sha256": "c2b61a575191678ff5f6aba83df7600b3f7719da5569bdf02c837700b75a3eb2",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/calibrate-granite-b0.log": {
+    "source": "medical-calibration-20261127/calibrate-granite-b0.log",
+    "source_sha256": "441736df0ad19b8fc2e4d46fa815a28a8036ac18d9f4b5617971d19f37828f2b",
+    "published_sha256": "441736df0ad19b8fc2e4d46fa815a28a8036ac18d9f4b5617971d19f37828f2b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/calibrate-granite-rest.log": {
+    "source": "medical-calibration-20261127/calibrate-granite-rest.log",
+    "source_sha256": "ed484c56f003cab41e0ec359fa983b3ba4d38ce4dd7f30d93b67a8caec4f28a6",
+    "published_sha256": "ed484c56f003cab41e0ec359fa983b3ba4d38ce4dd7f30d93b67a8caec4f28a6",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/calibrate-phi-b0.log": {
+    "source": "medical-calibration-20261127/calibrate-phi-b0.log",
+    "source_sha256": "783ff60107fc526d428123b7b8a42a4801b822b3e74e71e74453175e4c67bff3",
+    "published_sha256": "783ff60107fc526d428123b7b8a42a4801b822b3e74e71e74453175e4c67bff3",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/calibrate-phi-rest.log": {
+    "source": "medical-calibration-20261127/calibrate-phi-rest.log",
+    "source_sha256": "b0779cf38198a8013b407aced87c2c6e521722fe6795b17067271c428437ff01",
+    "published_sha256": "b0779cf38198a8013b407aced87c2c6e521722fe6795b17067271c428437ff01",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/calibration.json": {
+    "source": "medical-calibration-20261127/calibration.json",
+    "source_sha256": "7a837bb151ef5fa63eb1a396d0ee66fb8833a91eda5bc709eeaf63419fdfce69",
+    "published_sha256": "7a837bb151ef5fa63eb1a396d0ee66fb8833a91eda5bc709eeaf63419fdfce69",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/class_order.json": {
+    "source": "medical-calibration-20261127/class_order.json",
+    "source_sha256": "9901e4bc5d5276ff8b7a4fdb9e406de98f61f60f18f7f03348cbf8a5e5ee590a",
+    "published_sha256": "9901e4bc5d5276ff8b7a4fdb9e406de98f61f60f18f7f03348cbf8a5e5ee590a",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classification.png": {
+    "source": "medical-calibration-20261127/classification.png",
+    "source_sha256": "5ae159f3e711889e0b1cacd7b46e71cff3f588647111bea6c4afe1b703d275be",
+    "published_sha256": "5ae159f3e711889e0b1cacd7b46e71cff3f588647111bea6c4afe1b703d275be",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c100-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c100-exact-s0.pt",
+    "source_sha256": "a976ed4f6ec8e9fb968536996439e991b29763f8b023ba257c5a1c6a031c476b",
+    "published_sha256": "a976ed4f6ec8e9fb968536996439e991b29763f8b023ba257c5a1c6a031c476b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c100-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c100-exact-s1.pt",
+    "source_sha256": "de55f68f32d2be78fb6b98056c53f5e6d2dd50db1c77e122992fc5706fd17b55",
+    "published_sha256": "de55f68f32d2be78fb6b98056c53f5e6d2dd50db1c77e122992fc5706fd17b55",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c100-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c100-exact-s2.pt",
+    "source_sha256": "2780ae7b39c131c146a4c57ffa333365c2c4ae0ceaaa3647f4495b0fab47164e",
+    "published_sha256": "2780ae7b39c131c146a4c57ffa333365c2c4ae0ceaaa3647f4495b0fab47164e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c32-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c32-exact-s0.pt",
+    "source_sha256": "fa24e1cbb0cf63d18e49b57e2f7c14128ec5ec3c13de99e172b90c2182d3be4f",
+    "published_sha256": "fa24e1cbb0cf63d18e49b57e2f7c14128ec5ec3c13de99e172b90c2182d3be4f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c32-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c32-exact-s1.pt",
+    "source_sha256": "aa480cb86b9d366e6621fc010f25565534ba05b6c79b4cb94b64736948299236",
+    "published_sha256": "aa480cb86b9d366e6621fc010f25565534ba05b6c79b4cb94b64736948299236",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c32-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c32-exact-s2.pt",
+    "source_sha256": "818ebd1d8c9ff16c2554889b723457dc24c58dfd17142177884ae0123b7f1264",
+    "published_sha256": "818ebd1d8c9ff16c2554889b723457dc24c58dfd17142177884ae0123b7f1264",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c32-exact-s3.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c32-exact-s3.pt",
+    "source_sha256": "e5bd2bfe5dfe0e33c92ff15a748b540607ab57241dde2b8d4e77518f36563ca2",
+    "published_sha256": "e5bd2bfe5dfe0e33c92ff15a748b540607ab57241dde2b8d4e77518f36563ca2",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c32-exact-s4.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c32-exact-s4.pt",
+    "source_sha256": "fc34d8a577dd736de1c6c47ded061b81368380e804b7dd384cb6289643d4756c",
+    "published_sha256": "fc34d8a577dd736de1c6c47ded061b81368380e804b7dd384cb6289643d4756c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c32-ideal_kernels-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c32-ideal_kernels-s0.pt",
+    "source_sha256": "2a9604f74e4c64efa1c27a755630a311d550894dd3e578add37a723af454b027",
+    "published_sha256": "2a9604f74e4c64efa1c27a755630a311d550894dd3e578add37a723af454b027",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c32-ideal_kernels-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c32-ideal_kernels-s1.pt",
+    "source_sha256": "5babe6873dd14e2a2990979e31c216151bafe995dc0b792cdc5c4ea2eeaa4569",
+    "published_sha256": "5babe6873dd14e2a2990979e31c216151bafe995dc0b792cdc5c4ea2eeaa4569",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c32-ideal_kernels-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c32-ideal_kernels-s2.pt",
+    "source_sha256": "5cf34e559d087bf916eea5fe2bac09582a2eace4b5c401746745fc19e0c49b47",
+    "published_sha256": "5cf34e559d087bf916eea5fe2bac09582a2eace4b5c401746745fc19e0c49b47",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c32-ideal_kernels-s3.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c32-ideal_kernels-s3.pt",
+    "source_sha256": "ff8e697012cabb16fca051f80bb682d0483690478596f6fec6b1a5edfee3ae67",
+    "published_sha256": "ff8e697012cabb16fca051f80bb682d0483690478596f6fec6b1a5edfee3ae67",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c32-ideal_kernels-s4.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c32-ideal_kernels-s4.pt",
+    "source_sha256": "0b9fd0520bf11a645ec9dafc2413f256d7561741d1eb179eda938b988c95e8be",
+    "published_sha256": "0b9fd0520bf11a645ec9dafc2413f256d7561741d1eb179eda938b988c95e8be",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c64-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c64-exact-s0.pt",
+    "source_sha256": "016890c9f3c87f92cc4aae5bc5898face51b8a8d0e3b56a87a8d7cc00629f9d6",
+    "published_sha256": "016890c9f3c87f92cc4aae5bc5898face51b8a8d0e3b56a87a8d7cc00629f9d6",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c64-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c64-exact-s1.pt",
+    "source_sha256": "45151fba75a611e18003e7b8bdf327993b9e418205df63274cdb4ac918552005",
+    "published_sha256": "45151fba75a611e18003e7b8bdf327993b9e418205df63274cdb4ac918552005",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b0-c64-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b0-c64-exact-s2.pt",
+    "source_sha256": "3c53a98667237376f1b6fe813a0c28b373967ab00e7e4cec14220cb31c33dacf",
+    "published_sha256": "3c53a98667237376f1b6fe813a0c28b373967ab00e7e4cec14220cb31c33dacf",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b16-c100-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b16-c100-exact-s0.pt",
+    "source_sha256": "e14f21ce7d69908fa484c23ac5e01901a814ee492c724fff2d8ebd8e5cb93dfc",
+    "published_sha256": "e14f21ce7d69908fa484c23ac5e01901a814ee492c724fff2d8ebd8e5cb93dfc",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b16-c100-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b16-c100-exact-s1.pt",
+    "source_sha256": "4fad6fe6faa1a571904a509246125b910e5dcae5462c4db202e53bdcb1021b8a",
+    "published_sha256": "4fad6fe6faa1a571904a509246125b910e5dcae5462c4db202e53bdcb1021b8a",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b16-c100-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b16-c100-exact-s2.pt",
+    "source_sha256": "83bc457bbc709948779b3556fac679749d3c592eb266397bae169a6bf0c6c7e4",
+    "published_sha256": "83bc457bbc709948779b3556fac679749d3c592eb266397bae169a6bf0c6c7e4",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b16-c32-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b16-c32-exact-s0.pt",
+    "source_sha256": "f013a7631489b284ac697ada88b788eb20ed577947b331275faef8a237b95b7b",
+    "published_sha256": "f013a7631489b284ac697ada88b788eb20ed577947b331275faef8a237b95b7b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b16-c32-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b16-c32-exact-s1.pt",
+    "source_sha256": "e314e96df7c4d49161a1f66690b47f8d16c00ec25fae33d6ea215cc36a9c3d0b",
+    "published_sha256": "e314e96df7c4d49161a1f66690b47f8d16c00ec25fae33d6ea215cc36a9c3d0b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b16-c32-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b16-c32-exact-s2.pt",
+    "source_sha256": "63a7f3857ef50d78cb16069c7681de0d2054c862e4c47481e7f303792e88cc39",
+    "published_sha256": "63a7f3857ef50d78cb16069c7681de0d2054c862e4c47481e7f303792e88cc39",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b16-c64-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b16-c64-exact-s0.pt",
+    "source_sha256": "7e1f2bb5aa922a0ba40e4100570845b104bc51c1a0041fc384ac6114103ea166",
+    "published_sha256": "7e1f2bb5aa922a0ba40e4100570845b104bc51c1a0041fc384ac6114103ea166",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b16-c64-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b16-c64-exact-s1.pt",
+    "source_sha256": "3b3b480de6d481e9f0ceb5e17984e58ecb46ce94a5ca0289d1cf3a75bb1a3490",
+    "published_sha256": "3b3b480de6d481e9f0ceb5e17984e58ecb46ce94a5ca0289d1cf3a75bb1a3490",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b16-c64-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b16-c64-exact-s2.pt",
+    "source_sha256": "e2051ecc837ee17d1fe77629af68bf43b1d72f4880d712ae6d366f9afc7abaea",
+    "published_sha256": "e2051ecc837ee17d1fe77629af68bf43b1d72f4880d712ae6d366f9afc7abaea",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b64-c100-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b64-c100-exact-s0.pt",
+    "source_sha256": "66dc1d74d92d3793d05dd9302c56d4bde08042ba242afeec3032efb4c5b60d93",
+    "published_sha256": "66dc1d74d92d3793d05dd9302c56d4bde08042ba242afeec3032efb4c5b60d93",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b64-c100-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b64-c100-exact-s1.pt",
+    "source_sha256": "b23c587240b47b133ef90f328593745197430a36f2e2f619c61735da067f3beb",
+    "published_sha256": "b23c587240b47b133ef90f328593745197430a36f2e2f619c61735da067f3beb",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b64-c100-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b64-c100-exact-s2.pt",
+    "source_sha256": "fe8092cc2d77bded79ecd8648a8fe67368790cfdda0137bc722e4f3efde010c1",
+    "published_sha256": "fe8092cc2d77bded79ecd8648a8fe67368790cfdda0137bc722e4f3efde010c1",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b64-c32-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b64-c32-exact-s0.pt",
+    "source_sha256": "3463a6979cc23b6da625e8a1a3e0e87aca5b10b4822f0899f7d0fc445a8199a3",
+    "published_sha256": "3463a6979cc23b6da625e8a1a3e0e87aca5b10b4822f0899f7d0fc445a8199a3",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b64-c32-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b64-c32-exact-s1.pt",
+    "source_sha256": "52b464bd78152fdb67e99b19dea7f8bd4c248dd3811d84976be5cae060b24bc0",
+    "published_sha256": "52b464bd78152fdb67e99b19dea7f8bd4c248dd3811d84976be5cae060b24bc0",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b64-c32-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b64-c32-exact-s2.pt",
+    "source_sha256": "58d128dde2b80f5b6fb83e037a2851444fc036cb59bfe2e2f803f59a73a5e32a",
+    "published_sha256": "58d128dde2b80f5b6fb83e037a2851444fc036cb59bfe2e2f803f59a73a5e32a",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b64-c64-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b64-c64-exact-s0.pt",
+    "source_sha256": "81033bece31172644f261deaba0dc7e9986dfc1f54a8831b60bc3c2f267c3d65",
+    "published_sha256": "81033bece31172644f261deaba0dc7e9986dfc1f54a8831b60bc3c2f267c3d65",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b64-c64-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b64-c64-exact-s1.pt",
+    "source_sha256": "271167ed5ecc20c1b26ea6ea0ac907016665e86817dc5182eee0e132a01e062f",
+    "published_sha256": "271167ed5ecc20c1b26ea6ea0ac907016665e86817dc5182eee0e132a01e062f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/granite-b64-c64-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/granite-b64-c64-exact-s2.pt",
+    "source_sha256": "3c0452cc0926f30883f422c625e4b9106c227aa71d4b660c271663f8be7d3a4f",
+    "published_sha256": "3c0452cc0926f30883f422c625e4b9106c227aa71d4b660c271663f8be7d3a4f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c100-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c100-exact-s0.pt",
+    "source_sha256": "bdbc78ad0cb7f35c4ee94b7feaa0e3b9283ab1e30568d71941fb18b6e3aab6df",
+    "published_sha256": "bdbc78ad0cb7f35c4ee94b7feaa0e3b9283ab1e30568d71941fb18b6e3aab6df",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c100-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c100-exact-s1.pt",
+    "source_sha256": "403463c51ea039116aa1518791f7fb7fff0f476cffb26085f01c35b728ca1835",
+    "published_sha256": "403463c51ea039116aa1518791f7fb7fff0f476cffb26085f01c35b728ca1835",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c100-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c100-exact-s2.pt",
+    "source_sha256": "f78d4e4aa8f5f4643f9dab7e74b46ef540724d92825ce59fc99bdf1b58797c95",
+    "published_sha256": "f78d4e4aa8f5f4643f9dab7e74b46ef540724d92825ce59fc99bdf1b58797c95",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c32-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c32-exact-s0.pt",
+    "source_sha256": "f9e0edb60ea3b735e8cef0ed610ff5db488ad3466a76a6ef201022fbdc9ba49f",
+    "published_sha256": "f9e0edb60ea3b735e8cef0ed610ff5db488ad3466a76a6ef201022fbdc9ba49f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c32-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c32-exact-s1.pt",
+    "source_sha256": "2ce9757c87eefffbc674d2869c05a50d509230a66ce8f62f3c655b6b5d6455c2",
+    "published_sha256": "2ce9757c87eefffbc674d2869c05a50d509230a66ce8f62f3c655b6b5d6455c2",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c32-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c32-exact-s2.pt",
+    "source_sha256": "52f2316615a1c1883d1bc32a7e386ac493d38aaabb21a06b29b65bf3082546ae",
+    "published_sha256": "52f2316615a1c1883d1bc32a7e386ac493d38aaabb21a06b29b65bf3082546ae",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c32-exact-s3.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c32-exact-s3.pt",
+    "source_sha256": "21371002a604bf054a5ea324923cdd72fc120214a17dfa26ab21b8c47914aac8",
+    "published_sha256": "21371002a604bf054a5ea324923cdd72fc120214a17dfa26ab21b8c47914aac8",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c32-exact-s4.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c32-exact-s4.pt",
+    "source_sha256": "cb7da942af54a8aee92b3352a17c74b56ee388dec723c6a6208287836b40a1e2",
+    "published_sha256": "cb7da942af54a8aee92b3352a17c74b56ee388dec723c6a6208287836b40a1e2",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c32-ideal_kernels-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c32-ideal_kernels-s0.pt",
+    "source_sha256": "f0af1596179a03eedca62416c7e976047525a26e5866960da26611d3bcf09c94",
+    "published_sha256": "f0af1596179a03eedca62416c7e976047525a26e5866960da26611d3bcf09c94",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c32-ideal_kernels-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c32-ideal_kernels-s1.pt",
+    "source_sha256": "5b44ae8f4169e84c97d528f25be1ef188398738832ef43bfe198de2453e683e8",
+    "published_sha256": "5b44ae8f4169e84c97d528f25be1ef188398738832ef43bfe198de2453e683e8",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c32-ideal_kernels-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c32-ideal_kernels-s2.pt",
+    "source_sha256": "e6b219ea9466881b649a697428c660073304319633aeb7e72fd2b8ca6fece17e",
+    "published_sha256": "e6b219ea9466881b649a697428c660073304319633aeb7e72fd2b8ca6fece17e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c32-ideal_kernels-s3.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c32-ideal_kernels-s3.pt",
+    "source_sha256": "fa6d04c82a47d714ab607324db33d335702405c54b82245e2ddf689bc272001d",
+    "published_sha256": "fa6d04c82a47d714ab607324db33d335702405c54b82245e2ddf689bc272001d",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c32-ideal_kernels-s4.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c32-ideal_kernels-s4.pt",
+    "source_sha256": "71c85c9e9c804bf0b7ab59a933c12ce67077631d56703b3ce04acf5473ebf133",
+    "published_sha256": "71c85c9e9c804bf0b7ab59a933c12ce67077631d56703b3ce04acf5473ebf133",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c64-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c64-exact-s0.pt",
+    "source_sha256": "8b0fbafd99f36556568ca2bd3a994d25977b6564cb40a7db48e330dade968e36",
+    "published_sha256": "8b0fbafd99f36556568ca2bd3a994d25977b6564cb40a7db48e330dade968e36",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c64-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c64-exact-s1.pt",
+    "source_sha256": "c2e4a1b7b6cbc60fe563fdf0dce61b1edb39a762877777cc6e139d5abb93408d",
+    "published_sha256": "c2e4a1b7b6cbc60fe563fdf0dce61b1edb39a762877777cc6e139d5abb93408d",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b0-c64-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b0-c64-exact-s2.pt",
+    "source_sha256": "af08fcdc9ad4a189a4a6bc89b964a4cde0ea39256c970c09717d0c9ce3f59a21",
+    "published_sha256": "af08fcdc9ad4a189a4a6bc89b964a4cde0ea39256c970c09717d0c9ce3f59a21",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b16-c100-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b16-c100-exact-s0.pt",
+    "source_sha256": "3aee7be84208495592f6189f8c73c06204701dfd48d9876d7dcb64bb5386c113",
+    "published_sha256": "3aee7be84208495592f6189f8c73c06204701dfd48d9876d7dcb64bb5386c113",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b16-c100-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b16-c100-exact-s1.pt",
+    "source_sha256": "9d07b10285b08e69c694b387d099a412a5d7d39e3155ad49ae0d99fd626109d2",
+    "published_sha256": "9d07b10285b08e69c694b387d099a412a5d7d39e3155ad49ae0d99fd626109d2",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b16-c100-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b16-c100-exact-s2.pt",
+    "source_sha256": "2ae5c16b1c638441fa225c510aa8ed9d7709f14685234fed18787f986b36656a",
+    "published_sha256": "2ae5c16b1c638441fa225c510aa8ed9d7709f14685234fed18787f986b36656a",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b16-c32-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b16-c32-exact-s0.pt",
+    "source_sha256": "eaa07856c2c0a5c99a201c137d0d23688c5b5aca40a74055d2d2ed339b0bf0dd",
+    "published_sha256": "eaa07856c2c0a5c99a201c137d0d23688c5b5aca40a74055d2d2ed339b0bf0dd",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b16-c32-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b16-c32-exact-s1.pt",
+    "source_sha256": "9e76732c75323ec2906e3ac776557de5d1898fd336c9035a9813c583470e3fa0",
+    "published_sha256": "9e76732c75323ec2906e3ac776557de5d1898fd336c9035a9813c583470e3fa0",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b16-c32-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b16-c32-exact-s2.pt",
+    "source_sha256": "7849e84f2be07f3476543c1bc4bc5994e4cf30b741caaf6520a3ae9cd252a524",
+    "published_sha256": "7849e84f2be07f3476543c1bc4bc5994e4cf30b741caaf6520a3ae9cd252a524",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b16-c64-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b16-c64-exact-s0.pt",
+    "source_sha256": "01884052e8c2ba82f0f2c7d3970d1f2811e0eb6a987723c654d567219479d1a5",
+    "published_sha256": "01884052e8c2ba82f0f2c7d3970d1f2811e0eb6a987723c654d567219479d1a5",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b16-c64-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b16-c64-exact-s1.pt",
+    "source_sha256": "65390a52a3d1f4c773995114059e6c87134203ba2e1d4d54be9f1899e76bb1a2",
+    "published_sha256": "65390a52a3d1f4c773995114059e6c87134203ba2e1d4d54be9f1899e76bb1a2",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b16-c64-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b16-c64-exact-s2.pt",
+    "source_sha256": "e0364a9d4d96ad5a711421513973fd2b02e80c28d21997a865757ef3e2fcc797",
+    "published_sha256": "e0364a9d4d96ad5a711421513973fd2b02e80c28d21997a865757ef3e2fcc797",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b64-c100-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b64-c100-exact-s0.pt",
+    "source_sha256": "5e5c12d8a9b81de9d1c314f59ab17c3812495a88603b8e02dd4b8df5176cac49",
+    "published_sha256": "5e5c12d8a9b81de9d1c314f59ab17c3812495a88603b8e02dd4b8df5176cac49",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b64-c100-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b64-c100-exact-s1.pt",
+    "source_sha256": "eed1ccccd18d14d3dfb844a42f2a1500f20b427626b67db36ebdda9abbf16ab6",
+    "published_sha256": "eed1ccccd18d14d3dfb844a42f2a1500f20b427626b67db36ebdda9abbf16ab6",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b64-c100-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b64-c100-exact-s2.pt",
+    "source_sha256": "6517429ae7324b20f23917c276128d3be1a37b9b5e751eed2728b5a1294ca2c2",
+    "published_sha256": "6517429ae7324b20f23917c276128d3be1a37b9b5e751eed2728b5a1294ca2c2",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b64-c32-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b64-c32-exact-s0.pt",
+    "source_sha256": "ecb0ab19a1dbb2d28f336d128662593c2bf8b20e136cb42767c299292602ffb1",
+    "published_sha256": "ecb0ab19a1dbb2d28f336d128662593c2bf8b20e136cb42767c299292602ffb1",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b64-c32-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b64-c32-exact-s1.pt",
+    "source_sha256": "6e238908dfdb0b4ae9fc966d3e326815b74529cfe3affde08de1f832bc8c49f1",
+    "published_sha256": "6e238908dfdb0b4ae9fc966d3e326815b74529cfe3affde08de1f832bc8c49f1",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b64-c32-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b64-c32-exact-s2.pt",
+    "source_sha256": "a0b5f0bd28c43e3b45d6af74087daab3252e8f80bd1e42f58afe2050ecb26eab",
+    "published_sha256": "a0b5f0bd28c43e3b45d6af74087daab3252e8f80bd1e42f58afe2050ecb26eab",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b64-c64-exact-s0.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b64-c64-exact-s0.pt",
+    "source_sha256": "428c114593732ecbc66c6179b7a8b937e2880b45b3db99919d53bb6d54c6070c",
+    "published_sha256": "428c114593732ecbc66c6179b7a8b937e2880b45b3db99919d53bb6d54c6070c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b64-c64-exact-s1.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b64-c64-exact-s1.pt",
+    "source_sha256": "98823b9b9dc17f62dfda7a26ade16d3122c0cd65420b5d3e272c584686f66cf0",
+    "published_sha256": "98823b9b9dc17f62dfda7a26ade16d3122c0cd65420b5d3e272c584686f66cf0",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/classifiers/phi-b64-c64-exact-s2.pt": {
+    "source": "medical-calibration-20261127/classifiers/phi-b64-c64-exact-s2.pt",
+    "source_sha256": "b0ed9dd701ec72de10f3fbeedeb216c0bbb03da96b190421b7baadf071948d37",
+    "published_sha256": "b0ed9dd701ec72de10f3fbeedeb216c0bbb03da96b190421b7baadf071948d37",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/code/collect.py": {
+    "source": "medical-calibration-20261127/code/collect.py",
+    "source_sha256": "e8e785b09fdccf464a0814099c3cf6add1520caadd21c42bb2e48f014c26cd36",
+    "published_sha256": "8e55ae88ec2688f459c9622f8da213f598855d296fc8fe90ad0c314cc6a573fd",
+    "path_or_documentation_adapted": true
+  },
+  "classification/controlled/code/prepare.py": {
+    "source": "medical-calibration-20261127/code/prepare.py",
+    "source_sha256": "cb7a770ab1075b9d682fe79baa0483fdb8b39ebce14f3b818c35c7ed972e1bd3",
+    "published_sha256": "f0e9b6ca6c60be5831efb46b3fc7f7573c6854c542dfb727405bfcf13978e2b9",
+    "path_or_documentation_adapted": true
+  },
+  "classification/controlled/code/report.py": {
+    "source": "medical-calibration-20261127/code/report.py",
+    "source_sha256": "f6dd1bb4c5f4994f88138b56eca82c014f423d8d9db4f814f515c3e79778302b",
+    "published_sha256": "f6dd1bb4c5f4994f88138b56eca82c014f423d8d9db4f814f515c3e79778302b",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/code/train.py": {
+    "source": "medical-calibration-20261127/code/train.py",
+    "source_sha256": "a4bc94e92d07918d183e7b51e9e24a5075d95ecdd5bc14bd58ec7112d9271446",
+    "published_sha256": "a4bc94e92d07918d183e7b51e9e24a5075d95ecdd5bc14bd58ec7112d9271446",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/code/verify.py": {
+    "source": "medical-calibration-20261127/code/verify.py",
+    "source_sha256": "5aaaefe1d51ddd9c45d184f3cef934b37897913da16a84be68d6184280e1659d",
+    "published_sha256": "5aaaefe1d51ddd9c45d184f3cef934b37897913da16a84be68d6184280e1659d",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/comparison.json": {
+    "source": "medical-calibration-20261127/comparison.json",
+    "source_sha256": "b05571884990ff560e194bc4f3411439e2d3d9765cd4b018b27c0d23c58b97ed",
+    "published_sha256": "b05571884990ff560e194bc4f3411439e2d3d9765cd4b018b27c0d23c58b97ed",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/ground-truth/granite-metadata.json": {
+    "source": "medical-calibration-20261127/ground-truth/granite-metadata.json",
+    "source_sha256": "55b99919dea9350b55f4c07d6145bb59003c04335f7351e3fe9285f0cb30104e",
+    "published_sha256": "55b99919dea9350b55f4c07d6145bb59003c04335f7351e3fe9285f0cb30104e",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/ground-truth/phi-metadata.json": {
+    "source": "medical-calibration-20261127/ground-truth/phi-metadata.json",
+    "source_sha256": "4a3fc3c4810bfe4187c58bf320f7120026ce180fe2a7b2ddae545f292c65d761",
+    "published_sha256": "4a3fc3c4810bfe4187c58bf320f7120026ce180fe2a7b2ddae545f292c65d761",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/results.json": {
+    "source": "medical-calibration-20261127/results.json",
+    "source_sha256": "f4374742277ea73a4d6245c3eae16d7ada997ae4bf6be9af85b803d1aa5ecdea",
+    "published_sha256": "f4374742277ea73a4d6245c3eae16d7ada997ae4bf6be9af85b803d1aa5ecdea",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/selected_dataset.json": {
+    "source": "medical-calibration-20261127/selected_dataset.json",
+    "source_sha256": "b1c84c18c8faf4c2f13d0745cf7fa318c9d9556146bf5b0c5214ea1ab572fa3c",
+    "published_sha256": "b1c84c18c8faf4c2f13d0745cf7fa318c9d9556146bf5b0c5214ea1ab572fa3c",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/selection.json": {
+    "source": "medical-calibration-20261127/selection.json",
+    "source_sha256": "0f9a38177dea707bc658f519a33135668b626797ff3a85541986a6bf6af28950",
+    "published_sha256": "0f9a38177dea707bc658f519a33135668b626797ff3a85541986a6bf6af28950",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/templates.json": {
+    "source": "medical-calibration-20261127/templates.json",
+    "source_sha256": "b811a96c805daf5430502a3ed4c7024925362d3420cc064fdbd68f4ab608894f",
+    "published_sha256": "b811a96c805daf5430502a3ed4c7024925362d3420cc064fdbd68f4ab608894f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/test-evaluation.log": {
+    "source": "medical-calibration-20261127/test-evaluation.log",
+    "source_sha256": "89aed9b67b1a0f6bcc13016fd405f2826e95ce4cefe9ff54181e8860913dc16f",
+    "published_sha256": "89aed9b67b1a0f6bcc13016fd405f2826e95ce4cefe9ff54181e8860913dc16f",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/test_predictions.json": {
+    "source": "medical-calibration-20261127/test_predictions.json",
+    "source_sha256": "de13d4c36f6974c8dc14be2e7e366aebdfde44468a52e0be4630f35e880c2c92",
+    "published_sha256": "de13d4c36f6974c8dc14be2e7e366aebdfde44468a52e0be4630f35e880c2c92",
+    "path_or_documentation_adapted": false
+  },
+  "classification/controlled/verification.json": {
+    "source": "medical-calibration-20261127/verification.json",
+    "source_sha256": "50767b1143b2353176f3f27a6c6dd418eed165d35a708aa76d98330c3a3235ea",
+    "published_sha256": "50767b1143b2353176f3f27a6c6dd418eed165d35a708aa76d98330c3a3235ea",
+    "path_or_documentation_adapted": false
+  }
+}

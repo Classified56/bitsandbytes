@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "Publication file hashes",
+      "status": "PASS"
+    },
+    {
+      "check": "Python syntax",
+      "status": "PASS"
+    },
+    {
+      "check": "classification/synthetic/code/verify_results.py",
+      "status": "PASS"
+    },
+    {
+      "check": "classification/natural/code/verify.py",
+      "status": "PASS"
+    },
+    {
+      "check": "classification/natural/code/verify.py --root classification/natural/subsets/20",
+      "status": "PASS"
+    },
+    {
+      "check": "classification/natural/code/verify.py --root classification/natural/subsets/50",
+      "status": "PASS"
+    },
+    {
+      "check": "classification/controlled/code/verify.py",
+      "status": "PASS"
+    },
+    {
+      "check": "mitigation/code/verify_scheduler.py",
+      "status": "PASS"
+    },
+    {
+      "check": "mitigation/code/check_budget.py",
+      "status": "PASS"
+    },
+    {
+      "check": "mitigation/code/summarize.py",
+      "status": "PASS"
+    },
+    {
+      "check": "scripts/report.py",
+      "status": "PASS"
+    },
+    {
+      "check": "traces/granite-51-activity raw completion increments",
+      "status": "PASS",
+      "commands": 1474
+    },
+    {
+      "check": "traces/granite-51-detail raw completion increments",
+      "status": "PASS",
+      "commands": 1474
+    },
+    {
+      "check": "traces/granite-256 raw completion increments",
+      "status": "PASS",
+      "commands": 3782
+    },
+    {
+      "check": "traces/phi-256 raw completion increments",
+      "status": "PASS",
+      "commands": 2211
+    },
+    {
+      "check": "mitigation/trace raw completion increments",
+      "status": "PASS",
+      "commands": 16714
+    },
+    {
+      "check": "mitigation/phi-trace raw completion increments",
+      "status": "PASS",
+      "commands": 3852
+    },
+    {
+      "check": "traces/granite-256 token intervals",
+      "status": "PASS"
+    },
+    {
+      "check": "traces/phi-256 token intervals",
+      "status": "PASS"
+    }
+  ]
+}

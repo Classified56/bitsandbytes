@@ -1,0 +1,30 @@
+{
+  "primary": {"classes":100,"samples":800,"train":400,"dev":200,"test":200},
+  "per_class": {"train":4,"dev":2,"test":2},
+  "input_tokens":256,
+  "source":"lavita/MedQuAD",
+  "split_seed":20261127,
+  "split_group":"Unique normalized question",
+  "class_selection":"Largest eligible question-focus classes, fixed before collection",
+  "class_limit_diagnostics":{
+    "limits":[20,50],
+    "selection":"Nested prefixes of class IDs shuffled with seed 20261127",
+    "timing":"Added after the primary result was inspected",
+    "all_results_retained":true
+  },
+  "models":"Official BF16 Granite-3.1-1B-A400M-Instruct and Phi-mini-MoE-instruct",
+  "acquisition":"GPU ground truth on nimrod, no AMD NPU",
+  "kernel_mapping":{"granite":"2*ceil(load/32)","phi":"3*ceil(load/32)"},
+  "classifier":{
+    "hidden_units":64,"epochs":300,"optimizer":"AdamW","learning_rate":0.001,
+    "weight_decay":0.01,"seeds":[0,1,2,3,4],
+    "normalization":"Training mean and standard deviation only",
+    "selection":"Minimum validation cross entropy"
+  },
+  "limitations":[
+    "Four training questions per class",
+    "The class-count diagnostics are exploratory",
+    "Phi precision/runtime differs from the previous Q4_K_M pilot",
+    "Theoretical kernel counts do not include actual observation noise"
+  ]
+}
