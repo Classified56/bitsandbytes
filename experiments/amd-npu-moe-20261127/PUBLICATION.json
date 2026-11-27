@@ -42,5 +42,15 @@
     "Original numerical records and frozen datasets preserved byte-for-byte"
   ],
   "omitted": "provenance/omitted.json",
-  "licenses": "THIRD_PARTY_NOTICES.md"
+  "licenses": "THIRD_PARTY_NOTICES.md",
+  "readme_results_display": {
+    "aggregate_results": "Rendered from archived numerical reports",
+    "embedded_figures": 10,
+    "new_figures": [
+      "figures/calibration-grid.png",
+      "figures/mitigation-performance.png"
+    ],
+    "generator": "scripts/render_readme.py",
+    "plot_generator": "scripts/plot_results.py"
+  }
 }

@@ -8,6 +8,8 @@ Python with NumPy and PyTorch suffices for saved-classifier replay. Matplotlib i
 
     python scripts/verify_all.py
     python scripts/report.py
+    python scripts/plot_results.py
+    python scripts/render_readme.py
 
 The first command checks the publication hashes, replays all completed classification cohorts, rechecks the observer binaries and mitigation logits, and validates scheduling logic. These checks use archived data and need no NPU or language-model checkpoint. Verification details are written to VERIFICATION.json.
 
